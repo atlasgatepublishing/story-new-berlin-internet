@@ -1,0 +1,1271 @@
+type,entity_name,location_id,project_id,address_primary,city,state,zip_code,latitude,longitude,technology,upload_speed_anticipated,download_speed_anticipated
+F,Idhs Treatment / Detention Facility,,CM61-BEAD-IL-BOTB-0044,17019 County Farm Rd,Rushville,IL,62681,40.12415,-90.5879,50,2000,2000
+H,Three Springs Lodge Nursing H,,CM61-BEAD-IL-BOTB-0182,161 Three Springs Road,Chester,IL,62233,37.92859,-89.8154,50,2000,2000
+H,Chester Rehab And Nrsg Center,,CM61-BEAD-IL-BOTB-0182,770 State Street,Chester,IL,62233,37.90654,-89.8257,50,2000,2000
+H,Memorial Hospital,,CM61-BEAD-IL-BOTB-0182,1900 State Street,Chester,IL,62233,37.91771,-89.81313,50,2000,2000
+S,St John Lutheran School,,CM61-BEAD-IL-BOTB-0182,224 W Holmes St,Chester,IL,62233,37.91533,-89.82163,50,2000,2000
+H,Randolph County Health Department,,CM61-BEAD-IL-BOTB-0182,2515 State Street,Chester,IL,62233,37.93313,-89.80077,50,2000,2000
+F,Medstar Ambulance Incorporated,,CM61-BEAD-IL-BOTB-0182,1602 Oak Street,Chester,IL,62233,37.91825,-89.81973,50,2000,2000
+S,St Marys School,1012121197,CM61-BEAD-IL-BOTB-0182,835 Swanwick St,Chester,IL,62233,37.91155,-89.82466,50,2000,2000
+S,Faith Christian School,,CM61-BEAD-IL-BOTB-0182,2100 Stage St,Chester,IL,62233,37.92117,-89.80906,50,2000,2000
+P,Randolph County Housing Authority,,CM61-BEAD-IL-BOTB-0182,916  George Street,Chester,IL,62233,37.90989,-89.82178,50,2000,2000
+H,Coulterville Care Center,,CM61-BEAD-IL-BOTB-0248,13138 State Route 13,Coulterville,IL,62237,38.18599,-89.61249,50,2000,2000
+F,Coulterville Volunteer Community Fire Protection District,,CM61-BEAD-IL-BOTB-0058,329 East Maple Street,Coulterville,IL,62237,38.18742,-89.60405,50,2000,2000
+F,Coulterville Ambulance Service,,CM61-BEAD-IL-BOTB-0248,315 East Maple Street,Coulterville,IL,62237,38.18746,-89.60317,50,2000,2000
+F,Ellis Grove Fire Department,,CM61-BEAD-IL-BOTB-0004,501 Eggemeyer Plaza,Ellis Grove,IL,62241,38.01559,-89.9088,50,7000,7000
+F,Ellis Grove Police Department,,CM61-BEAD-IL-BOTB-0004,101 North Main Street,Ellis Grove,IL,62241,38.01112,-89.90821,50,7000,7000
+F,Evansville Police Department,,CM61-BEAD-IL-BOTB-0040,403 Spring Street,Evansville,IL,62242,38.09079,-89.93636,50,2000,2000
+F,Percy Police Department,,CM61-BEAD-IL-BOTB-0051,201 East Pine Street,Percy,IL,62272,38.01639,-89.61736,50,7000,7000
+F,Prairie Du Rocher Community Fire Department,,CM61-BEAD-IL-BOTB-0030,207 Henry Street,Prairie Du Rocher,IL,62277,38.08587,-90.09904,50,2000,2000
+H,Cedarhurst Of Sparta Mc,,CM61-BEAD-IL-BOTB-0248,217 N Market St,Sparta,IL,62286,38.12531,-89.70372,50,2000,2000
+H,Cedarhurst Of Sparta,,CM61-BEAD-IL-BOTB-0248,211 N. Market Street,Sparta,IL,62286,38.12477,-89.70382,50,2000,2000
+H,Convenient Care,,CM61-BEAD-IL-BOTB-0248,1300 North Market Street,Sparta,IL,62286,38.13835,-89.70182,50,2000,2000
+F,Sparta Police Department,,CM61-BEAD-IL-BOTB-0248,112 West Jackson Street,Sparta,IL,62286,38.12178,-89.70261,50,2000,2000
+F,Sparta Fire Department Station 2,,CM61-BEAD-IL-BOTB-0248,South Market Street,Sparta,IL,62286,38.1198,-89.70149,50,2000,2000
+F,Medstar Ambulance Incorporated,,CM61-BEAD-IL-BOTB-0248,315 East Church Street,Sparta,IL,62286,38.12729,-89.69956,50,2000,2000
+H,Randolph County Care Center,,CM61-BEAD-IL-BOTB-0248,312 West Belmont,Sparta,IL,62286,38.11708,-89.70647,50,2000,2000
+F,Medstar Ambulance Incorporated,,CM61-BEAD-IL-BOTB-0254,402 West Shawneetown Trail,Steeleville,IL,62288,38.01126,-89.66349,50,2000,2000
+F,Tilden Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0248,650 Butler Street,Tilden,IL,62292,38.21128,-89.68348,50,2000,2000
+F,Tilden Police Department,,CM61-BEAD-IL-BOTB-0248,381 Butler Street,Tilden,IL,62292,38.21149,-89.68027,50,2000,2000
+S,New Hebron Christian School,,CM61-BEAD-IL-BOTB-0006,10755 E 700Th Ave,Robinson,IL,62454,38.95315,-87.7433,50,1000,1000
+F,Hutsonville Township Fire Protection District Station 2 West York,,CM61-BEAD-IL-BOTB-0011,21947 North 1470Th Street,West York,IL,62478,39.17156,-87.67233,50,2000,2000
+F,Nauvoo Fire Protection District,,CM61-BEAD-IL-BOTB-0138,2015 Mulholland Street,Nauvoo,IL,62354,40.54995,-91.37017,50,2000,2000
+F,Nauvoo Police Department,,CM61-BEAD-IL-BOTB-0138,60 North Bluff Street,Nauvoo,IL,62354,40.55046,-91.3832,50,2000,2000
+F,Crete Township Fire Protection District Station One,,CM61-BEAD-IL-BOTB-0249,26730 South Stoney Island Avenue,Crete,IL,60417,41.40554,-87.57488,50,2000,2000
+F,Custer Township Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0014,21750 State Highway 113,Custer Park,IL,60481,41.24863,-88.13519,50,2000,2000
+F,Peotone Fire Protection District,1015742988,CM61-BEAD-IL-BOTB-0241,7550 West Joliet Road,Peotone,IL,60468,41.33982,-87.79455,40,2000,2000
+F,Breese Ambulance Service,,CM61-BEAD-IL-BOTB-0142,136 North Cherry Street,Breese,IL,62230,38.6075,-89.52998,50,2000,2000
+F,Wheatfield Township Fire Protection District,,CM61-BEAD-IL-BOTB-0243,19011 Stolletown Road,Carlyle,IL,62231,38.69732,-89.44708,50,2000,2000
+F,Huey - Ferrin - Boulder Fire Protection District,,CM61-BEAD-IL-BOTB-0250,250 North Railroad Street,Carlyle,IL,62231,38.60425,-89.29055,50,2000,2000
+F,Hoffman Fire Protection District,,CM61-BEAD-IL-BOTB-0239,105 South Oak Street,Hoffman,IL,62250,38.54063,-89.26284,50,2000,2000
+F,New Baden Ambulance Service,,CM61-BEAD-IL-BOTB-0237,100 East Hanover Street,New Baden,IL,62265,38.53535,-89.69896,50,2000,2000
+S,Kaskaskia College,,CM61-BEAD-IL-BOTB-0250,27210 College Rd,Centralia,IL,62801,38.56229,-89.19172,50,2000,2000
+F,Centralia Correctional Center,,CM61-BEAD-IL-BOTB-0250,9330 Shattuc Road,Centralia,IL,62801,38.55385,-89.19262,50,2000,2000
+F,Hoyleton Community Fire Protection District New Minden Station,,CM61-BEAD-IL-BOTB-0073,82 East Front Street,New Minden,IL,62263,38.43561,-89.36985,50,2000,2000
+F,Hoyleton Fire Protection District,,CM61-BEAD-IL-BOTB-0073,120 East Oak Street,Hoyleton,IL,62803,38.44304,-89.27231,50,2000,2000
+S,Hoyleton Education Center,,CM61-BEAD-IL-BOTB-0073,350 N Main St,Hoyleton,IL,62803,38.44672,-89.2737,50,2000,2000
+F,Ashley Fire Protection District Substation,,CM61-BEAD-IL-BOTB-0153,665 West Broadway Street,Dubois,IL,62831,38.22461,-89.21667,50,2000,2000
+F,Assumption Police Department,,CM61-BEAD-IL-BOTB-0283,110 West 2Nd Street,Assumption,IL,62510,39.51938,-89.05063,50,10000,10000
+S,Bond Primary,,CM61-BEAD-IL-BOTB-0283,404 Colegrove St Ste B,Assumption,IL,62510,39.52071,-89.05597,50,10000,10000
+S,Kemmerer Village School,,CM61-BEAD-IL-BOTB-0283,941 N 2500 E Rd,Assumption,IL,62510,39.48497,-89.0641,50,10000,10000
+F,Mount Auburn Fire Protection District,,CM61-BEAD-IL-BOTB-0287,319 West Arch Street,Mount Auburn,IL,62547,39.76227,-89.26693,50,10000,10000
+F,Mount Auburn Police Department,,CM61-BEAD-IL-BOTB-0287,312 South Broad Street,Mount Auburn,IL,62547,39.76322,-89.26161,50,10000,10000
+S,Faith Bible Christian Academy,,CM61-BEAD-IL-BOTB-0283,301 Mary St,Rosamond,IL,62083,39.38303,-89.1613,50,10000,10000
+F,Weldon Community Fire Protection District,,CM61-BEAD-IL-BOTB-0175,525 Maple Street,Weldon,IL,61882,40.12078,-88.75237,50,2000,2000
+F,Waynesville Fire Department,,CM61-BEAD-IL-BOTB-0061,217 2Nd Street,Waynesville,IL,61778,40.23944,-89.12361,50,2000,2000
+H,Pinckneyville Health Care Ctr,,CM61-BEAD-IL-BOTB-0077,708 Virginia Ct Box 205,Pinckneyville,IL,62274,38.07232,-89.39135,50,2000,2000
+H,Fairview Nursing Center,,CM61-BEAD-IL-BOTB-0077,602 East Jackson,Du Quoin,IL,62832,38.00234,-89.23183,50,2000,2000
+F,Du Quoin Impact Incarceration Program (Iip),,CM61-BEAD-IL-BOTB-0077,275 Agriland Acres Dr,Du Quoin,IL,62832,37.98327,-89.21713,50,2000,2000
+S,Pinckneyville Middle School,,CM61-BEAD-IL-BOTB-0077,700 E Water St,Pinckneyville,IL,62274,38.07869,-89.37224,50,2000,2000
+S,Christian Fellowship School,,CM61-BEAD-IL-BOTB-0077,616 Us Route 51,Du Quoin,IL,62832,38.00727,-89.24101,50,2000,2000
+S,St Bruno Catholic School,1025328189,CM61-BEAD-IL-BOTB-0077,210 N Gordon St,Pinckneyville,IL,62274,38.08317,-89.37968,50,2000,2000
+F,Duquoin Fire Department Station 1,,CM61-BEAD-IL-BOTB-0077,30 South Division Street,Duquoin,IL,62832,38.01029,-89.23814,50,2000,2000
+F,Pinckneyville Ambulance Service - Pinckneyville Station,,CM61-BEAD-IL-BOTB-0077,508 South Main Street,Pinckneyville,IL,62274,38.07521,-89.38165,50,2000,2000
+H,Fair Acres Nursing Home,,CM61-BEAD-IL-BOTB-0077,514 East Jackson,Du Quoin,IL,62832,38.00257,-89.23294,50,2000,2000
+F,Du Quoin Police Department,,CM61-BEAD-IL-BOTB-0077,304 East Poplar Street,Du Quoin,IL,62832,38.01033,-89.2358,50,2000,2000
+S,Rend Lake College - Murphy-Wall Pinckneyville Campus,1025331956,CM61-BEAD-IL-BOTB-0077,5680 State Route 154,Pinckneyville,IL,62274,38.08262,-89.33555,50,2000,2000
+F,Cutler Community Fire Protection District,,CM61-BEAD-IL-BOTB-0051,111 North Main Street,Cutler,IL,62238,38.03387,-89.56564,50,7000,7000
+F,Willisville Police Department,,CM61-BEAD-IL-BOTB-0051,906 Broadway Street,Willisville,IL,62997,37.98273,-89.58997,50,7000,7000
+F,Tamaroa Community Fire Protection District,,CM61-BEAD-IL-BOTB-0239,39 West 2Nd North Street,Tamaroa,IL,62888,38.14026,-89.23072,50,2000,2000
+H,Perry County Health Department,,CM61-BEAD-IL-BOTB-0077,907 South Main Street,Pinckneyville,IL,62274,38.07207,-89.38226,50,2000,2000
+F,Pinckneyville Correctional Center,,CM61-BEAD-IL-BOTB-0077,5835 State Route 154,Pinckneyville,IL,62274,38.0863,-89.32614,50,2000,2000
+F,Perry County Sheriff / Perry County Jail,,CM61-BEAD-IL-BOTB-0077,12 East Water Street,Pinckneyville,IL,62274,38.0798,-89.38139,50,2000,2000
+F,Pinckneyville Fire Department,,CM61-BEAD-IL-BOTB-0077,110 South Walnut Street,Pinckneyville,IL,62274,38.07884,-89.38273,50,2000,2000
+S,Pinckneyville Elem School,,CM61-BEAD-IL-BOTB-0077,301 W Mulberry St,Pinckneyville,IL,62274,38.07966,-89.38503,50,2000,2000
+F,Willisville Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0051,407 Peach Street,Willisville,IL,62997,37.98373,-89.59133,50,7000,7000
+F,Pinckneyville Ambulance Service - Willisville Station,,CM61-BEAD-IL-BOTB-0051,407 Peach Street,Willisville,IL,62997,37.98372,-89.5918,50,7000,7000
+F,Rantoul Fire Department Station 3,,CM61-BEAD-IL-BOTB-0284,1008 South Perimeter Road,Rantoul,IL,61866,40.28552,-88.13897,50,10000,10000
+F,Rantoul Fire Department Station 2,,CM61-BEAD-IL-BOTB-0284,500 North Maplewood Drive,Rantoul,IL,61866,40.31524,-88.13619,50,10000,10000
+F,Rantoul Police Department,,CM61-BEAD-IL-BOTB-0284,109 East Grove Avenue,Rantoul,IL,61866,40.31227,-88.15783,50,10000,10000
+C,Jesus Is The Way Ministries,,CM61-BEAD-IL-BOTB-0284,"602 Liberty Ave Rantoul, Il 61866",Rantoul,IL,61866,40.30313,-88.16076,50,10000,10000
+H,Villas Of Holly Brook Rantoul,,CM61-BEAD-IL-BOTB-0284,722 Stone Bridge Center Drive,Rantoul,IL,61866,40.30391,-88.17364,50,10000,10000
+F,Thomasboro Police Department,,CM61-BEAD-IL-BOTB-0284,101 Main Street,Thomasboro,IL,61878,40.23907,-88.19259,50,10000,10000
+S,Thomasboro Grade School,1028608860,CM61-BEAD-IL-BOTB-0284,201 N Phillips St,Thomasboro,IL,61878,40.24074,-88.18661,50,10000,10000
+F,Thomasboro Fire Protection District,,CM61-BEAD-IL-BOTB-0284,101 North Church Street,Thomasboro,IL,61878,40.23925,-88.18428,50,10000,10000
+F,Fisher Police Department,,CM61-BEAD-IL-BOTB-0278,108 West Front Street,Fisher,IL,61843,40.31798,-88.35011,50,8000,8000
+F,Sangamon Valley Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0278,104 East Sangamon Street,Fisher,IL,61843,40.31692,-88.34879,50,8000,8000
+F,Homer Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0284,501 North Main Street,Homer,IL,61849,40.03903,-87.9577,50,10000,10000
+F,Homer Police Department,,CM61-BEAD-IL-BOTB-0284,500 East Second Street,Homer,IL,61849,40.03828,-87.95192,50,10000,10000
+F,Homer Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0284,110 West Mary Street,Homer,IL,61849,40.03359,-87.95902,50,10000,10000
+F,Ogden Royal Fire Protection District,,CM61-BEAD-IL-BOTB-0284,105 South West Avenue,Ogden,IL,61859,40.11399,-87.9575,50,10000,10000
+F,Ogden - Royal Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0284,108 Railroad Street,Royal,IL,61871,40.19326,-87.97104,50,10000,10000
+F,Saint Joseph Stanton Fire Protection District,1028677452,CM61-BEAD-IL-BOTB-0284,222 East Warren Street,Saint Joseph,IL,61873,40.11353,-88.04116,50,10000,10000
+F,Seymour Village Fire Department,,CM61-BEAD-IL-BOTB-0043,304 South Main Street,Seymour,IL,61875,40.10449,-88.42581,50,2000,2000
+F,Sidney Fire Protection District,,CM61-BEAD-IL-BOTB-0284,302 South David Street,Sidney,IL,61877,40.02321,-88.07296,50,10000,10000
+H,Burnsides Community Health Ctr,,CM61-BEAD-IL-BOTB-0086,410 North Second St,Marshall,IL,62441,39.39165,-87.70358,50,2000,2000
+H,Willowbrook Of Marshall #1,,CM61-BEAD-IL-BOTB-0086,1002 North Second St,Marshall,IL,62441,39.39615,-87.70477,50,2000,2000
+F,Marshall Ambulance Service,,CM61-BEAD-IL-BOTB-0086,914 Ash Street,Marshall,IL,62441,39.39489,-87.69334,50,2000,2000
+S,H E L P Marshall,,CM61-BEAD-IL-BOTB-0125,815 S 9Th St,Marshall,IL,62441,39.38428,-87.69091,50,2000,2000
+F,Clark County Courthouse,,CM61-BEAD-IL-BOTB-0125,501 Archer Avenue,Marshall,IL,62441,39.38997,-87.69613,50,2000,2000
+H,Villas Of Holly Brook Marshall,,CM61-BEAD-IL-BOTB-0125,17050 North Quality Lime Road,Marshall,IL,62441,39.39832,-87.6669,50,2000,2000
+P,Housing Authority Of The County Of Clark,,CM61-BEAD-IL-BOTB-0086,208  Maple Street,Marshall,IL,62441,39.3871,-87.69829,50,2000,2000
+F,Marshall Police Department,,CM61-BEAD-IL-BOTB-0125,201 South Michigan Avenue,Marshall,IL,62441,39.39014,-87.69343,50,2000,2000
+F,Clark County Ambulance Service,1031305868,CM61-BEAD-IL-BOTB-0253,405 East Cumberland Street,Martinsville,IL,62442,39.33386,-87.87931,50,2000,2000
+H,Clark County Health Department,,CM61-BEAD-IL-BOTB-0253,997 North York Street,Martinsville,IL,62442,39.34824,-87.88376,50,2000,2000
+F,Martinsville Police Department,,CM61-BEAD-IL-BOTB-0253,19 West Cumberland Street,Martinsville,IL,62442,39.33276,-87.88279,50,2000,2000
+F,West Union Community Fire Protection District,,CM61-BEAD-IL-BOTB-0137,119 West Union Street,West Union,IL,62477,39.21618,-87.66694,50,2000,2000
+F,Clark County Ambulance Service,,CM61-BEAD-IL-BOTB-0137,107 West Union Street,West Union,IL,62477,39.21625,-87.6667,50,2000,2000
+F,Dora Township Fire Protection District,,CM61-BEAD-IL-BOTB-0173,32 West Freeland Street,Dalton City,IL,61925,39.71206,-88.80793,50,2000,2000
+F,Moultrie County Jail,,CM61-BEAD-IL-BOTB-0173,1505 West Hagerman Road,Sullivan,IL,61951,39.60772,-88.63054,50,2000,2000
+H,Marks Sunset Manor,,CM61-BEAD-IL-BOTB-0067,1044 Whittle,Olney,IL,62450,38.72056,-88.0843,50,7000,7000
+P,Housing Authority Of The County Of Richland,,CM61-BEAD-IL-BOTB-0067,129 E Scott Street,Olney,IL,62450,38.73681,-88.08402,50,7000,7000
+H,Lavender Ridge - Olney,,CM61-BEAD-IL-BOTB-0067,1304 N. East St.,Olney,IL,62450,38.74299,-88.07566,50,7000,7000
+F,Claremont - Bonpas Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0067,110 East North Avenue,Claremont,IL,62421,38.71982,-87.97134,50,7000,7000
+H,Fox River Apartments,,CM61-BEAD-IL-BOTB-0067,1016 Parker St,Olney,IL,62450,38.73855,-88.10186,50,7000,7000
+S,East Orchard Christian Academy,,CM61-BEAD-IL-BOTB-0067,5014 N Illinois 130,Olney,IL,62450,38.75336,-88.09353,50,7000,7000
+S,Patoka Jr High School,,CM61-BEAD-IL-BOTB-0250,1220 Kinoka Rd,Patoka,IL,62875,38.76436,-89.08519,50,2000,2000
+S,Patoka Elem School,,CM61-BEAD-IL-BOTB-0250,1220 Kinoka Rd,Patoka,IL,62875,38.76436,-89.08519,50,2000,2000
+S,Patoka Sr High School,,CM61-BEAD-IL-BOTB-0250,1220 Kinoka Rd,Patoka,IL,62875,38.76436,-89.08519,50,2000,2000
+F,Willow Hill Fire Department,,CM61-BEAD-IL-BOTB-0047,103 South Cumberland Street,Willow Hill,IL,62480,38.99579,-88.02194,50,2000,2000
+F,Henry Fire Protection District Station 3,,CM61-BEAD-IL-BOTB-0249,103 Center Street,Putnam,IL,61560,41.18112,-89.39561,50,2000,2000
+H,Putnam County Health Department,,CM61-BEAD-IL-BOTB-0249,220 East High Street,Hennepin,IL,61327,41.25323,-89.34519,50,2000,2000
+F,Granville - Hennepin Fire Protection District,1039994055,CM61-BEAD-IL-BOTB-0249,201 East High Street,Hennepin,IL,61327,41.25386,-89.34526,50,2000,2000
+F,Putnam Emergency Medical Services,,CM61-BEAD-IL-BOTB-0249,201 East High Street,Hennepin,IL,61327,41.25385,-89.34505,50,2000,2000
+F,Magnolia Fire Department,,CM61-BEAD-IL-BOTB-0249,107 North Chicago Street,Magnolia,IL,61336,41.11253,-89.1941,50,2000,2000
+F,Granville Police Department,,CM61-BEAD-IL-BOTB-0235,316 South Mccoy Street,Granville,IL,61326,41.26077,-89.22839,50,2000,2000
+S,Principia College,,CM61-BEAD-IL-BOTB-0034,1 Maybeck Place,Elsah,IL,62028,38.94893,-90.35007,50,2000,2000
+H,Wabash Christian Retirement,,CM61-BEAD-IL-BOTB-0068,216 College Boulevard,Carmi,IL,62821,38.08009,-88.16967,50,7000,7000
+H,Phoenix Rehabilitation Nursing,,CM61-BEAD-IL-BOTB-0068,615 W. Webb Street,Carmi,IL,62821,38.08288,-88.16571,50,7000,7000
+F,White County Ambulance Service,1052572418,CM61-BEAD-IL-BOTB-0068,314 East Cherry Street,Carmi,IL,62821,38.09149,-88.15872,50,7000,7000
+F,Carmi Police Department,,CM61-BEAD-IL-BOTB-0068,108 North Main Cross Street,Carmi,IL,62821,38.09155,-88.1588,50,7000,7000
+F,White County Sheriff / Carmi-White County Jail,,CM61-BEAD-IL-BOTB-0068,108 North Main Cross Street,Carmi,IL,62821,38.09144,-88.15893,50,7000,7000
+H,Enfield Rehab & Health Care C,,CM61-BEAD-IL-BOTB-0068,408 North Wilson Street,Enfield,IL,62835,38.10365,-88.33653,50,7000,7000
+F,Enfield Police Department,,CM61-BEAD-IL-BOTB-0068,115 East Main Street,Enfield,IL,62835,38.09937,-88.3376,50,7000,7000
+F,Norris City Police Department,,CM61-BEAD-IL-BOTB-0076,406 South Division Street,Norris City,IL,62869,37.9775,-88.32919,50,2000,2000
+F,Norris City Fire Protection District,,CM61-BEAD-IL-BOTB-0076,102 East Wabash Street,Norris City,IL,62869,37.98164,-88.32807,50,2000,2000
+S,Lick Creek Elem School,,CM61-BEAD-IL-BOTB-0279,7355 Lick Creek Rd,Buncombe,IL,62912,37.50221,-89.10512,50,2000,2000
+F,Ware - Wolf Lake Fire Protection District,,CM61-BEAD-IL-BOTB-0227,4960 State Highway 3 North,Wolf Lake,IL,62998,37.50386,-89.43819,50,2000,2000
+S,Shawnee High School,,CM61-BEAD-IL-BOTB-0227,3365 State Hwy 3 N,Wolf Lake,IL,62998,37.48721,-89.42452,50,2000,2000
+S,Shawnee Jr High School,,CM61-BEAD-IL-BOTB-0227,3365 State Hwy 3 N,Wolf Lake,IL,62998,37.48721,-89.42452,50,2000,2000
+S,Shawnee Elementary School,,CM61-BEAD-IL-BOTB-0227,3365 N State Route 3,Wolf Lake,IL,62998,37.48717,-89.42425,50,2000,2000
+P,Housing Authority Of Edgar County,,CM61-BEAD-IL-BOTB-0278,604 E Highland Drive,Paris,IL,61944,39.60484,-87.683,50,8000,8000
+F,Edgar County Courthouse,,CM61-BEAD-IL-BOTB-0278,115 West Court Street,Paris,IL,61944,39.61171,-87.69563,50,8000,8000
+F,Paris Fire Department,,CM61-BEAD-IL-BOTB-0278,213 West Washington Street,Paris,IL,61944,39.61042,-87.6979,50,8000,8000
+H,Twin Lakes Rehab & Health Care,,CM61-BEAD-IL-BOTB-0278,310 Eads Avenue,Paris,IL,61944,39.608,-87.67892,50,8000,8000
+H,Edgar County Health Department,,CM61-BEAD-IL-BOTB-0278,502 Shaw Avenue,Paris,IL,61944,39.60696,-87.69209,50,8000,8000
+H,Life'S Journey Sl Paris,,CM61-BEAD-IL-BOTB-0278,705 Kenton Avenue,Paris,IL,61944,39.6118,-87.68101,50,8000,8000
+H,Paris Health Care Center,,CM61-BEAD-IL-BOTB-0278,1011 North Main Street,Paris,IL,61944,39.626,-87.69483,50,8000,8000
+F,Edgar County Sheriff Department / Edgar County Jail,,CM61-BEAD-IL-BOTB-0278,228 North Central Avenue,Paris,IL,61944,39.61292,-87.69601,50,8000,8000
+F,Vermilion Fire Department,,CM61-BEAD-IL-BOTB-0046,309 Church Street,Vermilion,IL,61944,39.58098,-87.58934,50,2000,2000
+S,St Paul'S Lutheran School,,CM61-BEAD-IL-BOTB-0249,1780 Career Center Rd,Bourbonnais,IL,60914,41.12372,-87.88698,50,2000,2000
+H,Presence Our Lady Of Victory,,CM61-BEAD-IL-BOTB-0249,20 Briarcliff Lane,Bourbonnais,IL,60914,41.15414,-87.8941,50,2000,2000
+S,Paul Mitchell The School-Bradley,,CM61-BEAD-IL-BOTB-0249,1600 N. State Rt. 50 Room 522,Bourbonnais,IL,60914,41.17362,-87.8473,50,2000,2000
+H,Riverside Senior Life Bourb,,CM61-BEAD-IL-BOTB-0249,85 E. Burns Rd,Bourbonnais,IL,60914,41.18525,-87.87302,50,2000,2000
+H,Manorcare Of Kankakee,,CM61-BEAD-IL-BOTB-0014,900 West River Place,Kankakee,IL,60901,41.12534,-87.87679,50,2000,2000
+H,Presence Central And Suburban Hospitals Network,,CM61-BEAD-IL-BOTB-0014,500 W Court Street,Kankakee,IL,60901,41.12072,-87.87197,50,2000,2000
+F,Kankakee Fire Department Station 4,,CM61-BEAD-IL-BOTB-0014,100 North Fairmont Avenue,Kankakee,IL,60901,41.11984,-87.84044,50,2000,2000
+F,Kankakee Township Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0014,2215 South Kensington Avenue,Kankakee,IL,60901,41.09469,-87.87458,50,2000,2000
+F,Otto Township Fire Protection District,,CM61-BEAD-IL-BOTB-0008,100 West Chebanse Avenue,Chebanse,IL,60922,41.00265,-87.90954,50,7000,7000
+F,Grant Park Police Department,,CM61-BEAD-IL-BOTB-0249,100 East Taylor Street,Grant Park,IL,60940,41.24136,-87.64364,50,2000,2000
+F,Grant Park Fire Protection District,,CM61-BEAD-IL-BOTB-0249,107 West Curtis Street,Grant Park,IL,60940,41.2402,-87.64567,50,2000,2000
+H,Momence Meadows Nursing & Reh,,CM61-BEAD-IL-BOTB-0249,500 South Walnut Street,Momence,IL,60954,41.15485,-87.65961,50,2000,2000
+S,Unity Christian School,,CM61-BEAD-IL-BOTB-0014,920 W 2Nd St,Momence,IL,60954,41.16456,-87.67569,50,2000,2000
+H,"Stonecrest Manor, Inc",,CM61-BEAD-IL-BOTB-0249,110 Harvard Street,Momence,IL,60954,41.15885,-87.6649,50,2000,2000
+F,Momence Fire Protection District,,CM61-BEAD-IL-BOTB-0249,15 North Pine Street,Momence,IL,60954,41.16221,-87.66466,50,2000,2000
+F,Riverside Ambulance Incorporated,,CM61-BEAD-IL-BOTB-0249,16 North Pine Street,Momence,IL,60954,41.16216,-87.66463,50,2000,2000
+F,Momence Police Department,,CM61-BEAD-IL-BOTB-0249,123 West River Street,Momence,IL,60954,41.16185,-87.66378,50,2000,2000
+H,Heartland Of Henry,,CM61-BEAD-IL-BOTB-0249,1650 Indian Town Road,Henry,IL,61537,41.12497,-89.36516,50,2000,2000
+H,Country Comfort Henry,,CM61-BEAD-IL-BOTB-0249,615 Patricia Ln,Henry,IL,61537,41.12309,-89.36265,50,2000,2000
+S,Henry-Senachwine High School,,CM61-BEAD-IL-BOTB-0249,1023 College St,Henry,IL,61537,41.11583,-89.36827,50,2000,2000
+H,Asta Care Center Of Toluca,,CM61-BEAD-IL-BOTB-0249,101 East Via Ghiglieri,Toluca,IL,61369,41.0108,-89.13281,50,2000,2000
+S,Fieldcrest Intermediate School,,CM61-BEAD-IL-BOTB-0249,306 N Maple St,Toluca,IL,61369,41.0045,-89.12663,50,2000,2000
+F,Lacon - Sparland Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0249,408 3Rd Street,Sparland,IL,61565,41.03209,-89.44122,50,2000,2000
+F,Henry Police Department,,CM61-BEAD-IL-BOTB-0249,218 Railroad Avenue,Henry,IL,61537,41.11009,-89.36646,50,2000,2000
+F,Henry Fire Protection District,,CM61-BEAD-IL-BOTB-0249,220 Railroad Avenue,Henry,IL,61537,41.11013,-89.36652,50,2000,2000
+F,Henry Community Area Ambulance Service,,CM61-BEAD-IL-BOTB-0249,216 Railroad Avenue,Henry,IL,61537,41.11009,-89.36646,50,2000,2000
+F,Varna Fire Protection District,,CM61-BEAD-IL-BOTB-0249,50 Chestnut Street,Varna,IL,61375,41.03357,-89.22436,50,2000,2000
+F,Ridge Lake Fire Protection District,,CM61-BEAD-IL-BOTB-0206,22022 County Road 2300 North,Topeka,IL,61567,40.39234,-89.91533,50,2000,2000
+F,Mid Piatt County Fire Protection District,1065942969,CM61-BEAD-IL-BOTB-0025,1220 East Old Route 47,White Heath,IL,61884,40.08489,-88.51726,50,2000,2000
+S,Deland-Weldon High School,,CM61-BEAD-IL-BOTB-0175,304 E Il Route 10,De Land,IL,61839,40.1281,-88.68672,50,2000,2000
+F,Cisco Fire Protection District,,CM61-BEAD-IL-BOTB-0027,325 North Main Street,Cisco,IL,61830,40.01389,-88.72638,50,2000,2000
+F,Cedar Point Police Department,,CM61-BEAD-IL-BOTB-0249,203 Oak Street,Cedar Point,IL,61316,41.26368,-89.12508,50,2000,2000
+F,Cedar Point Fire Department,,CM61-BEAD-IL-BOTB-0249,201 Oak Street,Cedar Point,IL,61316,41.26406,-89.12485,50,2000,2000
+S,Deer Park C C Elem School,,CM61-BEAD-IL-BOTB-0235,2350 E 1025Th Rd,Ottawa,IL,61350,41.27307,-88.96604,50,2000,2000
+F,Smithboro Fire Protection District,,CM61-BEAD-IL-BOTB-0243,307 East 3Rd Street,Smithboro,IL,62284,38.89655,-89.33703,50,2000,2000
+H,Cedarhurst Of Greenville,,CM61-BEAD-IL-BOTB-0243,1200 E. Harris Avenue,Greenville,IL,62246,38.88794,-89.39649,50,2000,2000
+S,Bond County Cusd 2 Early Childhood Center,,CM61-BEAD-IL-BOTB-0243,1318 E State Route 140,Greenville,IL,62246,38.90126,-89.39341,50,2000,2000
+F,Bond County Courthouse,,CM61-BEAD-IL-BOTB-0168,200 West College Avenue,Greenville,IL,62246,38.89245,-89.41292,50,2000,2000
+F,Bond County Emergency Medical Services,,CM61-BEAD-IL-BOTB-0243,200 Health Care Drive,Greenville,IL,62246,38.90338,-89.40763,50,2000,2000
+S,Bond Cty Comm Unit 2 High School,,CM61-BEAD-IL-BOTB-0243,1000 E State Route 140,Greenville,IL,62246,38.90119,-89.39921,50,2000,2000
+H,Helia Healthcare Of Greenville,,CM61-BEAD-IL-BOTB-0243,400 East Hillview Avenue,Greenville,IL,62246,38.87558,-89.40765,50,2000,2000
+F,Greenville Fire Protection District,,CM61-BEAD-IL-BOTB-0243,1110 East Harris Avenue,Greenville,IL,62246,38.88691,-89.39768,50,2000,2000
+H,Bond County Health Department,,CM61-BEAD-IL-BOTB-0168,1520 South 4Th Street,Greenville,IL,62246,38.87845,-89.41325,50,2000,2000
+P,Housing Authority Of The County Of Bond,,CM61-BEAD-IL-BOTB-0168,220 E Winter Avenue,Greenville,IL,62246,38.88942,-89.40996,50,2000,2000
+F,Greenville Police Department,,CM61-BEAD-IL-BOTB-0168,404 South Third Street,Greenville,IL,62246,38.88917,-89.41313,50,2000,2000
+S,Greenville University,,CM61-BEAD-IL-BOTB-0168,315 E. College Ave.,Greenville,IL,62246,38.89534,-89.40898,50,2000,2000
+F,Keyesport Fire Protection District,1068770493,CM61-BEAD-IL-BOTB-0243,901 Mulberry Street,Keyesport,IL,62253,38.74295,-89.27319,50,2000,2000
+F,Pocahontas - Old Ripley Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0168,1003 Main Street,Old Ripley,IL,62275,38.88914,-89.57043,50,2000,2000
+F,Davis Fire Protection District,,CM61-BEAD-IL-BOTB-0249,602 North Stanton Street,Davis,IL,61019,42.42383,-89.4142,50,2000,2000
+F,German Valley Police Department,,CM61-BEAD-IL-BOTB-0249,65 State Street,German Valley,IL,61039,42.21398,-89.47469,50,2000,2000
+F,German Valley Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0249,600 Church Street,German Valley,IL,61039,42.21563,-89.48496,50,2000,2000
+F,Freeport Rural Fire Protection District Station 3,,CM61-BEAD-IL-BOTB-0033,4500 West Pearl City Road,Freeport,IL,61032,42.27919,-89.70083,50,2000,2000
+F,Freeport Rural Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0033,3039 South Baileyville Road,Freeport,IL,61032,42.25716,-89.60084,50,2000,2000
+F,German Valley Fire Protection District Station 2,1073750219,CM61-BEAD-IL-BOTB-0249,1279 South Rock City Road,Ridott,IL,61067,42.28561,-89.47477,50,2000,2000
+F,Tri - District Emergency Ambulance Service,,CM61-BEAD-IL-BOTB-0256,Main Street,Rock City,IL,61070,42.41153,-89.46904,50,5000,5000
+F,Rock City Fire Protection District,,CM61-BEAD-IL-BOTB-0256,7600 North Rock City Road,Rock City,IL,61070,42.4127,-89.47754,50,5000,5000
+F,Winslow Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0280,202 Carver Street,Winslow,IL,61089,42.49233,-89.79125,50,5000,5000
+S,North Side Elem School,1074655731,CM61-BEAD-IL-BOTB-0007,806 N 1St St,Fairfield,IL,62837,38.38722,-88.35912,50,1000,1000
+F,Fairfield Rural Fire Department,,CM61-BEAD-IL-BOTB-0007,109 Southeast 9Th Street,Fairfield,IL,62837,38.38268,-88.34943,50,1000,1000
+F,Bellmont Fire Protection District,,CM61-BEAD-IL-BOTB-0005,102 South Freetrade Street,Bellmont,IL,62811,38.38427,-87.91337,50,7000,7000
+F,Keensburg Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0005,6108 3Rd Street,Keensburg,IL,62852,38.35119,-87.86827,50,7000,7000
+F,Allendale Rural Fire Protection District,,CM61-BEAD-IL-BOTB-0063,404 East Main Street,Allendale,IL,62410,38.52599,-87.70829,50,2000,2000
+F,Benson Community Fire Protection District,,CM61-BEAD-IL-BOTB-0148,418 Front Street,Benson,IL,61516,40.85041,-89.12013,50,2000,2000
+F,Benson Ambulance Service,,CM61-BEAD-IL-BOTB-0148,416 Front Street,Benson,IL,61516,40.85057,-89.12049,50,2000,2000
+S,Wcsea-Benson,,CM61-BEAD-IL-BOTB-0148,131 S Reiter St,Benson,IL,61516,40.8491,-89.12441,50,2000,2000
+H,Maple Lawn Health Center,,CM61-BEAD-IL-BOTB-0069,700 North Main Street,Eureka,IL,61530,40.73117,-89.27464,50,7000,7000
+F,Eureka - Goodfield Fire Protection District - Eureka Station,1079047869,CM61-BEAD-IL-BOTB-0148,211 North Main Street,Eureka,IL,61530,40.7228,-89.27246,50,2000,2000
+F,Eureka Police Department,,CM61-BEAD-IL-BOTB-0148,210 North Main Street,Eureka,IL,61530,40.7228,-89.27327,50,2000,2000
+H,Carle Eureka Hospital,,CM61-BEAD-IL-BOTB-0148,101 South Major Street,Eureka,IL,61530,40.72139,-89.27159,50,2000,2000
+H,Woodford County Health Department,,CM61-BEAD-IL-BOTB-0148,1831 South Main Street,Eureka,IL,61530,40.70405,-89.27068,50,2000,2000
+S,Eureka College,,CM61-BEAD-IL-BOTB-0148,300 E. College Avenue,Eureka,IL,61530,40.71304,-89.26895,50,2000,2000
+H,Apostolic Chr Home Of Eureka,,CM61-BEAD-IL-BOTB-0148,610 Cruger,Eureka,IL,61530,40.71868,-89.28102,50,2000,2000
+S,Countryside Private School Inc,,CM61-BEAD-IL-BOTB-0148,775 County Road 1700 E,Eureka,IL,61530,40.72195,-89.21432,50,2000,2000
+P,Woodford County Housing Authority,,CM61-BEAD-IL-BOTB-0148,410 E Eureka Avenue,Eureka,IL,61530,40.71958,-89.26782,50,2000,2000
+S,Centennial School,,CM61-BEAD-IL-BOTB-0194,135 W 5Th St,El Paso,IL,61738,40.74401,-89.01941,50,2000,2000
+H,El Paso Health Care Center,,CM61-BEAD-IL-BOTB-0194,850 East Second Street,El Paso,IL,61738,40.74021,-89.00337,50,2000,2000
+F,El Paso Police Department,,CM61-BEAD-IL-BOTB-0194,540 East Main Street,El Paso,IL,61738,40.73693,-89.00748,50,2000,2000
+F,El Paso Emergency Squad,,CM61-BEAD-IL-BOTB-0194,195 South Orange Street,El Paso,IL,61738,40.73662,-89.00808,50,2000,2000
+H,Heritage Health-El Paso,,CM61-BEAD-IL-BOTB-0194,555 E. Clay,El Paso,IL,61738,40.73454,-89.00773,50,2000,2000
+F,El Paso Fire Department,,CM61-BEAD-IL-BOTB-0194,700 South Fayette Street,El Paso,IL,61738,40.731,-89.02518,50,2000,2000
+S,Jefferson Park School,,CM61-BEAD-IL-BOTB-0194,250 W 3Rd St,El Paso,IL,61738,40.74095,-89.02015,50,2000,2000
+F,Secor Community Fire Protection District,,CM61-BEAD-IL-BOTB-0148,400 East Van Alstine Street,Secor,IL,61771,40.74198,-89.13536,50,2000,2000
+H,Arbor Rose Of Arcola,,CM61-BEAD-IL-BOTB-0278,106 East 2Nd South Street,Arcola,IL,61910,39.67922,-88.30866,50,8000,8000
+F,Latham Fire Protection District,,CM61-BEAD-IL-BOTB-0172,271 North Macon Street,Latham,IL,62543,39.96723,-89.16189,50,2000,2000
+F,Beaverville Fire Protection District,,CM61-BEAD-IL-BOTB-0008,108 Donovan Avenue,Beaverville,IL,60912,40.95485,-87.65553,50,7000,7000
+F,Chebanse Police Department,,CM61-BEAD-IL-BOTB-0008,275 South Oak Street,Chebanse,IL,60922,41.00097,-87.90931,50,7000,7000
+F,Chebanse Township Rural Fire Protection District,,CM61-BEAD-IL-BOTB-0008,325 West 3Rd Avenue,Clifton,IL,60927,40.9358,-87.93806,50,7000,7000
+H,A Merkle-C Knipprath N H,,CM61-BEAD-IL-BOTB-0008,1190 E 2900 North Road,Clifton,IL,60927,40.93089,-87.90629,50,7000,7000
+F,Martinton Fire Protection District,,CM61-BEAD-IL-BOTB-0008,2129 East 2800 North Road,Martinton,IL,60951,40.91878,-87.72538,50,7000,7000
+F,Onarga Police Department,,CM61-BEAD-IL-BOTB-0278,113 West Seminary Avenue,Onarga,IL,60955,40.71489,-88.00775,50,8000,8000
+F,Onarga Fire Protection District,,CM61-BEAD-IL-BOTB-0278,117 East Lincoln Street,Onarga,IL,60955,40.71628,-88.00568,50,8000,8000
+F,Dixon Rural Fire Station 2,,CM61-BEAD-IL-BOTB-0249,8110 South Main Street,Dixon,IL,61021,41.89923,-89.41431,50,2000,2000
+F,Ogle - Lee Fire Protection District - Rochelle Fire Department,,CM61-BEAD-IL-BOTB-0018,401 5Th Avenue,Rochelle,IL,61068,41.92415,-89.06566,50,2000,2000
+F,Rochelle Police Department,,CM61-BEAD-IL-BOTB-0018,416 North 6Th Street,Rochelle,IL,61068,41.92359,-89.06793,50,2000,2000
+F,Ogle - Lee Fire Protection District Hillcrest Fire Department,1084700577,CM61-BEAD-IL-BOTB-0018,223 Powers Road,Rochelle,IL,61068,41.9534,-89.06529,50,2000,2000
+F,Ogle - Lee Fire Protection District Flagg Center Volunteer Fire Department,1084700890,CM61-BEAD-IL-BOTB-0281,5288 South Center Road,Rochelle,IL,61068,41.94144,-89.12271,50,5000,5000
+S,Rochelle Focus House,,CM61-BEAD-IL-BOTB-0158,3279 S Il Route 251,Rochelle,IL,61068,41.97489,-89.06421,50,2000,2000
+S,Rochelle Twp High School,,CM61-BEAD-IL-BOTB-0018,1401 Flagg Rd,Rochelle,IL,61068,41.94273,-89.07788,50,2000,2000
+F,Hillcrest Police Department,,CM61-BEAD-IL-BOTB-0018,204 Hillcrest Avenue,Rochelle,IL,61068,41.95073,-89.06761,50,2000,2000
+S,St Paul Lutheran School,,CM61-BEAD-IL-BOTB-0018,1415 10Th Ave,Rochelle,IL,61068,41.93082,-89.07786,50,2000,2000
+H,Rochelle Rehab & Healthcare Cr,,CM61-BEAD-IL-BOTB-0018,900 North Third Street,Rochelle,IL,61068,41.92864,-89.06438,50,2000,2000
+H,Rochelle Community Hospital,,CM61-BEAD-IL-BOTB-0018,900 N 2Nd St,Rochelle,IL,61068,41.92831,-89.06343,50,2000,2000
+F,Mvk Ambulance Service,,CM61-BEAD-IL-BOTB-0152,606 Front Street,Mazon,IL,60444,41.23977,-88.42331,50,2000,2000
+F,Ogle - Lee Fire Protection District Steward Fire Department,,CM61-BEAD-IL-BOTB-0281,311 Main Street,Steward,IL,60553,41.84788,-89.01976,50,5000,5000
+F,Ashton Fire Protection District,,CM61-BEAD-IL-BOTB-0018,704 Main Street,Ashton,IL,61006,41.86638,-89.22287,50,2000,2000
+F,Dixon Rural Fire Protection District Station 2 Nachusa,,CM61-BEAD-IL-BOTB-0249,1251 Market Street,Nachusa,IL,61057,41.83263,-89.38989,50,2000,2000
+F,Compton Fire Department,1090422848,CM61-BEAD-IL-BOTB-0281,339 West Cherry Street,Compton,IL,61318,41.69343,-89.08662,50,5000,5000
+F,Paw Paw Fire Protection District,,CM61-BEAD-IL-BOTB-0281,244 Elizabeth Street,Paw Paw,IL,61353,41.68787,-88.9799,50,5000,5000
+F,West Brooklyn Fire Department,,CM61-BEAD-IL-BOTB-0281,2506 Johnson Street,West Brooklyn,IL,61378,41.69391,-89.14846,50,5000,5000
+F,Chenoa Police Department,,CM61-BEAD-IL-BOTB-0278,201 South Green Street,Chenoa,IL,61726,40.74391,-88.72045,50,8000,8000
+F,Chenoa Fire Protection District,,CM61-BEAD-IL-BOTB-0278,920 East Cemetery Avenue,Chenoa,IL,61726,40.74122,-88.71007,50,8000,8000
+F,Chenoa Ambulance Service,,CM61-BEAD-IL-BOTB-0278,920 East Cemetery Avenue,Chenoa,IL,61726,40.74139,-88.70961,50,8000,8000
+F,Bellflower Police Department,,CM61-BEAD-IL-BOTB-0121,210 North Latcha Street,Bellflower,IL,61724,40.34175,-88.52589,50,2000,2000
+F,Danvers Emergency And Rescue Service,,CM61-BEAD-IL-BOTB-0061,208 East Main Street,Danvers,IL,61732,40.52799,-89.17543,50,2000,2000
+F,Danvers Police Department,,CM61-BEAD-IL-BOTB-0061,105 South Broadway Street,Danvers,IL,61732,40.52793,-89.17485,50,2000,2000
+S,Cornerstone Christian Academy Of Mclean County,,CM61-BEAD-IL-BOTB-0270,22017 E 1200 N Rd,Bloomington,IL,61705,40.45636,-88.84231,50,10000,10000
+F,Saybrook Fire Department,,CM61-BEAD-IL-BOTB-0121,10834 North 3800 East,Saybrook,IL,61770,40.43942,-88.53663,50,2000,2000
+S,Altamont Lutheran Interparish School,,CM61-BEAD-IL-BOTB-0226,7 S Edwards St,Altamont,IL,62411,39.0597,-88.74562,50,2000,2000
+H,Lutheran Care Center,,CM61-BEAD-IL-BOTB-0226,702 West Cumberland,Altamont,IL,62411,39.05279,-88.75281,50,2000,2000
+F,Altamont Fire Protection District,,CM61-BEAD-IL-BOTB-0226,109 West Jefferson Avenue,Altamont,IL,62411,39.06188,-88.74997,50,2000,2000
+F,Gieseking Ambulance Service,,CM61-BEAD-IL-BOTB-0226,208 North 2Nd Street,Altamont,IL,62411,39.06212,-88.74954,50,2000,2000
+F,Altamont Police Department,,CM61-BEAD-IL-BOTB-0226,202 North 2Nd Street,Altamont,IL,62411,39.06213,-88.74952,50,2000,2000
+F,Effingham Water Authority Police Department,,CM61-BEAD-IL-BOTB-0226,9352 East Park Lane,Effingham,IL,62401,39.12484,-88.62124,50,2000,2000
+F,Edgewood Bi - County Fire Department,,CM61-BEAD-IL-BOTB-0007,306 Oak Street,Edgewood,IL,62426,38.92075,-88.66262,50,1000,1000
+F,Air Evac Lifeteam,,CM61-BEAD-IL-BOTB-0007,6945 North United States Highway 45,Watson,IL,62473,39.01669,-88.54344,50,1000,1000
+F,New Haven Fire Department,,CM61-BEAD-IL-BOTB-0076,143 Ford Street,New Haven,IL,62867,37.90571,-88.1287,50,2000,2000
+F,Omaha Fire Department,,CM61-BEAD-IL-BOTB-0076,185 Harrell Avenue,Omaha,IL,62871,37.89137,-88.3012,50,2000,2000
+H,Autumn Fields Adult Community,,CM61-BEAD-IL-BOTB-0209,325 E. Orange St.,Hoopeston,IL,60942,40.45841,-87.6671,50,2000,2000
+S,Danville Area Community College - Hoopeston Campus,,CM61-BEAD-IL-BOTB-0209,847 E. Orange Street,Hoopeston,IL,60942,40.45862,-87.65984,50,2000,2000
+H,Hoopeston Community Memorial Hospital,,CM61-BEAD-IL-BOTB-0209,701 E Orange St,Hoopeston,IL,60942,40.45869,-87.65973,50,2000,2000
+F,Hoopeston Community Ambulance Service,,CM61-BEAD-IL-BOTB-0209,411 West Main Street,Hoopeston,IL,60942,40.46697,-87.67606,50,2000,2000
+H,Heritage Health-Hoopeston,,CM61-BEAD-IL-BOTB-0209,423 North Dixie Highway,Hoopeston,IL,60942,40.4724,-87.68947,50,2000,2000
+H,Osf Healthcare System,,CM61-BEAD-IL-BOTB-0209,812 North Logan Ave,Danville,IL,61832,40.13783,-87.64543,40,2000,2000
+S,Lakeview College Of Nursing,,CM61-BEAD-IL-BOTB-0209,903 N Logan Ave,Danville,IL,61832,40.13854,-87.64446,40,2000,2000
+F,Medix Emergency Medical Services Incorporated,,CM61-BEAD-IL-BOTB-0209,812 North Franklin Street,Danville,IL,61832,40.13755,-87.63318,40,2000,2000
+H,Veterans Affairs Illiana Health Care System,,CM61-BEAD-IL-BOTB-0244,1900 E. Main,Danville,IL,61832,40.12327,-87.58695,50,2000,2000
+H,Autumn Fields Of Tilton,,CM61-BEAD-IL-BOTB-0244,316 E 14Th St,Tilton,IL,61833,40.10129,-87.62908,50,2000,2000
+H,Colonial Manor,,CM61-BEAD-IL-BOTB-0209,620 Warrington Avenue,Danville,IL,61832,40.12527,-87.6548,40,2000,2000
+C,Danville ,,CM61-BEAD-IL-BOTB-0209,407 N Franklin,Danville,IL,61832,40.13116,-87.63244,40,2000,2000
+F,Danville Police Department,,CM61-BEAD-IL-BOTB-0244,2 East South Street,Danville,IL,61832,40.12183,-87.62944,50,2000,2000
+F,Vermilion County Metropolitan Enforcement Group,,CM61-BEAD-IL-BOTB-0244,2 East South Street,Danville,IL,61832,40.122,-87.62938,50,2000,2000
+F,Vermilion County Sheriffs Department / Vermillion County Jail,,CM61-BEAD-IL-BOTB-0244,2 East South Street,Danville,IL,61832,40.12184,-87.62918,50,2000,2000
+F,Lynch Fire Protection District 14Th Street Station,,CM61-BEAD-IL-BOTB-0244,332 East 14Th Street,Danville,IL,61833,40.10168,-87.62904,50,2000,2000
+F,Vermilion County Juvenile Detention Center,,CM61-BEAD-IL-BOTB-0209,150 E. Sager,Danville,IL,61832,40.13132,-87.62851,40,2000,2000
+F,Danville Fire Department Station 3 Headquarters,,CM61-BEAD-IL-BOTB-0244,1111 North Griffin Street,Danville,IL,61832,40.14356,-87.60265,50,2000,2000
+F,Tilton Police Department,,CM61-BEAD-IL-BOTB-0244,1001 Tilton Road,Tilton,IL,61833,40.10649,-87.63904,50,2000,2000
+F,Tilton Fire And Rescue Station 1,,CM61-BEAD-IL-BOTB-0244,121 West 5Th Street,Tilton,IL,61833,40.1019,-87.65098,50,2000,2000
+S,Tricoci University Of Beauty Culture-Danville,,CM61-BEAD-IL-BOTB-0244,2500 Georgetown Rd,Danville,IL,61832,40.07599,-87.63453,50,2000,2000
+F,Lynch Fire Protection District - Perrysville Station,,CM61-BEAD-IL-BOTB-0244,2315 Perrysville Road,Danville,IL,61834,40.10845,-87.58496,50,2000,2000
+F,Fithian Police Department,,CM61-BEAD-IL-BOTB-0284,202 North Main Street,Fithian,IL,61844,40.11533,-87.87301,50,10000,10000
+F,Fithian - Muncie - Collison Fire Protection District,,CM61-BEAD-IL-BOTB-0284,108 North Adams Street,Fithian,IL,61844,40.1146,-87.87427,50,10000,10000
+F,Oakwood Emergency Rescue Service,,CM61-BEAD-IL-BOTB-0208,102 Lake Bluff Drive,Oakwood,IL,61858,40.10351,-87.77629,50,2000,2000
+F,Oakwood Fire Protection District,,CM61-BEAD-IL-BOTB-0208,527 South Oakwood Street,Oakwood,IL,61858,40.10817,-87.77868,50,2000,2000
+F,Oakwood Police Department,,CM61-BEAD-IL-BOTB-0208,106 South Scott Street,Oakwood,IL,61858,40.11533,-87.77651,50,2000,2000
+F,Potomac Police Department,,CM61-BEAD-IL-BOTB-0209,310 West State Street,Potomac,IL,61865,40.30584,-87.80725,50,2000,2000
+F,Pleasant Hill Fire Protection District,,CM61-BEAD-IL-BOTB-0048,405 Bottom Street,Pleasant Hill,IL,62366,39.4446,-90.87555,50,2000,2000
+F,Pleasant Hill Police Department,,CM61-BEAD-IL-BOTB-0048,104 West Quincy Street,Pleasant Hill,IL,62366,39.44371,-90.87235,50,2000,2000
+S,Dekalb High School,1117638744,CM61-BEAD-IL-BOTB-0037,501 W Dresser Rd,Dekalb,IL,60115,41.95461,-88.75856,50,2000,2000
+S,Malta Elementary School,,CM61-BEAD-IL-BOTB-0037,5068 Il Route 38,Malta,IL,60150,41.9348,-88.86169,50,2000,2000
+S,Kishwaukee College,,CM61-BEAD-IL-BOTB-0037,21193 Malta Rd,Malta,IL,60150,41.93823,-88.88052,50,2000,2000
+F,Malta Fire Protection District,1117652641,CM61-BEAD-IL-BOTB-0037,308 East Jefferson Street,Malta,IL,60150,41.93109,-88.861,50,2000,2000
+S,Montessori Childrens House Of Sycamore And Dekalb,,CM61-BEAD-IL-BOTB-0037,26555 Brickville Rd,Sycamore,IL,60178,42.01774,-88.70574,50,2000,2000
+F,Hinckley Fire Protection District,,CM61-BEAD-IL-BOTB-0088,911 North Sycamore Street,Hinckley,IL,60520,41.77931,-88.64185,50,2000,2000
+F,Waterman Police Department,,CM61-BEAD-IL-BOTB-0183,215 West Adams Street,Waterman,IL,60556,41.7681,-88.7756,50,2000,2000
+F,Bonnie Police Department,,CM61-BEAD-IL-BOTB-0074,270 South Railroad Street,Bonnie,IL,62816,38.20316,-88.90265,50,2000,2000
+F,Jefferson Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0074,303 West 3Rd Street,Ina,IL,62846,38.15083,-88.9069,50,2000,2000
+F,Big Muddy River Correctional Center,,CM61-BEAD-IL-BOTB-0074,251 North Illinois Highway 37,Ina,IL,62846,38.13229,-88.90813,50,2000,2000
+S,Rend Lake College,,CM61-BEAD-IL-BOTB-0074,468 N Ken Gray Pkwy,Ina,IL,62846,38.13148,-88.91828,50,2000,2000
+F,Rend Lake College Police,,CM61-BEAD-IL-BOTB-0074,468 North Ken Gray Parkway,Ina,IL,62846,38.13051,-88.92161,50,2000,2000
+S,Mcclellan Elementary School,,CM61-BEAD-IL-BOTB-0074,9475 N Il Highway 148,Mount Vernon,IL,62864,38.26346,-88.94928,50,2000,2000
+F,Air Evac Lifeteam - 11,,CM61-BEAD-IL-BOTB-0074,300 Aviation Drive,Mount Vernon,IL,62864,38.31943,-88.85191,50,2000,2000
+F,Waltonville Fire Protection District,,CM61-BEAD-IL-BOTB-0074,304 East Main Street,Waltonville,IL,62894,38.20871,-89.03759,50,2000,2000
+S,Waltonville High School,,CM61-BEAD-IL-BOTB-0074,804 W Knob St,Waltonville,IL,62894,38.21307,-89.05033,50,2000,2000
+F,Saint Peter Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0226,301 East 3Rd Street,Saint Peter,IL,62880,38.86816,-88.85108,50,2000,2000
+H,Fayette County Health Department,,CM61-BEAD-IL-BOTB-0252,509 West Edwards Street,Vandalia,IL,62471,38.9588,-89.09661,50,2000,2000
+H,Willowbrook Of Vandalia #1,,CM61-BEAD-IL-BOTB-0252,1125 Sunset Drive,Vandalia,IL,62471,38.97294,-89.11601,50,2000,2000
+F,Ramsey Fire Protection District,,CM61-BEAD-IL-BOTB-0243,122 West 6Th Street,Ramsey,IL,62080,39.14089,-89.10913,50,2000,2000
+S,St Peters Lutheran School,,CM61-BEAD-IL-BOTB-0226,701 E 3Rd St,Saint Peter,IL,62880,38.86556,-88.84632,50,2000,2000
+F,Fayette County Sheriffs Department / Fayette County Jail,,CM61-BEAD-IL-BOTB-0252,221 South 7Th Street,Vandalia,IL,62471,38.96019,-89.09929,50,2000,2000
+H,Fayette County Hospital,,CM61-BEAD-IL-BOTB-0252,650 W Taylor St,Vandalia,IL,62471,38.96985,-89.09863,50,2000,2000
+F,Saint Peter Police Department,,CM61-BEAD-IL-BOTB-0226,704 West 3Rd Street,Saint Peter,IL,62880,38.86774,-88.86259,50,2000,2000
+F,Ramsey Police Department,1118446329,CM61-BEAD-IL-BOTB-0243,401 South Superior Street,Ramsey,IL,62080,39.14097,-89.10874,50,2000,2000
+F,Alexander County Ambulance Service,,CM61-BEAD-IL-BOTB-0227,26711 State Highway 3,Olive Branch,IL,62969,37.16686,-89.34925,50,2000,2000
+S,Olive Branch Christian Academy,,CM61-BEAD-IL-BOTB-0227,22461 Railroad St,"Olive Branch,",IL,62969,37.16851,-89.35317,50,2000,2000
+F,Cairo Police Department,1123615926,CM61-BEAD-IL-BOTB-0227,1501 Washington Avenue,Cairo,IL,62914,37.00245,-89.17287,50,2000,2000
+F,Cairo Fire Department,,CM61-BEAD-IL-BOTB-0227,1513 Washington Avenue,Cairo,IL,62914,37.00269,-89.1732,50,2000,2000
+F,Alexander County Emergency Medical Services,1123615926,CM61-BEAD-IL-BOTB-0227,1513 Washington Avenue,Cairo,IL,62914,37.00245,-89.17286,50,2000,2000
+P,Alexander County Housing Authority,,CM61-BEAD-IL-BOTB-0227,1100 Halliday Avenue,Cairo,IL,62914,37.00311,-89.16744,50,2000,2000
+F,Alexander County Sheriffs Office,,CM61-BEAD-IL-BOTB-0227,2000 Washington Avenue,Cairo,IL,62914,37.0054,-89.1762,50,2000,2000
+F,Alexander County Courthouse,,CM61-BEAD-IL-BOTB-0227,2000 Washington Avenue,Cairo,IL,62914,37.00544,-89.17622,50,2000,2000
+S,Five County Reg Voc System,,CM61-BEAD-IL-BOTB-0227,130 Washington Ave,Tamms,IL,62988,37.23145,-89.27096,50,2000,2000
+S,Five County Reg Voc Center,,CM61-BEAD-IL-BOTB-0227,130 Washington St,Tamms,IL,62988,37.23159,-89.27103,50,2000,2000
+H,H & S Care Center,,CM61-BEAD-IL-BOTB-0227,310 Third Street,Tamms,IL,62988,37.23147,-89.2709,50,2000,2000
+F,Fillmore Community Fire Protection District,,CM61-BEAD-IL-BOTB-0243,215 North Main Street,Fillmore,IL,62032,39.11685,-89.27902,50,2000,2000
+F,Coffeen Fire Department,,CM61-BEAD-IL-BOTB-0243,101 Locust Street,Coffeen,IL,62017,39.09053,-89.39087,50,2000,2000
+F,Coffeen Police Department,,CM61-BEAD-IL-BOTB-0243,107 Locust Street,Coffeen,IL,62017,39.09052,-89.39084,50,2000,2000
+F,Donnellson Police Department,,CM61-BEAD-IL-BOTB-0168,407 Jefferson Street,Donnellson,IL,62019,39.03124,-89.47628,50,2000,2000
+F,Shoal Creek Fire Protection District Station 3,,CM61-BEAD-IL-BOTB-0168,505 Washington Street,Donnellson,IL,62019,39.0303,-89.47357,50,2000,2000
+F,Shoal Creek Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0168,103 Hilton Avenue,Panama,IL,62077,39.02821,-89.52481,50,2000,2000
+F,Maeystown Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0054,4002 Baum Road,Maeystown,IL,62256,38.22401,-90.23557,50,2000,2000
+F,Hecker Fire Protection District,,CM61-BEAD-IL-BOTB-0013,121 East Back Street,Hecker,IL,62248,38.30443,-89.99377,50,2000,2000
+S,Career Center Of Southern Illinois,,CM61-BEAD-IL-BOTB-0013,6137 Beck Rd,Red Bud,IL,62278,38.28973,-89.94879,50,2000,2000
+S,Ccsi Alternative School,,CM61-BEAD-IL-BOTB-0013,6137 Beck Rd,Red Bud,IL,62278,38.29053,-89.94888,50,2000,2000
+H,Copper Creek Cottages,,CM61-BEAD-IL-BOTB-0140,920 Country Club Road,Mattoon,IL,61938,39.47747,-88.33409,50,1000,1000
+F,Lake Land College Police Department,,CM61-BEAD-IL-BOTB-0140,East County Road 250 North,Mattoon,IL,61938,39.41076,-88.3822,50,1000,1000
+F,Lincoln Fire Protection District Station 5,,CM61-BEAD-IL-BOTB-0140,7547 Old State Road,Mattoon,IL,61938,39.46809,-88.33033,50,1000,1000
+F,Windsor Police Department,,CM61-BEAD-IL-BOTB-0140,1016 Maine Avenue,Windsor,IL,61957,39.43823,-88.59453,50,1000,1000
+F,Windsor Area Ambulance Service,,CM61-BEAD-IL-BOTB-0140,1515 Maine Avenue,Windsor,IL,61957,39.43649,-88.60073,50,1000,1000
+F,Cowden Fire Protection District,,CM61-BEAD-IL-BOTB-0139,207 North Grand Avenue,Cowden,IL,62422,39.2502,-88.86184,50,1000,1000
+F,Cowden Police Department,,CM61-BEAD-IL-BOTB-0139,127 West Locust Street,Cowden,IL,62422,39.25021,-88.86319,50,1000,1000
+F,Massac County Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0199,161 West 3Rd Street,Brookport,IL,62910,37.12399,-88.62889,50,2000,2000
+F,Brookport Police Department,,CM61-BEAD-IL-BOTB-0199,301 Ferry Street,Brookport,IL,62910,37.12397,-88.62932,50,2000,2000
+F,Brookport Fire Department,,CM61-BEAD-IL-BOTB-0199,209 Ohio Street,Brookport,IL,62910,37.12339,-88.62819,50,2000,2000
+F,Massac County Fire Protection District,,CM61-BEAD-IL-BOTB-0200,2734 North Avenue,Metropolis,IL,62960,37.18173,-88.72904,50,2000,2000
+F,Joppa Fire Department,,CM61-BEAD-IL-BOTB-0200,115 Church Street,Joppa,IL,62953,37.20466,-88.84512,50,2000,2000
+P,Massac County Housing Authority,,CM61-BEAD-IL-BOTB-0251,1209 East 5Th Street,Metropolis,IL,62960,37.14609,-88.71588,50,2000,2000
+F,Massac Memorial Ambulance Service,,CM61-BEAD-IL-BOTB-0251,1017 North Avenue,Metropolis,IL,62960,37.15678,-88.72958,50,2000,2000
+F,Metropolis Fire Department,,CM61-BEAD-IL-BOTB-0251,213 West 7Th Street,Metropolis,IL,62960,37.15426,-88.73257,50,2000,2000
+F,Metropolis Police Department,,CM61-BEAD-IL-BOTB-0251,1020 Broadway Street,Metropolis,IL,62960,37.15812,-88.73085,50,2000,2000
+F,Cambria Fire Department,,CM61-BEAD-IL-BOTB-0075,103 South Maple Street,Cambria,IL,62915,37.78352,-89.11892,50,2000,2000
+F,Cambria Police Department,,CM61-BEAD-IL-BOTB-0075,105 South Maple Street,Cambria,IL,62915,37.78358,-89.11889,50,2000,2000
+F,Williamson County Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0075,1205 North Division Street,Carterville,IL,62918,37.78972,-89.07781,50,2000,2000
+F,Bush Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0075,406 Poplar Avenue,De Soto,IL,62924,37.84223,-89.1328,50,2000,2000
+F,Desoto Police Department,,CM61-BEAD-IL-BOTB-0077,210 West Lincoln Street,Desoto,IL,62924,37.81727,-89.23015,50,2000,2000
+F,De Soto Township Fire Protection District,,CM61-BEAD-IL-BOTB-0077,210 West Lincoln Street,De Soto,IL,62924,37.81726,-89.23019,50,2000,2000
+F,Hurst Fire Department,,CM61-BEAD-IL-BOTB-0075,120 North King Street,Hurst,IL,62949,37.83161,-89.14519,50,2000,2000
+H,Maple House Shelter Care Home,,CM61-BEAD-IL-BOTB-0075,205 East 3Rd,Johnston City,IL,62951,37.81433,-88.92639,50,2000,2000
+F,Williamson County Fire Protection District Station 3,,CM61-BEAD-IL-BOTB-0075,9366 Paulton Road,Marion,IL,62959,37.73191,-88.79849,50,2000,2000
+H,"Angel Acres, Inc.",,CM61-BEAD-IL-BOTB-0075,8380 Worleys Mill Rd,Marion,IL,62959,37.71676,-88.86565,50,2000,2000
+F,Spillertown Police Department,,CM61-BEAD-IL-BOTB-0222,102 Community Drive,Marion,IL,62959,37.76842,-88.91898,50,10000,10000
+H,Pleasant Dale Place,,CM61-BEAD-IL-BOTB-0230,28719 Pleasant Dale,Girard,IL,62640,39.41815,-89.89303,50,2400,2400
+F,Scottville - Modesto Rural Fire Protection District,,CM61-BEAD-IL-BOTB-0230,106 South Main Street,Modesto,IL,62667,39.47898,-89.98165,50,2400,2400
+F,Palmyra Police Department,,CM61-BEAD-IL-BOTB-0230,110 East State Street,Palmyra,IL,62674,39.43419,-89.99555,50,2400,2400
+F,Palmyra Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0230,110 East State Street,Palmyra,IL,62674,39.43427,-89.99546,50,2400,2400
+F,Northwestern Area Ambulance And Rescue Service Incorporated,,CM61-BEAD-IL-BOTB-0230,110 East State Street,Palmyra,IL,62674,39.43469,-89.9961,50,2400,2400
+F,Arlington Fire Protection District,,CM61-BEAD-IL-BOTB-0249,204 East Jay Avenue,Arlington,IL,61312,41.47457,-89.24739,50,2000,2000
+F,Bureau Police Department,,CM61-BEAD-IL-BOTB-0181,101 Nebraska Street,Bureau,IL,61315,41.28883,-89.36693,50,2000,2000
+F,Bureau Fire Protection District,,CM61-BEAD-IL-BOTB-0181,101 East Nebraska Street,Bureau,IL,61315,41.28881,-89.36689,50,2000,2000
+S,Dalzell Grade School,,CM61-BEAD-IL-BOTB-0147,307 Chestnut St,Dalzell,IL,61320,41.35732,-89.17294,50,2000,2000
+F,Dalzell Fire Protection District,,CM61-BEAD-IL-BOTB-0147,402 Lucy Street,Dalzell,IL,61320,41.35433,-89.17094,50,2000,2000
+F,Ladd Fire Protection District,,CM61-BEAD-IL-BOTB-0147,327 North Main Street,Ladd,IL,61329,41.38431,-89.21884,50,2000,2000
+F,Malden Fire Protection District,,CM61-BEAD-IL-BOTB-0249,104 West Main Street,Malden,IL,61337,41.42517,-89.36726,50,2000,2000
+F,Ohio Fire Protection District,,CM61-BEAD-IL-BOTB-0080,106 North Grove Street,Ohio,IL,61349,41.55809,-89.4632,50,2000,2000
+S,Princeton Christian Academy,,CM61-BEAD-IL-BOTB-0181,21890 Us Highway 34,Princeton,IL,61356,41.40075,-89.43398,50,2000,2000
+F,Seatonville Fire Protection District,,CM61-BEAD-IL-BOTB-0249,106 Center Street,Seatonville,IL,61359,41.36467,-89.27653,50,2000,2000
+F,Walnut Fire Department,,CM61-BEAD-IL-BOTB-0032,115 Liberty Street,Walnut,IL,61376,41.55635,-89.59208,50,2000,2000
+F,Walnut Fire Department Incorporated,,CM61-BEAD-IL-BOTB-0032,115 East Liberty Street,Walnut,IL,61376,41.55649,-89.59238,50,2000,2000
+F,Dixon Springs Impact Incarceration Program,,CM61-BEAD-IL-BOTB-0001,6695 State Route 146 East,Vienna,IL,62995,37.40546,-88.7862,50,5000,5000
+S,Freedom Outreach School,,CM61-BEAD-IL-BOTB-0001,5155 Route 146,Vienna,IL,62943,37.40982,-88.79339,50,5000,5000
+F,Cypress Police Department,,CM61-BEAD-IL-BOTB-0227,7790 Main Street,Cypress,IL,62923,37.36497,-89.01597,50,2000,2000
+F,Cypress Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0227,7790 Main Street,Cypress,IL,62923,37.36497,-89.01597,50,2000,2000
+F,Long Point Community Fire Protection District,,CM61-BEAD-IL-BOTB-0249,302 Market Street,Long Point,IL,61333,41.00609,-88.89194,50,2000,2000
+F,Livingston County Law And Justice Center,,CM61-BEAD-IL-BOTB-0278,110 North Main Street,Pontiac,IL,61764,40.87905,-88.62821,50,8000,8000
+S,St Marys School,,CM61-BEAD-IL-BOTB-0278,414 N Main St,Pontiac,IL,61764,40.88176,-88.62837,50,8000,8000
+F,Duffy Ambulance Service,,CM61-BEAD-IL-BOTB-0278,122 East Howard Street,Pontiac,IL,61764,40.88098,-88.62781,50,8000,8000
+H,Evenglow Lodge,,CM61-BEAD-IL-BOTB-0278,215 East Washington,Pontiac,IL,61764,40.87974,-88.62699,50,8000,8000
+H,Asta Care Center Of Pontiac,,CM61-BEAD-IL-BOTB-0278,300 West Lowell,Pontiac,IL,61764,40.86864,-88.63093,50,8000,8000
+S,Washington Elem School,,CM61-BEAD-IL-BOTB-0278,400 N Morrow St,Pontiac,IL,61764,40.88213,-88.61696,50,8000,8000
+S,Pontiac Jr High School,,CM61-BEAD-IL-BOTB-0278,600 N Morrow St,Pontiac,IL,61764,40.88336,-88.61688,50,8000,8000
+F,Pontiac Medium Security Unit,,CM61-BEAD-IL-BOTB-0278,700 West Lincoln Street,Pontiac,IL,61764,40.87107,-88.63599,50,8000,8000
+H,Evenglow Inn,,CM61-BEAD-IL-BOTB-0278,1200 Evenglow Lane,Pontiac,IL,61764,40.88918,-88.61169,50,8000,8000
+S,Grace Christian School,,CM61-BEAD-IL-BOTB-0278,1314 E Indiana Ave,Pontiac,IL,61764,40.8889,-88.61316,50,8000,8000
+H,Livingston County Health Department,,CM61-BEAD-IL-BOTB-0278,310 East Torrance Avenue,Pontiac,IL,61764,40.86562,-88.62447,50,8000,8000
+S,Lincoln Elementary School,,CM61-BEAD-IL-BOTB-0278,514 S Main St,Pontiac,IL,61764,40.87415,-88.62818,50,8000,8000
+P,Livingston County Housing Authority,,CM61-BEAD-IL-BOTB-0278,903 W North Street,Pontiac,IL,61764,40.88402,-88.64079,50,8000,8000
+F,Fosterburg Fire Protection District Station 2,1146522758,CM61-BEAD-IL-BOTB-0247,4604 Seminary Road,Alton,IL,62002,38.95243,-90.14184,50,2000,2000
+S,Southern Illinois University-Edwardsville,,CM61-BEAD-IL-BOTB-0171,Il State Rte 157,Edwardsville,IL,62026,38.79395,-89.99778,50,2000,2000
+F,Grantfork Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0171,210 North Locust Street,Highland,IL,62249,38.83158,-89.66712,50,2000,2000
+S,Grantfork Upper Elementary Sch,,CM61-BEAD-IL-BOTB-0171,206 N Mulberry St,Highland,IL,62249,38.8314,-89.66482,50,2000,2000
+S,Shawnee Community College,,CM61-BEAD-IL-BOTB-0227,8364 Shawnee College Rd,Ullin,IL,62992,37.26996,-89.03318,50,2000,2000
+S,Grand Chain Alternative Center,,CM61-BEAD-IL-BOTB-0227,251 W 2Nd St,Grand Chain,IL,62941,37.24937,-89.02101,50,2000,2000
+F,Grand Chain Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0227,600 South Main Street,Grand Chain,IL,62941,37.2506,-89.01967,50,2000,2000
+F,Karnak Police Department,,CM61-BEAD-IL-BOTB-0227,304 Washington Street,Karnak,IL,62956,37.29346,-88.97339,50,2000,2000
+F,Karnak Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0227,304 Washington Street,Karnak,IL,62956,37.29348,-88.97344,50,2000,2000
+F,Mound City Fire Department,,CM61-BEAD-IL-BOTB-0227,307 Walnut Street,Mound City,IL,62963,37.08356,-89.1646,50,2000,2000
+F,Mound City Police Department,,CM61-BEAD-IL-BOTB-0227,204 Main Street,Mound City,IL,62963,37.0839,-89.16351,50,2000,2000
+P,Housing Authority Of Pulaski County,,CM61-BEAD-IL-BOTB-0227,130  Richland Terrace,Mounds,IL,62964,37.11502,-89.1905,50,2000,2000
+F,Mounds Police Department,,CM61-BEAD-IL-BOTB-0227,217 1St Street,Mounds,IL,62964,37.11408,-89.20009,50,2000,2000
+F,Mounds Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0227,215 1St Street,Mounds,IL,62964,37.11415,-89.20011,50,2000,2000
+F,Olmsted Police Department,,CM61-BEAD-IL-BOTB-0227,150 North Front Street,Olmsted,IL,62970,37.18175,-89.08841,50,2000,2000
+F,Olmsted Volunteer Fire Department,1286822494,CM61-BEAD-IL-BOTB-0227,150 North Front Street,Olmsted,IL,62970,37.18177,-89.08849,50,2000,2000
+F,Ullin Police Department,,CM61-BEAD-IL-BOTB-0227,171 Railroad Street,Ullin,IL,62992,37.27641,-89.18594,50,2000,2000
+F,Ullin Fire Department,,CM61-BEAD-IL-BOTB-0227,125 Railroad Street,Ullin,IL,62992,37.27616,-89.18581,50,2000,2000
+F,Murrayville - Woodson Emergency Medical Services,,CM61-BEAD-IL-BOTB-0196,203 West Court Street,Woodson,IL,62695,39.6266,-90.22517,50,2000,2000
+F,Woodson Village Police Department,,CM61-BEAD-IL-BOTB-0196,201 East Main Street,Woodson,IL,62695,39.62816,-90.22127,50,2000,2000
+F,Coello Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0075,9095 Main Street,Coello,IL,62825,37.9945,-89.06776,50,2000,2000
+F,Buckner Police Department,,CM61-BEAD-IL-BOTB-0075,202 East Main Street,Buckner,IL,62819,37.9812,-89.01609,50,2000,2000
+F,Ewing Police Department,,CM61-BEAD-IL-BOTB-0074,12 North Main Street,Ewing,IL,62836,38.08887,-88.85267,50,2000,2000
+F,Sesser Fire Protection District,,CM61-BEAD-IL-BOTB-0075,910 South Park Street,Sesser,IL,62884,38.08213,-89.05374,50,2000,2000
+F,Sesser Police Department,,CM61-BEAD-IL-BOTB-0075,302 West Franklin Street,Sesser,IL,62884,38.09202,-89.05298,50,2000,2000
+H,Frankfort Hlthcare & Rehab Ctr,,CM61-BEAD-IL-BOTB-0075,2500 East St Louis Street,West Frankfort,IL,62896,37.89879,-88.89723,50,2000,2000
+S,Central Jr High School,,CM61-BEAD-IL-BOTB-0075,1600 E 9Th St,West Frankfort,IL,62896,37.90588,-88.90833,50,2000,2000
+F,West Frankfort Police Department,,CM61-BEAD-IL-BOTB-0003,201 East Nolen Street,West Frankfort,IL,62896,37.89957,-88.92636,50,7000,7000
+F,West Frankfort Fire Department,,CM61-BEAD-IL-BOTB-0003,201 East Nolen Street,West Frankfort,IL,62896,37.89958,-88.92636,50,7000,7000
+S,Denning Elementary School,,CM61-BEAD-IL-BOTB-0003,1401 W 6Th St,West Frankfort,IL,62896,37.90533,-88.94437,50,7000,7000
+S,St John The Baptist Catholic Elementary School,,CM61-BEAD-IL-BOTB-0003,702 E Poplar St,West Frankfort,IL,62896,37.89868,-88.91974,50,7000,7000
+P,Housing Authority Of The County Of Franklin,,CM61-BEAD-IL-BOTB-0003,302 E Elm Street,West Frankfort,IL,62896,37.89605,-88.92498,50,7000,7000
+F,Royalton Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0075,403 South Main Street,Royalton,IL,62983,37.8762,-89.11427,50,2000,2000
+F,Zeigler Fire Department,,CM61-BEAD-IL-BOTB-0075,301 Church Street,Zeigler,IL,62999,37.90126,-89.05298,50,2000,2000
+S,Quincy Area Christian School Association,,CM61-BEAD-IL-BOTB-0190,1236 N 10Th St,Quincy,IL,62301,39.95116,-91.30862,50,2000,2000
+H,Carbondale Rehab And Nrsg Ctr,,CM61-BEAD-IL-BOTB-0077,120 North Tower Road,Carbondale,IL,62901,37.72782,-89.25658,50,2000,2000
+H,Violet Lane,,CM61-BEAD-IL-BOTB-0077,101 N. Violet Lane,Carbondale,IL,62901,37.72819,-89.25948,50,2000,2000
+F,Ava Police Department,,CM61-BEAD-IL-BOTB-0077,312 West Main Street,Ava,IL,62907,37.88808,-89.49759,50,2000,2000
+F,Ava Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0077,312 West Main Street,Ava,IL,62907,37.88808,-89.49766,50,2000,2000
+F,Jackson County Ambulance Service,,CM61-BEAD-IL-BOTB-0077,201 South 3Rd Street,Ava,IL,62907,37.88683,-89.49305,50,2000,2000
+S,Desoto Elementary School,,CM61-BEAD-IL-BOTB-0077,311 Hurst Rd,De Soto,IL,62924,37.81926,-89.22331,50,2000,2000
+F,Grand Tower Police Department,,CM61-BEAD-IL-BOTB-0077,201 Market Street,Grand Tower,IL,62942,37.63179,-89.50514,50,2000,2000
+F,Tower Rock Fire Protection District,,CM61-BEAD-IL-BOTB-0077,620 Front Street,Grand Tower,IL,62942,37.63068,-89.505,50,2000,2000
+F,Jackson County Jail,,CM61-BEAD-IL-BOTB-0077,1001 Mulberry Street,Murphysboro,IL,62966,37.76267,-89.33492,50,2000,2000
+H,St Joseph Memorial Hospital,,CM61-BEAD-IL-BOTB-0077,2 S Hospital Dr,Murphysboro,IL,62966,37.77371,-89.32476,50,2000,2000
+F,Jackson County Ambulance Service,,CM61-BEAD-IL-BOTB-0077,1441 North 14Th Street,Murphysboro,IL,62966,37.78245,-89.33881,50,2000,2000
+H,Rehab & Care Ctr - Jackson Co,,CM61-BEAD-IL-BOTB-0077,1441 North 14Th Street,Murphysboro,IL,62966,37.78245,-89.33881,50,2000,2000
+F,Southern Illinois Airport Authority,,CM61-BEAD-IL-BOTB-0077,"605 North Airport Road, Suite 205",Murphysboro,IL,62966,37.77613,-89.25274,50,2000,2000
+H,Voyage Senior Living - Murphysboro East,,CM61-BEAD-IL-BOTB-0077,5 North Shawnee Dr,Murphysboro,IL,62966,37.76827,-89.30132,50,2000,2000
+F,Murphysboro Fire Department Station 1,,CM61-BEAD-IL-BOTB-0077,219 North 10Th Street,Murphysboro,IL,62966,37.76584,-89.33478,50,2000,2000
+P,Housing Authority Of The County Of Jackson,,CM61-BEAD-IL-BOTB-0077,300 N 7Th Street,Murphysboro,IL,62966,37.76701,-89.33237,50,2000,2000
+F,Niantic Fire Protection District,,CM61-BEAD-IL-BOTB-0172,108 North Illinois Street,Niantic,IL,62551,39.85371,-89.16074,50,2000,2000
+S,Maroa-Forsyth Senior High Sch,,CM61-BEAD-IL-BOTB-0172,610 W Washington St,Maroa,IL,61756,40.03519,-88.96238,50,2000,2000
+F,Maroa Police Department,,CM61-BEAD-IL-BOTB-0172,109 East Main Street,Maroa,IL,61756,40.03561,-88.95053,50,2000,2000
+F,Maroa Countryside Fire Protection District,,CM61-BEAD-IL-BOTB-0172,300 East Washington Street,Maroa,IL,61756,40.03778,-88.95339,50,2000,2000
+F,Blue Mound Community Rural Fire Protection District,,CM61-BEAD-IL-BOTB-0283,324 North Lewis Street,Blue Mound,IL,62513,39.70211,-89.12109,50,10000,10000
+F,Blue Mound Police Department,,CM61-BEAD-IL-BOTB-0283,229 North Railroad Avenue,Blue Mound,IL,62513,39.70239,-89.12118,50,10000,10000
+F,Harristown Fire Protection District,,CM61-BEAD-IL-BOTB-0172,4417 West Main Street,Decatur,IL,62522,39.84141,-89.02921,50,2000,2000
+H,Decatur Memorial Hospital Express Care - East,,CM61-BEAD-IL-BOTB-0027,4847 United States Highway 36 East,Decatur,IL,62521,39.8322,-88.90792,50,2000,2000
+F,Decatur Fire Department Station 2,,CM61-BEAD-IL-BOTB-0027,2707 East William Street,Decatur,IL,62521,39.84479,-88.91433,50,2000,2000
+F,Decatur Ambulance Service Incorporated - Post 1,,CM61-BEAD-IL-BOTB-0027,1645 North 21St Street,Decatur,IL,62526,39.8586,-88.9284,50,2000,2000
+P,Decatur Housing Authority,,CM61-BEAD-IL-BOTB-0027,1808 E Locust Street,Decatur,IL,62521,39.85679,-88.93083,50,2000,2000
+F,South Wheatland Fire Protection District,,CM61-BEAD-IL-BOTB-0027,1851 South Taylorville Road,Decatur,IL,62521,39.82037,-88.9836,50,2000,2000
+H,Imboden Creek Living Center,,CM61-BEAD-IL-BOTB-0027,180 West Imboden,Decatur,IL,62521,39.81566,-88.95562,50,2000,2000
+H,Imboden Creek Gardens,,CM61-BEAD-IL-BOTB-0027,185 W. Imboden Dr,Decatur,IL,62521,39.81446,-88.9552,50,2000,2000
+H,Decatur Manor Healthcare,,CM61-BEAD-IL-BOTB-0027,1016 W. Pershing Rd.,Decatur,IL,62526,39.87834,-88.97101,50,2000,2000
+C,Decatur Job Center,,CM61-BEAD-IL-BOTB-0027,757 W Pershing Rd,Decatur,IL,62525,39.87518,-88.96651,50,2000,2000
+H,Decatur Memorial Hospital Express Care - Corporate Center,,CM61-BEAD-IL-BOTB-0172,2120 North 27Th Street,Decatur,IL,62526,39.86597,-88.91631,50,2000,2000
+S,Robertson Charter School,,CM61-BEAD-IL-BOTB-0027,2240 E Geddes Ave,Decatur,IL,62526,39.85892,-88.92525,50,2000,2000
+F,Decatur Ambulance Service Incorporated - Post 2,,CM61-BEAD-IL-BOTB-0027,422 South Elwood Street,Forsyth,IL,62535,39.93083,-88.95053,50,2000,2000
+S,Maroa-Forsyth Grade School,,CM61-BEAD-IL-BOTB-0027,641 E Shafer St,Forsyth,IL,62535,39.93421,-88.94258,50,2000,2000
+F,Hickory Point Fire Protection District,,CM61-BEAD-IL-BOTB-0027,450 South Smith Street,Forsyth,IL,62535,39.93052,-88.94907,50,2000,2000
+H,Hickorypoint Christian Village,,CM61-BEAD-IL-BOTB-0172,565 West Marion Avenue,Forsyth,IL,62535,39.92098,-88.96415,50,2000,2000
+H,Hickory Point Christian Village,,CM61-BEAD-IL-BOTB-0172,565 W. Marion Ave,Forsyth,IL,62535,39.92077,-88.9638,50,2000,2000
+F,Argenta - Oreana Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0027,101 East South Street,Oreana,IL,62554,39.93715,-88.86534,50,2000,2000
+F,Boone County Fire Protection District 1,,CM61-BEAD-IL-BOTB-0249,130 West Ogden Street,Capron,IL,61012,42.39809,-88.73965,50,2000,2000
+F,Boone County Rural Fire Protection District 2 Station 2,,CM61-BEAD-IL-BOTB-0062,10944 US-20,Garden Prairie,IL,61038,42.25370953,-88.7263677,50,2000,2000
+F,Durand Police Department,,CM61-BEAD-IL-BOTB-0282,308 West Main Street,Durand,IL,61024,42.43679,-89.3358,50,5000,5000
+F,Winnebago County Fire Protection District 1 Station 1,1302228524,CM61-BEAD-IL-BOTB-0282,115 West Howard Street,Durand,IL,61024,42.43634,-89.33318,50,5000,5000
+F,Winnebago County Fire Protection District 1 Station 3,1302229295,CM61-BEAD-IL-BOTB-0282,17255 Goodrich Road,Durand,IL,61024,42.44825,-89.37636,50,5000,5000
+H,Medina Nursing Center,,CM61-BEAD-IL-BOTB-0282,402 South Center St.,Durand,IL,61024,42.42922,-89.3311,50,5000,5000
+F,Pecatonica Police Department,,CM61-BEAD-IL-BOTB-0249,405 Main Street,Pecatonica,IL,61063,42.31364,-89.35967,50,2000,2000
+S,Berean Baptist Christian School,,CM61-BEAD-IL-BOTB-0282,5626 Safford Rd,Rockford,IL,61101,42.3014,-89.14797,50,5000,5000
+S,Legacy Acad Of Excellence Charter Sch,,CM61-BEAD-IL-BOTB-0234,4029 Prairie Rd,Rockford,IL,61102,42.22281,-89.12797,40,2000,2000
+F,Northwest Fire Protection District,,CM61-BEAD-IL-BOTB-0151,8003 Old River Road,Rockford,IL,61103,42.37552,-89.06268,50,2000,2000
+F,New Milford Fire Station,1302319441,CM61-BEAD-IL-BOTB-0228,2177 Will James Road,Rockford,IL,61109,42.18298,-89.07365,40,2000,2000
+S,Summit Academy Alop,,CM61-BEAD-IL-BOTB-0282,1102 Evans Ave,Machesney Pk,IL,61115,42.30327,-89.15327,50,5000,5000
+F,Dawson Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0135,109 Lewis Street,Dawson,IL,62520,39.85406,-89.46244,50,2000,2000
+F,Buffalo-Mechanicsburg Police Department,1304178619,CM61-BEAD-IL-BOTB-0135,600 South Main Street,Buffalo,IL,62515,39.84717,-89.40553,50,2000,2000
+F,Air Evac Lifeteam,,CM61-BEAD-IL-BOTB-0230,8111 North Pawnee Road,Pawnee,IL,62558,39.68474,-89.59217,50,2400,2400
+F,Mechanicsburg Fire Protection District,,CM61-BEAD-IL-BOTB-0135,402 West Main Street,Mechanicsburg,IL,62545,39.80945,-89.39997,50,2000,2000
+F,New Berlin - Island Grove Fire Protection District,,CM61-BEAD-IL-BOTB-0261,205 West Illinois Street,New Berlin,IL,62670,39.72454,-89.91152,50,10000,10000
+F,Buffalo Fire Protection District,,CM61-BEAD-IL-BOTB-0135,114 South Wells Street,Buffalo,IL,62515,39.85146,-89.40796,50,2000,2000
+F,Limestone Fire Department Station 4,,CM61-BEAD-IL-BOTB-0238,7907 West Pfeiffer Road,Mapleton,IL,61547,40.63867,-89.71851,40,2000,2000
+F,Armington Community Fire Protection District,,CM61-BEAD-IL-BOTB-0082,105 West 3Rd Street,Armington,IL,61721,40.33964,-89.31258,50,2000,2000
+F,Hopedale Police Department,,CM61-BEAD-IL-BOTB-0210,115 Northeast 2Nd Street,Hopedale,IL,61747,40.42117,-89.41355,50,2000,2000
+H,Hopedale Nursing Home,,CM61-BEAD-IL-BOTB-0210,2Nd Street,Hopedale,IL,61747,40.4193,-89.41676,50,2000,2000
+F,Little Mackinaw Fire Protection District,,CM61-BEAD-IL-BOTB-0103,107 West Central Street,Minier,IL,61759,40.43389,-89.31406,50,2000,2000
+S,Christian Life Academy,1313805614,CM61-BEAD-IL-BOTB-0210,222 Tremont St,Hopedale,IL,61747,40.42008,-89.4186,50,2000,2000
+F,Hopedale Fire Protection District,1313805646,CM61-BEAD-IL-BOTB-0210,226 Northwest Main Street,Hopedale,IL,61747,40.42165,-89.41549,50,2000,2000
+H,Hopedale Commons,,CM61-BEAD-IL-BOTB-0210,221 Sw Railroad St,Hopedale,IL,61747,40.4191,-89.41382,50,2000,2000
+F,Minier Police Department,,CM61-BEAD-IL-BOTB-0103,110 West Central Street,Minier,IL,61759,40.43338,-89.31393,50,2000,2000
+F,Hillsdale Fire Protection District,,CM61-BEAD-IL-BOTB-0268,412 Main Street,Hillsdale,IL,61257,41.61391,-90.17562,50,1000,1000
+F,Hillsdale Police Department,,CM61-BEAD-IL-BOTB-0268,415 Main Street,Hillsdale,IL,61257,41.61337,-90.17567,50,1000,1000
+F,Carbon Cliff - Barstow Fire District,,CM61-BEAD-IL-BOTB-0268,108 186Th Street North,Barstow,IL,61236,41.51743,-90.35758,50,1000,1000
+S,Kidsuccess,,CM61-BEAD-IL-BOTB-0060,218 Washington St,Ingleside,IL,60041,42.38929,-88.15466,50,2000,2000
+F,Fox Lake Police Department,,CM61-BEAD-IL-BOTB-0060,301 State Highway 59,Fox Lake,IL,60020,42.38852,-88.15771,50,2000,2000
+F,Fox Lake Fire Department Station 2,,CM61-BEAD-IL-BOTB-0060,306 Washington Street,Ingleside,IL,60041,42.38835,-88.15498,50,2000,2000
+F,Wauconda Fire Department Station 3,,CM61-BEAD-IL-BOTB-0095,30704 North Gilmer Road,Volo,IL,60073,42.30249,-88.12655,50,2000,2000
+S,Fremont Jr High/Middle School,,CM61-BEAD-IL-BOTB-0060,28871 N Fremont Center Rd,Mundelein,IL,60060,42.28288,-88.07174,50,2000,2000
+S,Frassati Catholic Academy,1336990544,CM61-BEAD-IL-BOTB-0060,22277 W Erhart Rd,Mundelein,IL,60060,42.29479,-88.06754,50,2000,2000
+F,Grayslake Fire Protection District Station 3,,CM61-BEAD-IL-BOTB-0060,22405 West Behm Lane,Grayslake,IL,60030,42.30578,-88.07076,50,2000,2000
+F,Burlington Community Fire Protection District,,CM61-BEAD-IL-BOTB-0024,157 South Street,Burlington,IL,60109,42.05167,-88.54869,50,2000,2000
+F,Burlington Fire Protection District,,CM61-BEAD-IL-BOTB-0024,154 South Street,Burlington,IL,60109,42.05139,-88.5493,50,2000,2000
+H,Hshs St Elizabeth'S Hospital,,CM61-BEAD-IL-BOTB-0237,1 Saint Elizabeth Blvd,O'Fallon,IL,62269,38.58377,-89.93228,50,2000,2000
+S,Zion Lutheran School,,CM61-BEAD-IL-BOTB-0237,1810 Mcclintock Ave,Belleville,IL,62221,38.51514,-89.95757,50,2000,2000
+S,Southwestern Illinois College,,CM61-BEAD-IL-BOTB-0237,2500 Carlyle Ave,Belleville,IL,62221,38.51641,-89.92447,50,2000,2000
+H,Metro-East Services Inc - Dba Memorial Hospital East,,CM61-BEAD-IL-BOTB-0237,1404 Cross St,Shiloh,IL,62269,38.57369,-89.90543,50,2000,2000
+F,Illinois Air National Guard 126Th Air Refueling Wing Fire Department,,CM61-BEAD-IL-BOTB-0237,Seibert Road,Belleville,IL,62225,38.54844,-89.87552,50,2000,2000
+H,Saint Elizabeths Hospital O'Fallon Medical Park Urgicare,,CM61-BEAD-IL-BOTB-0237,1512 North Green Mount Road,O Fallon,IL,62269,38.58592,-89.92812,50,2000,2000
+H,Dammert Geriatric Center,,CM61-BEAD-IL-BOTB-0078,726 Community Drive,Belleville,IL,62223,38.55908,-90.09288,50,2000,2000
+H,New Athens Home For The Aged,,CM61-BEAD-IL-BOTB-0078,203 South Johnson Street,New Athens,IL,62264,38.32345,-89.87697,50,2000,2000
+S,Marissa Elem School,,CM61-BEAD-IL-BOTB-0248,206 E Fulton St,Marissa,IL,62257,38.24843,-89.75188,50,2000,2000
+S,New Athens Jr High,,CM61-BEAD-IL-BOTB-0013,501 Hanft St,New Athens,IL,62264,38.31819,-89.86733,50,2000,2000
+S,New Athens High School,,CM61-BEAD-IL-BOTB-0013,501 Hanft St,New Athens,IL,62264,38.31818,-89.86754,50,2000,2000
+S,New Athens Elem,,CM61-BEAD-IL-BOTB-0013,501 Hanft St,New Athens,IL,62264,38.31823,-89.8677,50,2000,2000
+F,New Athens Police Department,,CM61-BEAD-IL-BOTB-0013,905 Spotsylvania Street,New Athens,IL,62264,38.31783,-89.87167,50,2000,2000
+F,New Athens Fire Protection District,,CM61-BEAD-IL-BOTB-0013,909 Spotsylvania Street,New Athens,IL,62264,38.31761,-89.87101,50,2000,2000
+F,Marissa Police Department,,CM61-BEAD-IL-BOTB-0248,212 North Main Street,Marissa,IL,62257,38.24672,-89.75378,50,2000,2000
+F,Lenzburg Police Department,,CM61-BEAD-IL-BOTB-0248,215 North Charles Street,Lenzburg,IL,62255,38.28925,-89.81713,50,2000,2000
+S,St Agatha Elementary School,,CM61-BEAD-IL-BOTB-0078,207 S Market St,New Athens,IL,62264,38.3236,-89.87603,50,2000,2000
+F,New Athens Ambulance Service,,CM61-BEAD-IL-BOTB-0078,301 South Van Buren Street,New Athens,IL,62264,38.32338,-89.87964,50,2000,2000
+F,Marissa Volunteer Fire Protection District,,CM61-BEAD-IL-BOTB-0248,200 West North Railroad Street,Marissa,IL,62257,38.24708,-89.75563,50,2000,2000
+F,Lenzburg Fire Department,,CM61-BEAD-IL-BOTB-0189,90 Maple Street,Lenzburg,IL,62255,38.28855,-89.81471,50,2000,2000
+F,Port Barrington Police Department,,CM61-BEAD-IL-BOTB-0060,75 South Circle Avenue,Port Barrington,IL,60010,42.24171,-88.20472,50,2000,2000
+F,Bull Valley Police Department,,CM61-BEAD-IL-BOTB-0195,1904 Cherry Valley Road,Woodstock,IL,60098,42.30078,-88.35235,50,2000,2000
+F,Cary Fire Protection District Station 2,1355158716,CM61-BEAD-IL-BOTB-0060,2015 Crystal Lake Road,Cary,IL,60013,42.23408,-88.23723,50,2000,2000
+F,Oakwood Hills Police Department,,CM61-BEAD-IL-BOTB-0060,3020 North Park Drive,Oakwood Hills,IL,60013,42.25296,-88.25669,50,2000,2000
+S,Faith Lutheran High School,,CM61-BEAD-IL-BOTB-0167,174 S Mchenry Ave,Crystal Lake,IL,60014,42.30079,-88.62867,50,2000,2000
+F,Nunda Rural Fire Protection District,1355178211,CM61-BEAD-IL-BOTB-0060,1713 West State Highway 176,Crystal Lake,IL,60014,42.27705,-88.22966,50,2000,2000
+F,Mchenry Police Department,,CM61-BEAD-IL-BOTB-0060,333 South Green Street,Mchenry,IL,60050,42.32377,-88.26877,50,2000,2000
+H,Fox Point,,CM61-BEAD-IL-BOTB-0060,3300 Charles Miller Road,Mchenry,IL,60050,42.323,-88.2624,50,2000,2000
+H,Randall Residence Of Mchenry Mc,,CM61-BEAD-IL-BOTB-0060,3350 Charles Miller Road,Mchenry,IL,60050,42.32281,-88.26358,50,2000,2000
+F,Johnsburg Police Department,,CM61-BEAD-IL-BOTB-0060,3611 Chapel Hill Road,Johnsburg,IL,60050,42.37918,-88.24092,50,2000,2000
+F,Mchenry Township Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0060,3710 North Johnsburg Road,Johnsburg,IL,60051,42.38116,-88.23488,50,2000,2000
+F,Spring Grove Fire Protection District,,CM61-BEAD-IL-BOTB-0065,8214 Richardson Road,Spring Grove,IL,60081,42.44699,-88.2349,50,2000,2000
+H,Heather'S Senior Homes - Portree,,CM61-BEAD-IL-BOTB-0019,6809 Barnard Mill Road,Ringwood,IL,60072,42.40243,-88.33104,50,2000,2000
+S,Crystal Lake Montessori School,,CM61-BEAD-IL-BOTB-0195,3013 S Country Club Rd,Woodstock,IL,60098,42.28538,-88.37353,50,2000,2000
+F,Woodstock Fire And Rescue District Station 2,,CM61-BEAD-IL-BOTB-0192,1325 Dean Street,Woodstock,IL,60098,42.30137,-88.45224,50,2000,2000
+H,Valley Hi Nursing Home,,CM61-BEAD-IL-BOTB-0249,2406 Hartland Road,Woodstock,IL,60098,42.36232,-88.51038,50,2000,2000
+S,Conley Elementary School,,CM61-BEAD-IL-BOTB-0010,750 Dr John Burkey Dr,Algonquin,IL,60102,42.16083,-88.37724,50,2000,2000
+S,Mackeben Elementary School,,CM61-BEAD-IL-BOTB-0010,800 Dr John Burkey Dr,Algonquin,IL,60102,42.15853,-88.3756,50,2000,2000
+F,Huntley Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0010,10590 Reed Road,Huntley,IL,60142,42.18327,-88.40256,50,2000,2000
+F,Putnam County Jail,,CM61-BEAD-IL-BOTB-0249,120 North 4Th Street,Hennepin,IL,61327,41.25322,-89.34215,50,2000,2000
+F,Putnam County Sheriffs Department / Putnam County Jail,,CM61-BEAD-IL-BOTB-0249,120 North 4Th Street,Hennepin,IL,61327,41.25335,-89.34256,50,2000,2000
+F,Granville Fire Protection District,,CM61-BEAD-IL-BOTB-0235,212 South Mccoy Street,Granville,IL,61326,41.26166,-89.22841,50,2000,2000
+F,Tiskilwa Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0249,8 Cedar Lane South,Putnam,IL,61560,41.21141,-89.45717,50,2000,2000
+S,St John The Baptist Catholic School,,CM61-BEAD-IL-BOTB-0060,2304 Church St,Johnsburg,IL,60051,42.38326,-88.24297,50,2000,2000
+S,Loyola University Chicago - Retreat And Ecology Campus,,CM61-BEAD-IL-BOTB-0195,2710 S. Country Club Road,Woodstock,IL,60098,42.28873,-88.36866,50,2000,2000
+F,Lake In The Hills Police Department,,CM61-BEAD-IL-BOTB-0010,1115 Crystal Lake Road,Lake In The Hills,IL,60156,42.18718,-88.33082,50,2000,2000
+S,Heineman Middle School,,CM61-BEAD-IL-BOTB-0010,725 Dr John Burkey Dr,Algonquin,IL,60102,42.16343,-88.37614,50,2000,2000
+H,Northwestern Medicine - Huntley,,CM61-BEAD-IL-BOTB-0010,10400 Haligus Road,Huntley,IL,60142,42.17809,-88.39963,50,2000,2000
+S,Kec Area Voc Center,,CM61-BEAD-IL-BOTB-0037,21255 Malta Rd,Malta,IL,60150,41.93974,-88.87799,50,2000,2000
+F,Mazon Community Fire Department,,CM61-BEAD-IL-BOTB-0152,700 Park Street,Mazon,IL,60444,41.24021,-88.42436,50,2000,2000
+S,Mazon-Verona-Kinsman Elem School,,CM61-BEAD-IL-BOTB-0152,1013 North St,Mazon,IL,60444,41.23937,-88.4287,50,2000,2000
+S,Mazon-Verona-Kinsman Middle Sch,,CM61-BEAD-IL-BOTB-0152,1013 North St,Mazon,IL,60444,41.23937,-88.4287,50,2000,2000
+S,Trinity Lutheran School,,CM61-BEAD-IL-BOTB-0073,8701 Huey Rd,Hoffman,IL,62250,38.54812,-89.2641,50,2000,2000
+F,Vandalia Police Department,,CM61-BEAD-IL-BOTB-0252,221 South 5Th Street,Vandalia,IL,62471,38.96029,-89.09649,50,2000,2000
+F,Vandalia Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0252,221 South 5Th Street,Vandalia,IL,62471,38.96008,-89.09633,50,2000,2000
+S,Vandalia Christian Academy,1118456671,CM61-BEAD-IL-BOTB-0252,201 S 6Th St,Vandalia,IL,62471,38.96049,-89.09795,50,2000,2000
+F,Medstar Ambulance Incorporated,,CM61-BEAD-IL-BOTB-0248,932 North Main Street,Marissa,IL,62257,38.25471,-89.7538,50,2000,2000
+F,Midamerica Airport Fire Department,,CM61-BEAD-IL-BOTB-0237,8849 Air Service Drive,Mascoutah,IL,62258,38.55312,-89.8231,50,2000,2000
+F,Fayetteville Police Department,,CM61-BEAD-IL-BOTB-0029,2212 Main Avenue,Fayetteville,IL,62258,38.37753,-89.7945,50,2000,2000
+F,Fayetteville Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0029,2212 Main Avenue,Fayetteville,IL,62258,38.37759,-89.79447,50,2000,2000
+F,Kankakee Minimal Security Unit,,CM61-BEAD-IL-BOTB-0241,37040 State Route 102,Manteno,IL,60950,41.2223,-88.03637,50,2000,2000
+F,Kankakee Township Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0014,3900 East Lakeview Drive,Kankakee,IL,60901,41.12119,-87.79921,50,2000,2000
+H,Riverside Medical Center,,CM61-BEAD-IL-BOTB-0014,350 N Wall Street,Kankakee,IL,60901,41.12509,-87.8819,50,2000,2000
+F,Toluca Police Department,,CM61-BEAD-IL-BOTB-0249,102 North Main Street,Toluca,IL,61369,41.00126,-89.13445,50,2000,2000
+F,Toluca Fire Protection District And Ambulance Service,,CM61-BEAD-IL-BOTB-0249,322 West Railroad Avenue,Toluca,IL,61369,40.99993,-89.13804,50,2000,2000
+S,Trinity Lutheran School,,CM61-BEAD-IL-BOTB-0073,155 N Main St,Hoyleton,IL,62803,38.44395,-89.27517,50,2000,2000
+F,De Land Community Fire Protection District,,CM61-BEAD-IL-BOTB-0278,215 North Highway Avenue,De Land,IL,61839,40.12164,-88.64541,50,8000,8000
+F,Argenta - Oreana Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0175,303 South North Street,Argenta,IL,62501,39.97825,-88.82292,50,2000,2000
+S,St Marys Adolescent Ed Program,,CM61-BEAD-IL-BOTB-0027,1800 E Lake Shore Dr,Decatur,IL,62521,39.82673,-88.93243,50,2000,2000
+H,St Mary'S Hospital--Decatur,,CM61-BEAD-IL-BOTB-0027,1800 East Lake Shore Drive,Decatur,IL,62525,39.82754,-88.93203,50,2000,2000
+H,St. Mary'S Hospital,,CM61-BEAD-IL-BOTB-0027,1800 E Lake Shore Dr,Decatur,IL,62521,39.82745,-88.93168,50,2000,2000
+F,Hurst Police Department,,CM61-BEAD-IL-BOTB-0075,111 Bush Avenue,Hurst,IL,62949,37.83193,-89.14431,50,2000,2000
+F,Usp Marion Camp,,CM61-BEAD-IL-BOTB-0222,4500 Prison Road,Marion,IL,62959,37.66309,-88.98551,50,10000,10000
+F,Pontiac Police Department,,CM61-BEAD-IL-BOTB-0278,413 North Mill Street,Pontiac,IL,61764,40.88149,-88.63011,50,8000,8000
+F,Pontiac Fire Department,,CM61-BEAD-IL-BOTB-0278,415 North Mill Street,Pontiac,IL,61764,40.88183,-88.63003,50,8000,8000
+S,Okaw Regional Voc System,,CM61-BEAD-IL-BOTB-0182,1 Taylor St Rm 101,Chester,IL,62233,37.90376,-89.82825,50,2000,2000
+F,Randolph County Courthouse,,CM61-BEAD-IL-BOTB-0182,1 Taylor Street,Chester,IL,62233,37.90394,-89.82874,50,2000,2000
+F,Coulterville Police Department,,CM61-BEAD-IL-BOTB-0058,114 North 4Th Street,Coulterville,IL,62237,38.18748,-89.60357,50,2000,2000
+F,Evansville Fire Department,,CM61-BEAD-IL-BOTB-0040,505 Market Street,Evansville,IL,62242,38.08986,-89.93718,50,2000,2000
+F,Sparta Fire Department Station 1,,CM61-BEAD-IL-BOTB-0248,107 East Jackson Street,Sparta,IL,62286,38.12254,-89.70134,50,2000,2000
+F,Manhattan Fire Protection District Station 82,,CM61-BEAD-IL-BOTB-0241,28710 South Cedar Road,Manhattan,IL,60442,41.36562,-87.96047,40,2000,2000
+S,Cantrall Elem School,,CM61-BEAD-IL-BOTB-0021,1 Braves Ln,Cantrall,IL,62625,39.9397,-89.67494,50,2000,2000
+F,Village Of New Berlin Police Department,,CM61-BEAD-IL-BOTB-0261,301 East Illinois Street,New Berlin,IL,62670,39.72453,-89.91018,50,10000,10000
+S,University Of Illinois Springfield,,CM61-BEAD-IL-BOTB-0246,One University Plaza,Springfield,IL,62703,39.72986,-89.61492,40,2000,2000
+F,New Burnside Fire Protection District,,CM61-BEAD-IL-BOTB-0075,80 West 2Nd Street,New Burnside,IL,62967,37.58007,-88.7731,50,2000,2000
+F,Unit 7 Fire Protection District Station 4,,CM61-BEAD-IL-BOTB-0260,102 Water Street,Dorchester,IL,62033,39.08871,-89.88802,50,2000,2000
+S,Olney Central College,,CM61-BEAD-IL-BOTB-0067,305 N West Street,Olney,IL,62450,38.73576,-88.10032,50,7000,7000
+F,Hoopeston Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0209,110 North Market Street,Hoopeston,IL,60942,40.4681,-87.66844,50,2000,2000
+F,Kickapoo Fire Protection District,,CM61-BEAD-IL-BOTB-0209,1717 Oakwood Avenue,Danville,IL,61832,40.12895,-87.68905,40,2000,2000
+S,Middle Fork School,,CM61-BEAD-IL-BOTB-0244,15009 Catlin Tilton Rd,Danville,IL,61834,40.10167,-87.66111,50,2000,2000
+F,Webber Township Fire Protection District,,CM61-BEAD-IL-BOTB-0074,504 Parker Street,Bluford,IL,62814,38.3304,-88.72962,50,2000,2000
+F,Carmi Fire Department,,CM61-BEAD-IL-BOTB-0068,501 3Rd Street,Carmi,IL,62821,38.09175,-88.16494,50,7000,7000
+F,White County Courthouse,,CM61-BEAD-IL-BOTB-0068,301 East Main Street,Carmi,IL,62821,38.09112,-88.15868,50,7000,7000
+F,Norris City Community Ambulance Service,,CM61-BEAD-IL-BOTB-0076,211 East Main Street,Norris City,IL,62869,37.9806,-88.32787,50,2000,2000
+F,Pinckneyville Police Department,,CM61-BEAD-IL-BOTB-0077,104 South Walnut Street,Pinckneyville,IL,62274,38.07926,-89.38269,50,2000,2000
+S,Community Cons School,,CM61-BEAD-IL-BOTB-0077,6067 State Route 154,Pinckneyville,IL,62274,38.08346,-89.31711,50,2000,2000
+H,Pinckneyville Community Hospital,,CM61-BEAD-IL-BOTB-0077,5383 State Route 154,Pinckneyville,IL,62274,38.08485,-89.34911,50,2000,2000
+S,Du Quoin Middle School,,CM61-BEAD-IL-BOTB-0077,845 E Jackson St,Du Quoin,IL,62832,38.00118,-89.22452,50,2000,2000
+S,Du Quoin Elementary School,,CM61-BEAD-IL-BOTB-0077,845 E Jackson St,Du Quoin,IL,62832,38.00118,-89.22452,50,2000,2000
+F,Illinois State Police - District 13,,CM61-BEAD-IL-BOTB-0077,1391 South Washington Street,Duquoin,IL,62832,37.98413,-89.23456,50,2000,2000
+F,Capron Rescue Squad,,CM61-BEAD-IL-BOTB-0249,105 West Main Street,Capron,IL,61012,42.3997,-88.74114,50,2000,2000
+F,Bellflower Fire Department,,CM61-BEAD-IL-BOTB-0121,207 North Latcha Street,Bellflower,IL,61724,40.34162,-88.5252,50,2000,2000
+F,Walnut Police Department,,CM61-BEAD-IL-BOTB-0032,114 Jackson Street,Walnut,IL,61376,41.55687,-89.59289,50,2000,2000
+F,La Moille Fire Department,,CM61-BEAD-IL-BOTB-0249,205 West Martin Street,La Moille,IL,61330,41.53149,-89.2823,50,2000,2000
+F,Patoka Police Department,,CM61-BEAD-IL-BOTB-0250,301 South Oak Street,Patoka,IL,62875,38.75164,-89.09609,50,2000,2000
+P,Housing Authority Of The County Of Wayne,,CM61-BEAD-IL-BOTB-0007,303 N 1St Street,Fairfield,IL,62837,38.38165,-88.36062,50,1000,1000
+F,Philo Fire Protection District,1384197838,CM61-BEAD-IL-BOTB-0284,110 East Washington Street,Philo,IL,61864,40.00725,-88.15723,50,10000,10000
+S,St Mary Catholic School,,CM61-BEAD-IL-BOTB-0278,507 Connelly St,Paris,IL,61944,39.61788,-87.69386,50,8000,8000
+F,Edgar County Special Service Area Ambulance Incorporated,,CM61-BEAD-IL-BOTB-0278,1703 South Main Street,Paris,IL,61944,39.59561,-87.6949,50,8000,8000
+H,Passionate Private Duty Llc,,CM61-BEAD-IL-BOTB-0024,"2401 W Rt 20, Unit 202",Pinegree Grove,IL,60140,42.06864,-88.41342,50,2000,2000
+S,Lake Land College,,CM61-BEAD-IL-BOTB-0140,5001 Lake Land Blvd,Mattoon,IL,61938,39.41822,-88.38135,50,1000,1000
+F,Wabash Fire Protection District,,CM61-BEAD-IL-BOTB-0140,3287 Lake Road,Mattoon,IL,61938,39.42174,-88.42518,50,1000,1000
+H,Life'S Journey Sl Mattoon,,CM61-BEAD-IL-BOTB-0140,300 Lerna Road South,Mattoon,IL,61938,39.4806,-88.30737,50,1000,1000
+H,Gowin Parc Of Mattoon,,CM61-BEAD-IL-BOTB-0140,300 Lerna Road South,Mattoon,IL,61938,39.48085,-88.30803,50,1000,1000
+F,Assumption Fire Protection District,,CM61-BEAD-IL-BOTB-0283,217 North Chestnut Street,Assumption,IL,62510,39.52093,-89.0497,50,10000,10000
+F,State Of Illinois Conservation Police - Division Of Law Enforcement,,CM61-BEAD-IL-BOTB-0235,2637 East 875Th Road,Oglesby,IL,61348,41.32016,-88.99513,50,2000,2000
+F,Clifton Police Department,,CM61-BEAD-IL-BOTB-0008,350 E. 4Th Ave.,Clifton,IL,60927,40.93291,-87.93135,50,7000,7000
+F,East Cape - Mcclure Fire Department,,CM61-BEAD-IL-BOTB-0227,37882 Grapevine Trail,Mcclure,IL,62957,37.31846,-89.42956,50,2000,2000
+F,Cairo Auxiliary Fire Department,,CM61-BEAD-IL-BOTB-0227,3104 Sycamore Street,Cairo,IL,62914,37.01285,-89.18083,50,2000,2000
+F,Horseshoe Lake Fire Department,,CM61-BEAD-IL-BOTB-0227,27045 State Highway 3,Olive Branch,IL,62969,37.16866,-89.35175,50,2000,2000
+F,Woodford County Sheriff / Woodford County Jail,,CM61-BEAD-IL-BOTB-0148,111 East Court Street,Eureka,IL,61530,40.72234,-89.27198,50,2000,2000
+F,Pulaski County Courthouse,,CM61-BEAD-IL-BOTB-0227,500 Illinois Avenue,Mound City,IL,62963,37.08961,-89.16238,50,2000,2000
+F,Dakota Fire Protection District,,CM61-BEAD-IL-BOTB-0256,118 East Main Street,Dakota,IL,61018,42.38913,-89.52407,50,5000,5000
+S,Ewing Mennonite School,,CM61-BEAD-IL-BOTB-0074,15606 Log Cabin Rd,Ewing,IL,62836,38.08993,-88.81534,50,2000,2000
+F,Buckner Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0075,207 East Main Street,Buckner,IL,62819,37.98168,-89.01536,50,2000,2000
+F,Valier Police Department,,CM61-BEAD-IL-BOTB-0075,117 West Main Street,Valier,IL,62891,38.01385,-89.04392,50,2000,2000
+F,Valier Fire Department,,CM61-BEAD-IL-BOTB-0075,217 West Main Street,Valier,IL,62891,37.98165,-89.01941,50,2000,2000
+F,Sesser Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0074,Franklin Cemetery Road,Whittington,IL,62897,38.06722,-88.92971,50,2000,2000
+H,Voyage Senior Living - Murphysboro West (The),,CM61-BEAD-IL-BOTB-0077,11 N. Shawnee Dr,Murphysboro,IL,62966,37.76838,-89.30056,50,2000,2000
+F,Murphysboro - Pomona - Somerset Fire Protection District,,CM61-BEAD-IL-BOTB-0077,322 South Williams Street,Murphysboro,IL,62966,37.76221,-89.31984,50,2000,2000
+F,Illinois Youth Center Murphysboro,,CM61-BEAD-IL-BOTB-0077,636 Elza Brantley Drive,Murphysboro,IL,62966,37.77636,-89.30188,50,2000,2000
+F,Massac County Courthouse,,CM61-BEAD-IL-BOTB-0251,1 Superman Square,Metropolis,IL,62960,37.15207,-88.73297,50,2000,2000
+S,Joppa Jr & Sr High School,,CM61-BEAD-IL-BOTB-0200,911 Joppa N Ave,Joppa,IL,62953,37.21259,-88.84513,50,2000,2000
+F,Minier Rescue Squad Ambulance Service,,CM61-BEAD-IL-BOTB-0103,111 West Central Street,Minier,IL,61759,40.43391,-89.31403,50,2000,2000
+H,Willowbrook Of Marshall #2,,CM61-BEAD-IL-BOTB-0086,1000 N. 2Nd Street,Marshall,IL,62441,39.39709,-87.70656,50,2000,2000
+F,Marshall Fire Protection District,,CM61-BEAD-IL-BOTB-0086,718 Archer Avenue,Marshall,IL,62441,39.39155,-87.69413,50,2000,2000
+F,Paris Fire Protection District Oliver Fire Department,,CM61-BEAD-IL-BOTB-0046,931 State Highway 1,Marshall,IL,62441,39.4903,-87.68211,50,2000,2000
+F,Decatur Fire Department Station 7,,CM61-BEAD-IL-BOTB-0173,1250 South Airport Road,Decatur,IL,62521,39.82831,-88.87796,50,2000,2000
+S,Du Quoin High School,,CM61-BEAD-IL-BOTB-0077,500 E South St,Du Quoin,IL,62832,38.00709,-89.23016,50,2000,2000
+F,Zeigler Police Department,,CM61-BEAD-IL-BOTB-0075,303 Church Street,Zeigler,IL,62999,37.90156,-89.053,50,2000,2000
+S,Danville Christian Academy,,CM61-BEAD-IL-BOTB-0209,428 N Walnut St,Danville,IL,61832,40.1322,-87.63187,40,2000,2000
+S,Trico Jr High School,,CM61-BEAD-IL-BOTB-0254,16533 Highway 4,Campbell Hill,IL,62916,37.9536,-89.56607,50,2000,2000
+S,Kankakee Area Co-Op Day School,,CM61-BEAD-IL-BOTB-0014,2801 Eastgate Industrial Pkwy,Saint Anne,IL,60964,41.13142,-87.82928,50,2000,2000
+F,Massac County Sheriffs Office / Massac County Jail,1134081224,CM61-BEAD-IL-BOTB-0251,515 Market Street,Metropolis,IL,62960,37.15276,-88.73318,50,2000,2000
+F,Mazon Police Department,,CM61-BEAD-IL-BOTB-0152,520 Depot Street,Mazon,IL,60444,41.24009,-88.42381,50,2000,2000
+S,St Mary School,,CM61-BEAD-IL-BOTB-0037,210 Gurler Rd,Dekalb,IL,60115,41.89107,-88.76527,50,2000,2000
+S,Sts Peter & Paul,,CM61-BEAD-IL-BOTB-0138,1115 Young St,Nauvoo,IL,62354,40.5529,-91.38447,50,2000,2000
+S,Christ Our Savior Lutheran High School,,CM61-BEAD-IL-BOTB-0040,810 Soldiers Way,Evansville,IL,62242,38.08286,-89.93683,50,2000,2000
+S,Faith Christian School,,CM61-BEAD-IL-BOTB-0249,7571 S Ridge Rd,Dixon,IL,61021,41.90599,-89.40925,50,2000,2000
+S,Greenville Jr High School,,CM61-BEAD-IL-BOTB-0243,1200 Jr High Dr,Greenville,IL,62246,38.89973,-89.39627,50,2000,2000
+S,Spring Lake Elem School,,CM61-BEAD-IL-BOTB-0072,13650 N Manito Rd,Manito,IL,61546,40.51439,-89.78364,50,2000,2000
+S,Perandoe Educational Program,,CM61-BEAD-IL-BOTB-0248,500 W South 4Th St,Tilden,IL,62292,38.20946,-89.68183,50,2000,2000
+S,Ohio Community High School,,CM61-BEAD-IL-BOTB-0080,103 S Memorial St,Ohio,IL,61349,41.55813,-89.45968,50,2000,2000
+S,Armstrong-Ellis Elem School,,CM61-BEAD-IL-BOTB-0284,3571 Gifford Ave,Armstrong,IL,61812,40.30666,-87.87538,50,10000,10000
+S,Shirland C C School,,CM61-BEAD-IL-BOTB-0282,8020 North St,Shirland,IL,61079,42.44432,-89.19485,50,5000,5000
+S,Deland-Weldon Middle School,,CM61-BEAD-IL-BOTB-0175,2311 N 300 East Rd,Weldon,IL,61882,40.1285,-88.68765,50,2000,2000
+S,Henry-Senachwine Grade School,,CM61-BEAD-IL-BOTB-0249,201 Richard St,Henry,IL,61537,41.11645,-89.35142,50,2000,2000
+S,Sangamon Valley Primary School,,CM61-BEAD-IL-BOTB-0172,1905 N Meridian St,Harristown,IL,62537,39.85095,-89.08584,50,2000,2000
+S,Rock River Challenge,,CM61-BEAD-IL-BOTB-0249,204 N Main St,Chana,IL,61015,41.98109,-89.22198,50,2000,2000
+S,Ohio Com Cons Grade School,,CM61-BEAD-IL-BOTB-0080,103 S Memorial St,Ohio,IL,61349,41.55812,-89.45974,50,2000,2000
+S,Brighton North Primary School,,CM61-BEAD-IL-BOTB-0260,201 E. City Limits Rd. ,Brighton,IL,62012,39.04941,-90.13727,50,2000,2000
+S,Paw Paw Elementary School,,CM61-BEAD-IL-BOTB-0281,511 Chapman St,Paw Paw,IL,61353,41.6914,-88.97782,50,5000,5000
+S,Argenta-Oreana Middle School,,CM61-BEAD-IL-BOTB-0175,200 E. East St. ,Argenta,IL,62501,39.986,-88.81819,50,2000,2000
+S,Norris City Annex,,CM61-BEAD-IL-BOTB-0076,305 S Powell St,Norris City,IL,62869,37.97812,-88.32496,50,2000,2000
+S,St Joseph Middle School,,CM61-BEAD-IL-BOTB-0284,606 Peters Dr,Saint Joseph,IL,61873,40.10651,-88.03543,50,10000,10000
+S,Prairieview-Ogden North Elem,1028671241,CM61-BEAD-IL-BOTB-0284,106 Vine St,Royal,IL,61871,40.19362,-87.96832,50,10000,10000
+S,Roe 20 Learning Alt Branch School,,CM61-BEAD-IL-BOTB-0076,305 S Powell St,Norris City,IL,62869,37.97823,-88.3249,50,2000,2000
+S,Deland-Weldon Elem School,,CM61-BEAD-IL-BOTB-0175,2311 N 300 East Rd,Weldon,IL,61882,40.12903,-88.68762,50,2000,2000
+S,St Joseph Elem School,,CM61-BEAD-IL-BOTB-0284,404 5th St,Saint Joseph,IL,61873,40.10783,-88.03761,50,10000,10000
+S,German Valley Grade School,,CM61-BEAD-IL-BOTB-0249,200 N. Rock City Rd. ,German Valley,IL,61039,42.21693,-89.47473,50,2000,2000
+S,Kec Central Efe 170,,CM61-BEAD-IL-BOTB-0037,21255 Malta Rd,Malta,IL,60150,41.94088,-88.8821,50,2000,2000
+S,Peoria Regional High School,,CM61-BEAD-IL-BOTB-0205,3826 N Taylor Rd,Hanna City,IL,61536,40.73447,-89.74393,50,2000,2000
+S,New Berlin Jr High School,,CM61-BEAD-IL-BOTB-0261,300 W Ellis St,New Berlin,IL,62670,39.72851,-89.91072,50,10000,10000
+S,Albers Elem School,,CM61-BEAD-IL-BOTB-0142,206 N. Broadway,Albers,IL,62215,38.54503,-89.61376,50,2000,2000
+S,Cantrall Intermediate School,,CM61-BEAD-IL-BOTB-0021,155 Claypool St,Cantrall,IL,62625,39.93955,-89.67688,50,2000,2000
+S,Paw Paw Junior High School,,CM61-BEAD-IL-BOTB-0281,511 Chapman St,Paw Paw,IL,61353,41.6914,-88.97782,50,5000,5000
+F,Fci Greenville Camp,,CM61-BEAD-IL-BOTB-0243,100 United States Highway 40,Greenville,IL,62246,38.87913,-89.38982,50,2000,2000
+F,Vandalia Work Camp,,CM61-BEAD-IL-BOTB-0252,United States Highway 51 North,Vandalia,IL,62471,38.98051,-89.09712,50,2000,2000
+F,Shawnee Correctional Center,,CM61-BEAD-IL-BOTB-0001,6665 State Route 146 East,Vienna,IL,62995,37.40566,-88.78651,50,5000,5000
+F,Vandalia Correctional Center,,CM61-BEAD-IL-BOTB-0252,Route 51 North,Vandalia,IL,62471,38.96094,-89.09274,50,2000,2000
+F,Menard Correctional Center,,CM61-BEAD-IL-BOTB-0182,711 Kaskaskia Street,Menard,IL,62259,37.91102,-89.84383,50,2000,2000
+F,Tamms Correctional Center,,CM61-BEAD-IL-BOTB-0227,200 East Supermax Road,Tamms,IL,62988,37.2441,-89.26349,50,2000,2000
+F,Chester Police Department,,CM61-BEAD-IL-BOTB-0182,1330 Swanwick Street,Chester,IL,62233,37.91489,-89.82033,50,2000,2000
+F,Ladd Police Department,,CM61-BEAD-IL-BOTB-0147,121 North Main Avenue,Ladd,IL,61329,41.38216,-89.21876,50,2000,2000
+F,Hoopeston Police Department,,CM61-BEAD-IL-BOTB-0209,301 West Main Street,Hoopeston,IL,60942,40.46686,-87.67409,50,2000,2000
+F,Royalton Police Department,,CM61-BEAD-IL-BOTB-0075,"311 Main Street, Royalton Village Hall And Community Center",Royalton,IL,62983,37.87777,-89.11403,50,2000,2000
+F,Washburn Police Department,,CM61-BEAD-IL-BOTB-0053,130 North Jefferson Street,Washburn,IL,61570,40.91918,-89.29098,50,2000,2000
+F,Murphysboro Police Department,,CM61-BEAD-IL-BOTB-0077,202 North 11Th Street,Murphysboro,IL,62966,37.76574,-89.33495,50,2000,2000
+F,Randolph County Sheriffs / Randolph County Jail,1012120889,CM61-BEAD-IL-BOTB-0182,200 West Buena Vista Street,Chester,IL,62233,37.90373,-89.82826,50,2000,2000
+F,Bond County Sheriff,,CM61-BEAD-IL-BOTB-0168,403 South Second Street,Greenville,IL,62246,38.88936,-89.41282,50,2000,2000
+F,Pulaski County Sheriffs Office,,CM61-BEAD-IL-BOTB-0227,500 Illinois Avenue,Mound City,IL,62963,37.0896,-89.16232,50,2000,2000
+F,La Moille Police Department,,CM61-BEAD-IL-BOTB-0249,68 North Main Street,La Moille,IL,61330,41.5364,-89.27844,50,2000,2000
+F,Paris Police Department,,CM61-BEAD-IL-BOTB-0278,211 West Washington Street,Paris,IL,61944,39.61043,-87.69778,50,8000,8000
+F,Ashton Police Department,,CM61-BEAD-IL-BOTB-0018,902 Main Street,Ashton,IL,61006,41.86634,-89.22066,50,2000,2000
+F,Hinckley Police Department,,CM61-BEAD-IL-BOTB-0229,700 James Street,Hinckley,IL,60520,41.76691,-88.65139,50,2000,2000
+F,Illinois State Police - District 19,,CM61-BEAD-IL-BOTB-0068,919 State Highway 14,Carmi,IL,62821,38.08259,-88.2036,50,7000,7000
+F,Cherry Police Department,,CM61-BEAD-IL-BOTB-0249,100 South Main Street,Cherry,IL,61317,41.42676,-89.21262,50,2000,2000
+F,Grantfork Police Department,,CM61-BEAD-IL-BOTB-0171,"203 Rock Street, Grantfork Senior Center",Highland,IL,62249,38.82933,-89.66628,50,2000,2000
+G,Illinois Department Of Natural Resources - Region 2 Office,,CM61-BEAD-IL-BOTB-0241,2050 West Stearns Road,Bartlett,IL,60103,41.97837,-88.2566,50,2000,2000
+F,Union Police Department,,CM61-BEAD-IL-BOTB-0160,17703 Ocock Road,Union,IL,60180,42.24041,-88.54236,50,2000,2000
+F,Prairie Grove Police Department,,CM61-BEAD-IL-BOTB-0060,3121 Barreville Road,Prairie Grove,IL,60012,42.28448,-88.26183,50,2000,2000
+F,Orient Police Department,,CM61-BEAD-IL-BOTB-0003,404 South Lincoln Street,Orient,IL,62896,37.91487,-88.9759,50,7000,7000
+F,Joppa Police Department,,CM61-BEAD-IL-BOTB-0200,217 North Avenue,Metropolis,IL,62960,37.20475,-88.84473,50,2000,2000
+F,University Of Illinois - Springfield Campus Police Department,,CM61-BEAD-IL-BOTB-0246,1 University Drive,Springfield,IL,62703,39.73166,-89.61664,50,2000,2000
+F,Belgium Police Department,,CM61-BEAD-IL-BOTB-0244,22 Orlea Street,Belgium,IL,61883,40.05633,-87.63241,50,2000,2000
+F,Scott Afb Fire Department,,CM61-BEAD-IL-BOTB-0237,Scott Air Force Base,Scott,IL,62225,38.5427,-89.85518,50,2000,2000
+F,Bluegrass Fire Protection District,,CM61-BEAD-IL-BOTB-0209,123 West Logan Street,Potomac,IL,61865,40.30706,-87.80239,50,2000,2000
+F,Henry Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0249,428 Western Avenue,Henry,IL,61537,41.11142,-89.36083,50,2000,2000
+F,Ewing - Northern Fire Protection District Station 3,,CM61-BEAD-IL-BOTB-0075,8950 Steel City Road,Benton,IL,62812,37.99306,-88.87647,50,2000,2000
+H,North Logan Healthcare Center,,CM61-BEAD-IL-BOTB-0209,801 North Logan Avenue,Danville,IL,61832,40.13745,-87.64436,40,2000,2000
+F,Leonore Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0249,107 Monroe Street,Leonore,IL,61332,41.18943,-88.98172,50,2000,2000
+F,Winnebago County Fire Protection District 1 Station 2,,CM61-BEAD-IL-BOTB-0282,13086 Mitchell Street,Durand,IL,61024,42.44377,-89.19823,50,5000,5000
+F,Enfield Fire Department,,CM61-BEAD-IL-BOTB-0068,201 West Main Street,Enfield,IL,62835,38.09933,-88.33908,50,7000,7000
+F,Chester Fire Department,,CM61-BEAD-IL-BOTB-0182,1330 State Street,Chester,IL,62233,37.91421,-89.82034,50,2000,2000
+F,Cherry Fire Department,,CM61-BEAD-IL-BOTB-0249,118 South Main Street,Cherry,IL,61317,41.42641,-89.21258,50,2000,2000
+F,Fox Lake Fire Department Station 3,,CM61-BEAD-IL-BOTB-0060,26603 West Molidor Road,Ingleside,IL,60041,42.34606,-88.15176,50,2000,2000
+F,Ashmore Fire Protection District,,CM61-BEAD-IL-BOTB-0278,202 South Illinois Street,Ashmore,IL,61912,39.53284,-88.02271,50,8000,8000
+F,Martinsville Fire Protection District Headquarters,,CM61-BEAD-IL-BOTB-0253,8 North Union Street,Martinsville,IL,62442,39.33291,-87.88512,50,2000,2000
+F,Patoka Fire Protection District And Ambulance Service,,CM61-BEAD-IL-BOTB-0250,202 West Fayette Avenue,Patoka,IL,62875,38.75326,-89.09711,50,2000,2000
+F,Mendota - Troy Grove Rural Fire Protection District,,CM61-BEAD-IL-BOTB-0249,High Street And Oregon Street,Troy Grove,IL,61372,41.46618,-89.0806,50,2000,2000
+F,Windsor Fire District,,CM61-BEAD-IL-BOTB-0140,1515 Maine Avenue,Windsor,IL,61957,39.43647,-88.60097,50,1000,1000
+F,Logan - Trivoli Fire Protection District Lake Camelot Station,,CM61-BEAD-IL-BOTB-0201,9717 West Guinivere Drive,Mapleton,IL,61547,40.63658,-89.74852,50,2000,2000
+F,Duquoin Fire Department Station 2,,CM61-BEAD-IL-BOTB-0077,Us Highway 51,Duquoin,IL,62832,38.00209,-89.23598,50,2000,2000
+F,Woodson Illinois Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0196,304 Hodges Street,Woodson,IL,62695,39.6278,-90.2202,50,2000,2000
+F,West City Fire Department,,CM61-BEAD-IL-BOTB-0075,1000 West Blakely Street,West City,IL,62812,37.99316,-88.93871,50,2000,2000
+F,Verona - Kinsman Fire Protection District,,CM61-BEAD-IL-BOTB-0152,429 Division Street,Verona,IL,60479,41.21633,-88.50206,50,2000,2000
+F,Ewing - Northern Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0074,115 West Main Street,Ewing,IL,62836,38.08878,-88.85312,50,2000,2000
+F,Dana Fire Protection District,,CM61-BEAD-IL-BOTB-0249,115 East Washington Street,Dana,IL,61321,40.95695,-88.94962,50,2000,2000
+H,United Energy Workers Healthcare Corp.,,CM61-BEAD-IL-BOTB-0251,611 East Fifth Street,Metropolis,IL,62960,37.14763,-88.72508,50,2000,2000
+F,Washburn Fire And Ambulance Department,,CM61-BEAD-IL-BOTB-0053,217 East Walnut Street,Washburn,IL,61570,40.91826,-89.28894,50,2000,2000
+F,Reddick Community Fire Protection District,,CM61-BEAD-IL-BOTB-0249,210 East Main Street,Reddick,IL,60961,41.09609,-88.24619,50,2000,2000
+F,Arrowsmith Fire Department,,CM61-BEAD-IL-BOTB-0121,303 North Main Street,Arrowsmith,IL,61722,40.45079,-88.6314,50,2000,2000
+F,Standard Fire Protection District,,CM61-BEAD-IL-BOTB-0235,121 West State Highway 71,Standard,IL,61363,41.25817,-89.18358,50,2000,2000
+F,Percy Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0051,205 East Pine Street,Percy,IL,62272,38.01635,-89.61704,50,7000,7000
+F,Waterman Community Fire Protection District,1117668024,CM61-BEAD-IL-BOTB-0183,160 North Cedar Street,Waterman,IL,60556,41.76973,-88.77476,50,2000,2000
+F,Ellsworth Fire Department,,CM61-BEAD-IL-BOTB-0121,602 North Main Street,Ellsworth,IL,61737,40.45319,-88.71519,50,2000,2000
+F,Star Ambulance Kempel Enterprises,,CM61-BEAD-IL-BOTB-0033,3155 United States Highway Business Route 20 West,Freeport,IL,61032,42.31264,-89.67381,50,2000,2000
+F,Mchenry Township Fire Protection District Station 3,,CM61-BEAD-IL-BOTB-0060,809 West Rand Road,Mchenry,IL,60051,42.33429,-88.21298,50,2000,2000
+F,Lee Rural Fire Protection District,,CM61-BEAD-IL-BOTB-0281,103 East Lee Road,Lee,IL,60530,41.79001,-88.9402,50,5000,5000
+F,Middlefork Ambulance Service,,CM61-BEAD-IL-BOTB-0209,123 West Logan Street,Potomac,IL,61865,40.30708,-87.80268,50,2000,2000
+F,Hurst Ambulance Service,,CM61-BEAD-IL-BOTB-0075,120 North King Street,Hurst,IL,62949,37.83174,-89.14494,50,2000,2000
+H,Riverside Senior Life Community,,CM61-BEAD-IL-BOTB-0249,1485 Butterfield Trail,Kankakee,IL,60901,41.12508,-87.88824,50,2000,2000
+H,Cottages At Fox Lake (The),,CM61-BEAD-IL-BOTB-0060,"16,18,20,22 Lilac Ave",Fox Lake,IL,60020,42.39256,-88.17515,50,2000,2000
+H,Fair Oaks,,CM61-BEAD-IL-BOTB-0243,200 Health Care Drive,Greenville,IL,62246,38.90338,-89.40763,50,2000,2000
+H,Arcola Health Care Center,,CM61-BEAD-IL-BOTB-0278,422 E. Fourth St.,Arcola,IL,61910,39.67657,-88.30286,50,8000,8000
+H,Wauconda Healthcare And Rehab,,CM61-BEAD-IL-BOTB-0060,176 Thomas Court,Wauconda,IL,60084,42.25524,-88.1474,50,2000,2000
+H,Decatur Rehab & Health Care Ct,,CM61-BEAD-IL-BOTB-0027,136 South Dipper Lane,Decatur,IL,62522,39.8419,-89.00052,50,2000,2000
+H,Miller Health Care Center,,CM61-BEAD-IL-BOTB-0249,1601 Butterfield Trail,Kankakee,IL,60901,41.12523,-87.88824,50,2000,2000
+H,Metropolis Nursing & Rehab Ctr,,CM61-BEAD-IL-BOTB-0251,2299 Metropolis Street,Metropolis,IL,62960,37.16872,-88.72514,50,2000,2000
+H,Vandalia Rehab & Health Care C,,CM61-BEAD-IL-BOTB-0252,1500 West St Louis Avenue,Vandalia,IL,62471,38.95662,-89.11042,50,2000,2000
+H,Daystar Nursing & Rehab Center,,CM61-BEAD-IL-BOTB-0227,2001 Cedar Street,Cairo,IL,62914,37.00216,-89.17842,50,2000,2000
+H,Southgate Health Care Center,,CM61-BEAD-IL-BOTB-0251,900 E. Ninth St.,Metropolis,IL,62960,37.15017,-88.7196,50,2000,2000
+H,Hopedale Hospital,,CM61-BEAD-IL-BOTB-0210,"107 Tremont Street, Po Box 267",Hopedale,IL,61747,40.41841,-89.41756,50,2000,2000
+H,"Hshs Holy Family Hospital, Inc",,CM61-BEAD-IL-BOTB-0243,200 Health Care Drive,Greenville,IL,62246,38.90321,-89.40765,50,2000,2000
+H,Marshall Browning Hospital,,CM61-BEAD-IL-BOTB-0077,"900 N Washington St, Po Box 192",Du Quoin,IL,62832,38.02527,-89.23648,50,2000,2000
+H,Massac Memorial Hospital,,CM61-BEAD-IL-BOTB-0200,28 Chick St,Metropolis,IL,62960,37.16638,-88.74005,50,2000,2000
+H,Paris Community Hospital,,CM61-BEAD-IL-BOTB-0278,721 E Court St,Paris,IL,61944,39.60684,-87.67766,50,8000,8000
+H,Sarah Bush Lincoln Health Center,,CM61-BEAD-IL-BOTB-0140,"1000 Health Ctr Dr, Po Box 372",Mattoon,IL,61938,39.48854,-88.27311,50,1000,1000
+P,Kankakee County Housing Authority,,CM61-BEAD-IL-BOTB-0014,185 Saint Joseph,Kankakee,IL,60901,41.12,-87.8399,50,2000,2000
+H,Sparta Community Hospital,,CM61-BEAD-IL-BOTB-0248,818 E Broadway St,Sparta,IL,62286,38.12412,-89.69154,50,2000,2000
+H,Decatur Memorial Hospital Express Care - North,,CM61-BEAD-IL-BOTB-0027,3131 North Water Street,Decatur,IL,62526,39.87904,-88.95567,50,2000,2000
+F,Perry County Courthouse,,CM61-BEAD-IL-BOTB-0077,1 Public Square,Pinckneyville,IL,62274,38.0736,-89.37952,50,2000,2000
+P,Perry County Housing Authority,,CM61-BEAD-IL-BOTB-0077,120 S Walnut Street,Du Quoin,IL,62832,38.00925,-89.24106,50,2000,2000
+G,Ft Massac State Park - Maintenance Building,,CM61-BEAD-IL-BOTB-0251,27 Ft Massac Drive,Metropolis,IL,62960,37.15012,-88.71117,50,2000,2000
+G,Il Department Of Natural Resources - Dnr Little Grassy Fish Hatchery ,,CM61-BEAD-IL-BOTB-0222,1258 Hatchery Ln,Makanda,IL,62958,37.65026,-89.13206,50,10000,10000
+G,Il Department Of Natural Resources -  Coffeen Lake Sfwa,,CM61-BEAD-IL-BOTB-0243,15084 North 4Th Ave,Coffeen,IL,62017,39.0567,-89.41232,50,2000,2000
+G,Il Department Of Natural Resources - Giant City Lodge,,CM61-BEAD-IL-BOTB-0279,460 Giant City Lodge Road,Makanda,IL,62958,37.59238,-89.18343,50,2000,2000
+C,Il Department Of Employment Security - Carmi Job Center,,CM61-BEAD-IL-BOTB-0068,1700 College Ave,Carmi,IL,62821,38.07925,-88.18672,50,7000,7000
+C,Kankakee County Housing Developmentcorporation Nfp,,CM61-BEAD-IL-BOTB-0014,185 N Saint Joseph Ave,Kankakee,IL,60901,41.12,-87.8399,50,2000,2000
+C,Individual Learning Solutionsincorporated,,CM61-BEAD-IL-BOTB-0075,21455 Old Delta Mine Rd,Marion,IL,62959,37.71278,-88.76257,50,2000,2000
+C,Coles County Council On Aging,,CM61-BEAD-IL-BOTB-0140,11021 East County Road 800 North,Charleston,IL,61920,39.49263,-88.26775,50,1000,1000
+C,Young Womens Christian Association,,CM61-BEAD-IL-BOTB-0014,1086 E Court St,Kankakee,IL,60901,41.11869,-87.85127,50,2000,2000
+C,Consumer Credit Counseling Service Of Northern Illinois Inc,,CM61-BEAD-IL-BOTB-0192,13707 W Jackson St B,Woodstock,IL,60098,42.31525,-88.46561,50,2000,2000
+C,Kankakee County Community Services Inc,,CM61-BEAD-IL-BOTB-0014,657 E Court St Ste 20,Kankakee,IL,60901,41.11989,-87.85735,50,2000,2000
+C,Hope Meadows,,CM61-BEAD-IL-BOTB-0284,1530 Fairway Dr,Rantoul,IL,61866,40.30396,-88.13038,50,10000,10000
+C,Riverside Senior Living Center,,CM61-BEAD-IL-BOTB-0014,350 N Wall St,Kankakee,IL,60901,41.12467,-87.88213,50,2000,2000
+C,Winnebago County Farm Bureau Foundation,,CM61-BEAD-IL-BOTB-0234,1925 S Meridian Rd,Rockford,IL,61102,42.25436,-89.17453,40,2000,2000
+C,Kemmerer Village,,CM61-BEAD-IL-BOTB-0283,941 N 2500 East Rd,Assumption,IL,62510,39.48406,-89.06339,50,10000,10000
+C,Shawnee Development Council Inc,,CM61-BEAD-IL-BOTB-0227,530 W Washington,Karnak,IL,62956,37.29329,-88.98016,50,2000,2000
+C,Community Link Inc,,CM61-BEAD-IL-BOTB-0073,1665 N 4Th St,Breese,IL,62230,38.61091,-89.51002,50,2000,2000
+C,Community Service Center Of Northern Champaign County,,CM61-BEAD-IL-BOTB-0284,520 E Wabash Ave Ste 1,Rantoul,IL,61866,40.30651,-88.15102,50,10000,10000
+C,Family Ymca Of Fayette County,,CM61-BEAD-IL-BOTB-0252,710 N Rock Island Ave,Vandalia,IL,62471,38.97025,-89.11796,50,2000,2000
+C,Simple Room,,CM61-BEAD-IL-BOTB-0168,405 Franklin Ave,Greenville,IL,62246,38.88448,-89.41478,50,2000,2000
+C,Woodford County Heartline Association Incorporated,,CM61-BEAD-IL-BOTB-0148,300 Reagan Dr,Eureka,IL,61530,40.71193,-89.26858,50,2000,2000
+C,Southernmost Illinois Delta Empowerment Zone,,CM61-BEAD-IL-BOTB-0227,330 Enterprise Way,Mounds,IL,62964,37.10841,-89.19914,50,2000,2000
+C,Association For The Developmentally Disabled Of Woodford County,,CM61-BEAD-IL-BOTB-0148,200 Moody St,Eureka,IL,61530,40.70838,-89.27185,50,2000,2000
+C,Durand Charm Nfp,,CM61-BEAD-IL-BOTB-0282,308 W. Main St. ,Durand,IL,61024,42.43673,-89.33585,50,5000,5000
+C,Center For Nonviolence And Conflict Transformationinc,,CM61-BEAD-IL-BOTB-0282,6909 Auburn Rd,Rockford,IL,61101,42.29298,-89.1739,50,5000,5000
+C,Mindseye Radio,,CM61-BEAD-IL-BOTB-0078,9541 Church Circle Dr,Belleville,IL,62223,38.56323,-90.08778,50,2000,2000
+C,Breaking The Cycle Ebu,,CM61-BEAD-IL-BOTB-0227,204 S Blanche St,Mounds,IL,62964,37.11288,-89.19814,50,2000,2000
+C,3 Kings Of Peace Mentoring Center,,CM61-BEAD-IL-BOTB-0244,700 Commerce Street,Danville,IL,61832,40.13717,-87.60576,50,2000,2000
+H,Thresholds Substance Use Treatment,,CM61-BEAD-IL-BOTB-0014,3015 W. Harrison,Chicago,IL,60612,41.11924,-87.84144,50,2000,2000
+L,Argenta-Oreana Cusd 1 ,,CM61-BEAD-IL-BOTB-0175,200 East East Street,Argenta,IL,62501,39.98559,-88.81897,50,2000,2000
+L,Argenta-Oreana Public Library District Argenta Public Library,1292552582,CM61-BEAD-IL-BOTB-0175,100 East Water Street,Argenta,IL,62501,39.98117,-88.82221,50,2000,2000
+L,Argenta-Oreana Public Library District Oreana Public Library,,CM61-BEAD-IL-BOTB-0027,211 South Route 48,Oreana,IL,62554,39.93942,-88.86438,50,2000,2000
+L,Assumption Public Library District ,,CM61-BEAD-IL-BOTB-0283,205 North Oak Street,Assumption,IL,62510,39.52062,-89.04877,50,10000,10000
+L,Blue Mound Memorial Library District ,,CM61-BEAD-IL-BOTB-0283,213 North Saint Marie Street,Blue Mound,IL,62513,39.70063,-89.12329,50,10000,10000
+L,Bond County Cud #2 District Office,,CM61-BEAD-IL-BOTB-0243,1008 North Hena Street,Greenville,IL,62246,38.90013,-89.39894,50,2000,2000
+L,Breese Public Library ,1018021882,CM61-BEAD-IL-BOTB-0142,530 North Third Street,Breese,IL,62230,38.60963,-89.52835,50,2000,2000
+L,Cairo Public Library A.B. Safford Memorial Library,,CM61-BEAD-IL-BOTB-0227,1609 Washington Avenue,Cairo,IL,62914,37.00307,-89.17376,50,2000,2000
+L,Carmi Public Library ,,CM61-BEAD-IL-BOTB-0068,103 Slocumb Street,Carmi,IL,62821,38.08692,-88.16439,50,7000,7000
+L,Carmi-White County Cusd #5 ,,CM61-BEAD-IL-BOTB-0068,211 West Robinson Street,Carmi,IL,62821,38.08724,-88.16266,50,7000,7000
+L,Cary Area Public Library District ,,CM61-BEAD-IL-BOTB-0060,1606 Three Oaks Road,Cary,IL,60013,42.22096,-88.23075,50,2000,2000
+L,Cary C.C.S.D. #26 ,,CM61-BEAD-IL-BOTB-0060,2115 Crystal Lake Road,Cary,IL,60013,42.22924,-88.2393,50,2000,2000
+L,Catlin Public Library District ,1108514666,CM61-BEAD-IL-BOTB-0209,101 Mapleleaf Drive,Catlin,IL,61817,40.06603,-87.71427,50,2000,2000
+L,Central Citizens' Library District ,,CM61-BEAD-IL-BOTB-0008,1134 East 3100 North Road,Clifton,IL,60927,40.95966,-87.91739,50,7000,7000
+L,Central Public Library District ,,CM61-BEAD-IL-BOTB-0040,701 Oak Street A,Evansville,IL,62242,38.09164,-89.93459,50,2000,2000
+L,Cheney'S Grove Township Library ,,CM61-BEAD-IL-BOTB-0121,204 South State Street,Saybrook,IL,61770,40.4258,-88.52907,50,2000,2000
+L,Chenoa Public Library District ,,CM61-BEAD-IL-BOTB-0278,230 South Green Street,Chenoa,IL,61726,40.74299,-88.72097,50,8000,8000
+L,Chester Public Library ,,CM61-BEAD-IL-BOTB-0182,733 State Street,Chester,IL,62233,37.90626,-89.82669,50,2000,2000
+L,Clifton Public Library ,,CM61-BEAD-IL-BOTB-0008,150 East Fourth Avenue,Clifton,IL,60927,40.93372,-87.93423,50,7000,7000
+L,Clinton Township Public Library ,,CM61-BEAD-IL-BOTB-0183,110 South Elm Street,Waterman,IL,60556,41.76904,-88.77365,50,2000,2000
+L,Coulterville Public Library ,1012123693,CM61-BEAD-IL-BOTB-0058,103 South Fourth Street,Coulterville,IL,62237,38.18612,-89.60399,50,2000,2000
+L,Crab Orchard Public Library District ,1135727671,CM61-BEAD-IL-BOTB-0075,20012 Crab Orchard Road,Marion,IL,62959,37.73062,-88.79149,50,2000,2000
+L,Cutler Public Library Cutler Community Center,1025330895,CM61-BEAD-IL-BOTB-0051,409 South Main Street,Cutler,IL,62238,38.02964,-89.56591,50,7000,7000
+L,Danvers Township Library ,,CM61-BEAD-IL-BOTB-0061,117 East Exchange Street,Danvers,IL,61732,40.52817,-89.17691,50,2000,2000
+L,Dodge Memorial Public Library District ,,CM61-BEAD-IL-BOTB-0227,22440 Railroad Street,Olive Branch,IL,62969,37.16903,-89.35141,50,2000,2000
+L,Edward Chipman Public Library ,,CM61-BEAD-IL-BOTB-0249,126 North Locust Street,Momence,IL,60954,41.16396,-87.66091,50,2000,2000
+L,El Paso District Library ,,CM61-BEAD-IL-BOTB-0194,149 West First Street,El Paso,IL,61738,40.73962,-89.01872,50,2000,2000
+L,El Paso-Gridley Cusd #11 Unit Office,,CM61-BEAD-IL-BOTB-0194,97 W 5Th Street,El Paso,IL,61738,40.74379,-89.01791,50,2000,2000
+L,Eureka Public Library District ,,CM61-BEAD-IL-BOTB-0148,202 South Main Street,Eureka,IL,61530,40.72003,-89.27326,50,2000,2000
+L,Evans Public Library District ,,CM61-BEAD-IL-BOTB-0252,215 South Fifth Street,Vandalia,IL,62471,38.96025,-89.09648,50,2000,2000
+L,Evansville Public Library ,,CM61-BEAD-IL-BOTB-0040,602 Public Street,Evansville,IL,62242,38.09079,-89.93636,50,2000,2000
+L,Fci Greenville Prison Library,,CM61-BEAD-IL-BOTB-0243,1400 East County Route 40,Greenville,IL,62246,38.87913,-89.38982,50,2000,2000
+L,Flagg-Rochelle Public Library District ,,CM61-BEAD-IL-BOTB-0018,619 Fourth Avenue,Rochelle,IL,61068,41.92313,-89.06843,50,2000,2000
+L,Forsyth Public Library ,,CM61-BEAD-IL-BOTB-0027,268 South Elwood Street,Forsyth,IL,62535,39.93326,-88.95045,50,2000,2000
+L,Fox Lake Public Library District ,,CM61-BEAD-IL-BOTB-0060,255 East Grand Avenue,Fox Lake,IL,60020,42.39366,-88.16078,50,2000,2000
+L,Frankfort Cusd #168 ,,CM61-BEAD-IL-BOTB-0075,900 North Cherry Street,West Frankfort,IL,62896,37.90594,-88.90838,50,2000,2000
+L,Goose Creek District Library ,,CM61-BEAD-IL-BOTB-0278,220 North Highway Avenue,Deland,IL,61839,40.1253,-88.64677,50,8000,8000
+L,Grant Park Public Library ,,CM61-BEAD-IL-BOTB-0249,107 West Taylor Street,Grant Park,IL,60940,41.24129,-87.64513,50,2000,2000
+L,Greenville Public Library ,1068767232,CM61-BEAD-IL-BOTB-0168,414 West Main Street,Greenville,IL,62246,38.89179,-89.41493,50,2000,2000
+L,H.A. Peine District Library ,,CM61-BEAD-IL-BOTB-0103,202 North Main Street,Minier,IL,61759,40.43461,-89.31458,50,2000,2000
+L,Henry Public Library ,1056680279,CM61-BEAD-IL-BOTB-0249,702 Front Street,Henry,IL,61537,41.10875,-89.35628,50,2000,2000
+L,Hinckley Public Library District ,,CM61-BEAD-IL-BOTB-0088,100 North Maple Street,Hinckley,IL,60520,41.76961,-88.63932,50,2000,2000
+L,Homer Community Library ,1028661297,CM61-BEAD-IL-BOTB-0284,500 East Second Street,Homer,IL,61849,40.03819,-87.95197,50,10000,10000
+L,Hoopeston Public Library District ,,CM61-BEAD-IL-BOTB-0209,110 North Fourth Street,Hoopeston,IL,60942,40.46858,-87.66493,50,2000,2000
+L,Illinois Prairie District Public Library Benson Branch Library,1079047202,CM61-BEAD-IL-BOTB-0148,420 East Front Street,Benson,IL,61516,40.85058,-89.12035,50,2000,2000
+L,Illinois Prairie District Public Library Washburn Branch Library,,CM61-BEAD-IL-BOTB-0053,102 West Magnolia Drive,Washburn,IL,61570,40.9206,-89.29141,50,2000,2000
+L,Johnsburg Public Library District ,,CM61-BEAD-IL-BOTB-0060,3000 North Johnsburg Road,Johnsburg,IL,60051,42.38182,-88.23642,50,2000,2000
+L,Kankakee Sd 111 Avis Huff Student Services,,CM61-BEAD-IL-BOTB-0014,369 North Fifth Avenue,Kankakee,IL,60901,41.12472,-87.87223,50,2000,2000
+L,Kankakee Sd 111 Lincoln Cultural Center,,CM61-BEAD-IL-BOTB-0014,240 Warren Avenue,Kankakee,IL,60901,41.11714,-87.84643,50,2000,2000
+L,Ladd Public Library District ,,CM61-BEAD-IL-BOTB-0147,125 North Main Street,Ladd,IL,61329,41.38231,-89.2189,50,2000,2000
+L,Lamoille-Clarion Public Library District ,,CM61-BEAD-IL-BOTB-0249,81 N. Main St.,La Moille,IL,61330,41.53265,-89.27972,50,2000,2000
+L,Leepertown Township Public Library ,,CM61-BEAD-IL-BOTB-0181,201 East Nebraska Street,Bureau,IL,61315,41.28799,-89.36626,50,2000,2000
+L,Limestone Township Library District ,,CM61-BEAD-IL-BOTB-0014,2701 West Tower Road,Kankakee,IL,60901,41.14086,-87.92769,50,2000,2000
+L,Malta Township Public Library ,1117651853,CM61-BEAD-IL-BOTB-0037,203 East Adams Street,Malta,IL,60150,41.92973,-88.8632,50,2000,2000
+L,Marissa Area Public Library District ,,CM61-BEAD-IL-BOTB-0248,212 North Main Street,Marissa,IL,62257,38.24711,-89.7539,50,2000,2000
+L,Maroa Public Library District ,,CM61-BEAD-IL-BOTB-0172,305 E Garfield St,Maroa,IL,61756,40.0342,-88.95287,50,2000,2000
+L,Marshall Public Library ,,CM61-BEAD-IL-BOTB-0086,612 Archer Avenue,Marshall,IL,62441,39.39099,-87.69553,50,2000,2000
+L,Martinsville Public Library District ,,CM61-BEAD-IL-BOTB-0253,120 East Cumberland Street,Martinsville,IL,62442,39.3341,-87.88056,50,2000,2000
+L,Massac County Usd #1 ,,CM61-BEAD-IL-BOTB-0251,401 Metropolis Street,Metropolis,IL,62960,37.14996,-88.73147,50,2000,2000
+L,Meridian Cusd #101 Meridian K-12 Library,,CM61-BEAD-IL-BOTB-0227,1401 Mounds Road,Mounds,IL,62964,37.1302,-89.16848,50,2000,2000
+L,Metropolis Public Library ,,CM61-BEAD-IL-BOTB-0251,317 Metropolis Street,Metropolis,IL,62960,37.14946,-88.73199,50,2000,2000
+L,Mills & Petrie Memorial Library And Gymnasium ,,CM61-BEAD-IL-BOTB-0018,704 North First Street,Ashton,IL,61006,41.86747,-89.22272,50,2000,2000
+L,Moore Memorial Library District ,,CM61-BEAD-IL-BOTB-0268,305 Warren Ave,Hillsdale,IL,61257,41.61139,-90.16973,50,1000,1000
+L,Murphysboro Cusd #186 Carruthers Elementary Library,,CM61-BEAD-IL-BOTB-0077,80 Candy Lane,Murphysboro,IL,62966,37.78095,-89.33833,50,2000,2000
+L,Murphysboro Cusd #186 District Office,,CM61-BEAD-IL-BOTB-0077,593 Ava Road,Murphysboro,IL,62966,37.80835,-89.34036,50,2000,2000
+L,Nauvoo Public Library ,,CM61-BEAD-IL-BOTB-0138,1270 Mulholland Street,Nauvoo,IL,62354,40.54963,-91.38244,50,2000,2000
+L,New Athens District Library ,1353183292,CM61-BEAD-IL-BOTB-0078,201 North Van Buren Street,New Athens,IL,62264,38.32676,-89.8781,50,2000,2000
+L,Norris City Memorial Public Library District Norris City Memorial Public Library District,,CM61-BEAD-IL-BOTB-0076,603 South Division Street,Norris City,IL,62869,37.976,-88.3285,50,2000,2000
+L,Oakwood Public Library District ,,CM61-BEAD-IL-BOTB-0208,110 East Finley Street,Oakwood,IL,61858,40.11476,-87.77743,50,2000,2000
+L,Ogden Rose Public Library ,,CM61-BEAD-IL-BOTB-0284,103 West Main Street,Ogden,IL,61859,40.11419,-87.95666,50,10000,10000
+L,Ohio Public Library District ,,CM61-BEAD-IL-BOTB-0080,112 North Main Street,Ohio,IL,61349,41.5581,-89.46187,50,2000,2000
+L,Olney Public Library ,,CM61-BEAD-IL-BOTB-0067,400 West Main Street,Olney,IL,62450,38.73177,-88.08882,50,7000,7000
+L,Olympia Cusd #16 Olympia North Elementary,,CM61-BEAD-IL-BOTB-0061,205 North State Street,Danvers,IL,61732,40.52989,-89.17211,50,2000,2000
+L,Olympia Cusd #16 Olympia West Elementary,,CM61-BEAD-IL-BOTB-0103,302 North School Street,Minier,IL,61759,40.43594,-89.31031,50,2000,2000
+L,Onarga Community Public Library District ,,CM61-BEAD-IL-BOTB-0278,209 West Seminary Avenue,Onarga,IL,60955,40.71505,-88.00953,50,8000,8000
+L,Paris Carnegie Public Library ,1054926481,CM61-BEAD-IL-BOTB-0278,207 South Main Street,Paris,IL,61944,39.6094,-87.69528,50,8000,8000
+L,Patoka Public Library ,,CM61-BEAD-IL-BOTB-0250,210 West Bond Street,Patoka,IL,62875,38.75429,-89.0978,50,2000,2000
+L,Paw Paw Public Library District ,,CM61-BEAD-IL-BOTB-0281,362 Chicago Road,Paw Paw,IL,61353,41.68882,-88.98248,50,5000,5000
+L,Peotone Public Library District ,1015707227,CM61-BEAD-IL-BOTB-0241,515 North First Street,Peotone,IL,60468,41.33836,-87.79193,40,2000,2000
+L,Philo Public Library District ,,CM61-BEAD-IL-BOTB-0284,115 East Washington Street,Philo,IL,61864,40.00698,-88.1581,50,10000,10000
+L,Pinckneyville Public Library ,1025329620,CM61-BEAD-IL-BOTB-0077,312 South Walnut Street,Pinckneyville,IL,62274,38.07696,-89.38271,50,2000,2000
+L,Pontiac Public Library ,,CM61-BEAD-IL-BOTB-0278,211 East Madison Street,Pontiac,IL,61764,40.88054,-88.62723,50,8000,8000
+L,Potomac Public Library District ,,CM61-BEAD-IL-BOTB-0209,110 East State Street,Potomac,IL,61865,40.30511,-87.79983,50,2000,2000
+L,Prairie Central Cusd #8 Prairie Central Primary West,,CM61-BEAD-IL-BOTB-0278,700 South Division Street,Chenoa,IL,61726,40.73745,-88.71917,50,8000,8000
+L,Putnam County Public Library District Granville Branch,,CM61-BEAD-IL-BOTB-0235,212 South Mccoy Street,Granville,IL,61326,41.26155,-89.22844,50,2000,2000
+L,Putnam County Public Library District Magnolia Branch,,CM61-BEAD-IL-BOTB-0249,114 North Chicago Street,Magnolia,IL,61336,41.11297,-89.19479,50,2000,2000
+L,Putnam County Public Library District Putnam (Condit) Branch,,CM61-BEAD-IL-BOTB-0249,105 North Center Street,Putnam,IL,61560,41.18154,-89.3961,50,2000,2000
+L,Putnam County Public Library District Putnam County Public Library District Headquarters,,CM61-BEAD-IL-BOTB-0249,214 North Fourth Street,Hennepin,IL,61327,41.25426,-89.34217,50,2000,2000
+L,Putnam County Public Library District Standard Branch,,CM61-BEAD-IL-BOTB-0235,121 First Street,Standard,IL,61363,41.25699,-89.18247,50,2000,2000
+L,Ramsey Public Library ,1118446329,CM61-BEAD-IL-BOTB-0243,401 South Superior Street,Ramsey,IL,62080,39.14097,-89.10867,50,2000,2000
+L,Rantoul Public Library ,,CM61-BEAD-IL-BOTB-0284,106 West Flessner Avenue,Rantoul,IL,61866,40.29436,-88.15971,50,10000,10000
+L,River East Public Library ,1355208477,CM61-BEAD-IL-BOTB-0060,813 West Illinois Route 120,Mchenry,IL,60051,42.33461,-88.2138,50,2000,2000
+L,Rochelle Elementary District #231 ,,CM61-BEAD-IL-BOTB-0018,1401 East Flagg Road,Rochelle`,IL,61068,41.94711,-89.08015,50,2000,2000
+L,Royalton Public Library District ,,CM61-BEAD-IL-BOTB-0075,305 South Dean Street,Royalton,IL,62983,37.87782,-89.11522,50,2000,2000
+L,Saint Joseph Township-Swearingen Memorial Library ,,CM61-BEAD-IL-BOTB-0284,201 North Third Street,Saint Joseph,IL,61873,40.11256,-88.04078,50,10000,10000
+L,Sarah Bush Lincoln Health Center Medical Library,,CM61-BEAD-IL-BOTB-0140,1000 Health Center Drive,Mattoon,IL,61938,39.48791,-88.2741,50,1000,1000
+L,Scott Air Force Base Scott Air Force Base Library,,CM61-BEAD-IL-BOTB-0237,510 Ward Drive,Scott Air Force Base,IL,62225,38.5382,-89.86959,50,2000,2000
+L,Sesser Public Library ,,CM61-BEAD-IL-BOTB-0075,303 West Franklin Street,Sesser,IL,62884,38.09155,-89.05308,50,2000,2000
+L,Sidney Community Library Sidney Community Library,,CM61-BEAD-IL-BOTB-0284,217 South David Street,Sidney,IL,61877,40.02423,-88.07368,50,10000,10000
+L,Sparta Public Library ,,CM61-BEAD-IL-BOTB-0248,211 West Broadway Street,Sparta,IL,62286,38.12296,-89.70501,50,2000,2000
+L,Steeleville Area Public Library District ,,CM61-BEAD-IL-BOTB-0254,625 South Sparta Street,Steeleville,IL,62288,38.00101,-89.65925,50,2000,2000
+L,Stinson Memorial Public Library District Wolf Lake Branch Library,,CM61-BEAD-IL-BOTB-0227,4720 North State Route 3,Wolf Lake,IL,62998,37.50462,-89.43741,50,2000,2000
+L,Sun River Terrace Public Library District ,,CM61-BEAD-IL-BOTB-0014,7219 East Chicago Street,Sun River Terrace,IL,60964,41.12179,-87.73646,50,2000,2000
+L,Toluca Public Library District Toluca Public Library District,,CM61-BEAD-IL-BOTB-0249,102 North Main Street,Toluca,IL,61369,41.00202,-89.13362,50,2000,2000
+L,Towanda District Library ,1090571805,CM61-BEAD-IL-BOTB-0069,301 South Taylor Street,Towanda,IL,61776,40.56291,-88.89513,50,7000,7000
+L,Tri-City Public Library District ,,CM61-BEAD-IL-BOTB-0135,600 South Main Street,Buffalo,IL,62515,39.84711,-89.40552,50,2000,2000
+L,Vienna Correctional Center Library,,CM61-BEAD-IL-BOTB-0001,6695 State Route 146 East,Vienna,IL,62995,37.40549,-88.78617,50,5000,5000
+L,Waynesville Township Library ,,CM61-BEAD-IL-BOTB-0061,303 East Second Street,Waynesville,IL,61778,40.23926,-89.12217,50,2000,2000
+L,Weldon Public Library District ,1022649678,CM61-BEAD-IL-BOTB-0175,505 Maple Street,Weldon,IL,61882,40.12085,-88.75147,50,2000,2000
+L,Wesclin Cusd #3 ,,CM61-BEAD-IL-BOTB-0237,699 Wesclin Road,Trenton,IL,62293,38.56993,-89.69324,50,2000,2000
+L,West Frankfort Public Library ,,CM61-BEAD-IL-BOTB-0003,402 East Poplar Street,West Frankfort,IL,62896,37.89862,-88.92335,50,7000,7000
+L,West Union District Library ,,CM61-BEAD-IL-BOTB-0137,209 West Union Street,West Union,IL,62477,39.21606,-87.66803,50,2000,2000
+L,Willow Branch Township Library ,,CM61-BEAD-IL-BOTB-0027,330 North Eldon Street,Cisco,IL,61830,40.0145,-88.72719,50,2000,2000
+L,Windsor Storm Memorial Public Library District ,,CM61-BEAD-IL-BOTB-0140,102 South Maple Street,Windsor,IL,61957,39.43807,-88.59335,50,1000,1000
+L,Winnebago County Law Library ,,CM61-BEAD-IL-BOTB-0249,Courthouse Building Third Floor,Rockford,IL,61101,42.33167,-89.15155,50,2000,2000
+L,Zeigler Public Library ,,CM61-BEAD-IL-BOTB-0075,102 East Maryland Street,Zeigler,IL,62999,37.89866,-89.05147,50,2000,2000
+H,COMMUNITY MEDICAL CLINIC OF ASSUMPTION,,CM61-BEAD-IL-BOTB-0283,118 N. WALNUT STREET,ASSUMPTION,IL,62510,39.519886,-89.050818,50,10000,10000
+F,Bellflower Fire Department Administrative Building,1090566237,CM61-BEAD-IL-BOTB-0121,205 Center St,Bellflower,IL,61724,40.3401568,-88.5248062,50,2000,2000
+H,ST JOSEPH'S HOSPITAL BREESE OF THE HOSP SISTERS 3RD ORDER - DBA CLINTON COUNTY RURAL HEALTH-CARLYLE,,CM61-BEAD-IL-BOTB-0243,14509 STATE ROUTE 127,CARLYLE,IL,62231,38.6323703,-89.3739202,50,2000,2000
+H,COULTERVILLE MEDICAL CLINIC,,CM61-BEAD-IL-BOTB-0058,203 E. GRANT,COULTERVILLE,IL,62237,38.1866338,-89.6045245,50,2000,2000
+H,PANA COMMUNITY HOSPITAL ASSOCIATION - DBA COWDEN MEDICAL GROUP,,CM61-BEAD-IL-BOTB-0139,209 E. ELM STREET,COWDEN,IL,62422,39.2515165,-88.8602376,50,1000,1000
+H,"BIO-MEDICAL APPLICATIONS OF ILLINOIS, INC. - DBA FRESENIUS MEDICAL CARE DUQOIN",1025328588,CM61-BEAD-IL-BOTB-0077,825 SUNSET AVE,DU QUOIN,IL,62832,37.9991517,-89.2373904,50,2000,2000
+H,MARSHALL BROWNING HOSPITAL ASSOCIATION - DBA MARSHALL BROWNING FAMILY HEALTH CENTER,,CM61-BEAD-IL-BOTB-0077,20 N. WASHINGTON STREET,DUQUOIN,IL,62832,38.0123468,-89.235912,50,2000,2000
+H,MARSHALL BROWNING HOSPITAL ASSOCIATION - DBA MARSHALL BROWNING HOSPITAL PHYSICIAN CLINIC,,CM61-BEAD-IL-BOTB-0077,900 N. WASHINGTON,DUQUOIN,IL,62832,38.0253742,-89.2362463,50,2000,2000
+G,Ellsworth Town Hall,1090571205,CM61-BEAD-IL-BOTB-0121,104 School St,Ellsworth,IL,61737,40.4519189,-88.7158623,50,2000,2000
+H,OSF HEALTHCARE SYSTEM - DBA OSF HEATLHCARE MEDICAL GROUP HENRY,1451753169,CM61-BEAD-IL-BOTB-0249,327 EDWARD ST,HENRY,IL,61537,41.1103428,-89.3554512,50,2000,2000
+H,FAMILY HEALTHCARE OF HOOPESTON,1108507632,CM61-BEAD-IL-BOTB-0209,705 S. DIXIE HWY,HOOPESTON,IL,60942,40.4599027,-87.6879405,50,2000,2000
+H,HOOPESTON MEDICAL CENTER,,CM61-BEAD-IL-BOTB-0209,801 EAST ORANGE,HOOPESTON,IL,60942,40.4587925,-87.6586525,50,2000,2000
+H,GOODHOPE HEALTHCARE AND HOME HEALTH SERVICES,1355195629,CM61-BEAD-IL-BOTB-0060,3631 MUNICIPAL DRIVE,MCHENRY,IL,60050,42.3225219,-88.2686565,50,2000,2000
+H,"BAPTIST HEALTHCARE SYSTEM, INC. - DBA BAPTIST HOME HEALTH AGENCY",,CM61-BEAD-IL-BOTB-0251,718 A EAST 5TH STREET,METROPOLIS,IL,62960,37.146106,-88.7234214,50,2000,2000
+H,MASSAC COUNTY SURGERY CENTER LLC - DBA THE ORTHOPAEDIC INSTITUTE SURGERY CENTER,1134079469,CM61-BEAD-IL-BOTB-0199,1811 E 5TH ST,METROPOLIS,IL,62960,37.1627789,-88.6991407,50,2000,2000
+H,MASSAC MEMORIAL HOSPITAL - DBA BHARAT PATEL MD,,CM61-BEAD-IL-BOTB-0251,1204 W. 10TH STREET,METROPOLIS,IL,62960,37.1627378,-88.740201,50,2000,2000
+H,MASSAC MEMORIAL HOSPITAL - DBA MASSAC MEMORIAL INTEGRATED CARE CLINIC,1134084348,CM61-BEAD-IL-BOTB-0251,"28 CHICK STREET, SUITE 100",METROPOLIS,IL,62960,37.1659923,-88.7392407,50,2000,2000
+H,MASSAC MEMORIAL MEDICAL CLINIC,,CM61-BEAD-IL-BOTB-0251,1204 W. 10TH ST,METROPOLIS,IL,62960,37.1627378,-88.740201,50,2000,2000
+H,"MERCY HEALTH - LOURDES HOSPITAL, LLC - DBA MERCY HEALTH - HOME CARE, PADUCAH",1134082634,CM61-BEAD-IL-BOTB-0251,704 EAST 5TH STREET STE #5,METROPOLIS,IL,62960,37.1463914,-88.7241452,50,2000,2000
+H,"MERCY HEALTH LOURDES HOSPITAL LLC - DBA MERCY HEALTH - HOSPICE, METROPOLIS",1134082634,CM61-BEAD-IL-BOTB-0251,"704 EAST 5TH STREET, SUITE #5",METROPOLIS,IL,62960,37.1463914,-88.7241452,50,2000,2000
+H,METROPOLIS DIALYSIS SERVICES LLC - DBA FRESENIUS MEDICAL CARE METROPOLIS,1412512717,CM61-BEAD-IL-BOTB-0251,20 HOSPITAL DR,METROPOLIS,IL,62960,37.1657772,-88.7408128,50,2000,2000
+H,MEMORIAL MEDICAL NAUVOO CLINIC,,CM61-BEAD-IL-BOTB-0138,1370 MULHOLLAND STREET,NAUVOO,IL,62354,40.5495301,-91.3806714,50,2000,2000
+H,"AMEDISYS ILLINOIS, LLC - DBA AMEDISYS HOME HEALTH",,CM61-BEAD-IL-BOTB-0237,1901 FRANKS SCOTT PARKWAY E STE 4,O'FALLON,IL,62269,38.5707439,-89.9222,50,2000,2000
+H,"O'FALLON SURGICAL CENTER, LLC",,CM61-BEAD-IL-BOTB-0237,741 INSIGHT AVE,O'FALLON,IL,62269,38.5874331,-89.9262517,50,2000,2000
+H,"RAI CARE CENTERS OF ILLINOIS I, LLC - DBA FRESENIUS MEDICAL CARE REGENCY PARK",1353161670,CM61-BEAD-IL-BOTB-0237,"124 REGENCY PARK DR, STE 1",O'FALLON,IL,62269,38.5899007,-89.9394396,50,2000,2000
+H,SERENITY HOSPICE AND HOME,,CM61-BEAD-IL-BOTB-0204,1658 S. ILLINOIS ROUTE 2,OREGON,IL,61061,41.9939007,-89.3387774,50,2000,2000
+H,PINCKNEYVILLE COMMUNITY HOSPITAL FAMILY MEDICAL CENTER,,CM61-BEAD-IL-BOTB-0077,5383 STATE ROUTE 154,PINCKNEYVILLE,IL,62274,38.0849851,-89.3492236,50,2000,2000
+H,QUINCY PHYSICIANS & SURGEONS CLINIC PLLC - DBA QUINCY MEDICAL GROUP,,CM61-BEAD-IL-BOTB-0048,405 EAST STATE ST.,PLEASANT HILL,IL,62366,39.4433806,-90.8723526,50,2000,2000
+G,OAKLAND TOWN HALL,1011250921,CM61-BEAD-IL-BOTB-0016,16222 RAY ROAD,RUSHVILLE,IL,62681,40.2062464,-90.4758283,50,2000,2000
+H,O'FALLON DIALYSIS,1451753804,CM61-BEAD-IL-BOTB-0237,1941 FRANK SCOTT PKWY E STE B,SHILOH,IL,62269,38.5708377,-89.9207457,50,2000,2000
+H,"THE REHABILITATION INSTITUTE OF SOUTHERN ILLINOIS, LLC",,CM61-BEAD-IL-BOTB-0237,2351 FRANK SCOTT PARKWAY EAST,SHILOH,IL,62269,38.5693025,-89.9071958,50,2000,2000
+H,FRANKLIN HOSPITAL DISTRICT - DBA WEST FRANKFORT FAMILY HEALTHCARE CLINIC,,CM61-BEAD-IL-BOTB-0003,"309 W. ST. LOUIS STREET, SUITE B",WEST FRANKFORT,IL,62896,37.9005298,-88.9327811,50,7000,7000
+H,"PEDIATRIC GROUP, LLC",,CM61-BEAD-IL-BOTB-0003,310 WEST ST. LOUIS STREET,WEST FRANKFORT,IL,62896,37.9000126,-88.9328372,50,7000,7000
+H,SOUTHERN ILLINOIS MEDICAL SERVICES NFP - DBA LOGAN PRIMARY CARE SERVICES,1292307968,CM61-BEAD-IL-BOTB-0003,"502 W. ST. LOUIS STREET, STE. 4",WEST FRANKFORT,IL,62896,37.8999517,-88.9345011,50,7000,7000
+H,R & R Country Care Llc,,CM61-BEAD-IL-BOTB-0269,1026 Janet Dr,Ruma,IL,62278,38.1321,-89.99641,71,1000,1000
+S,Trinity Lutheran School,,CM61-BEAD-IL-BOTB-0269,10247 S Prairie Rd,Red Bud,IL,62278,38.18408,-89.94317,71,1000,1000
+F,Hutsonville Police Department,,CM61-BEAD-IL-BOTB-0269,113 South Main Street,Hutsonville,IL,62433,39.10922,-87.65611,71,1000,1000
+H,Ridgeview Care Center,,CM61-BEAD-IL-BOTB-0269,413 Ridge Lane,Oblong,IL,62449,38.99536,-87.90564,71,1000,1000
+H,Heritage Health Care,,CM61-BEAD-IL-BOTB-0269,207 Wood Lane,Hutsonville,IL,62433,39.10433,-87.66262,71,1000,1000
+F,Hutsonville Township Fire Protection District,,CM61-BEAD-IL-BOTB-0269,108 South Pleasant Street,Hutsonville,IL,62433,39.10867,-87.65692,71,1000,1000
+F,Oblong Township Fire Protection District,,CM61-BEAD-IL-BOTB-0269,111 West Main Street,Oblong,IL,62449,39.00206,-87.90977,71,1000,1000
+S,Monee Elementary School,,CM61-BEAD-IL-BOTB-0278,25425 S Will Center Rd,Monee,IL,60449,41.42941,-87.72735,50,8000,8000
+F,Okawville Fire Protection District Venedy Station,,CM61-BEAD-IL-BOTB-0269,36 South Centennial Road,Venedy,IL,62214,38.39604,-89.64612,71,1000,1000
+F,Morrisonville Community Ambulance Service,,CM61-BEAD-IL-BOTB-0269,398 Sarpy Street,Morrisonville,IL,62546,39.42076,-89.45332,71,1000,1000
+F,Morrisonville Palmer Fire Protection District,,CM61-BEAD-IL-BOTB-0269,205 Southeast 6Th Street,Morrisonville,IL,62546,39.41687,-89.45118,71,1000,1000
+F,Taylorville Correctional Center,,CM61-BEAD-IL-BOTB-0269,1144 Illinois Route 29,Taylorville,IL,62568,39.51465,-89.22863,71,1000,1000
+S,Clinton Jr High School,,CM61-BEAD-IL-BOTB-0278,701 Illini Dr,Clinton,IL,61727,40.1424,-88.97741,50,8000,8000
+P,Dewitt County Housing Authority,,CM61-BEAD-IL-BOTB-0278,100 S Railroad Street,Clinton,IL,61727,40.15186,-88.95553,50,8000,8000
+F,Clinton Police Department,,CM61-BEAD-IL-BOTB-0278,118 West Washington Street,Clinton,IL,61727,40.15334,-88.96148,50,8000,8000
+F,Clinton Fire Department,,CM61-BEAD-IL-BOTB-0278,118 West Washington Street,Clinton,IL,61727,40.15335,-88.96151,50,8000,8000
+H,Manor Court Of Clinton,,CM61-BEAD-IL-BOTB-0278,1 Park Lane West,Clinton,IL,61727,40.14547,-88.97354,50,8000,8000
+F,Dewitt County Sheriff / Dewitt County Jail,,CM61-BEAD-IL-BOTB-0278,101 West Washington Street,Clinton,IL,61727,40.15388,-88.96119,50,8000,8000
+F,Martinsville Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0269,4902 North 370Th Street,Casey,IL,62420,39.21784,-87.93892,71,1000,1000
+F,Noble - Wakefield Fire Protection District Wakefield Fire Station,,CM61-BEAD-IL-BOTB-0269,1206 East Liberty Lane,Wakefield,IL,62448,38.84037,-88.2437,71,1000,1000
+F,Claremont - Bonpas Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0269,7908 East Berryville Lane,Calhoun,IL,62419,38.59982,-87.93324,71,1000,1000
+F,Crooked Creek Fire Protection District,,CM61-BEAD-IL-BOTB-0269,124 East Harrison Street,Hidalgo,IL,62432,39.15553,-88.14854,71,1000,1000
+F,Yale Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,109 South Range Street,Yale,IL,62481,39.12138,-88.02509,71,1000,1000
+F,Area Ambulance Service,,CM61-BEAD-IL-BOTB-0269,34068 Laurie Street,Medora,IL,62063,39.21565,-90.16541,71,1000,1000
+F,North Calhoun Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0275,Washington Street,Hamburg,IL,62045,39.23069,-90.71665,50,1000,1000
+P,White County Housing Authority,,CM61-BEAD-IL-BOTB-0269,500 4Th Street,Crossville,IL,62827,38.1606,-88.0683,71,1000,1000
+F,Crossville Police Department,,CM61-BEAD-IL-BOTB-0269,107 West Main Street,Crossville,IL,62827,38.16184,-88.06486,71,1000,1000
+F,Crossville Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,103 Main Street,Crossville,IL,62827,38.16179,-88.06481,71,1000,1000
+F,Union County Ambulance Service,,CM61-BEAD-IL-BOTB-0269,301 Mississippi Street,Jonesboro,IL,62952,37.45354,-89.27092,71,1000,1000
+F,Jonesboro Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,102 West Market Street,Jonesboro,IL,62952,37.45211,-89.26897,71,1000,1000
+F,Union County Courthouse,,CM61-BEAD-IL-BOTB-0269,309 West Market Street,Jonesboro,IL,62952,37.45282,-89.27174,71,1000,1000
+F,Cobden Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,201 North Appleknocker Street,Cobden,IL,62920,37.53375,-89.25485,71,1000,1000
+S,Jonesboro Elem School,,CM61-BEAD-IL-BOTB-0269,309 Cook Ave,Jonesboro,IL,62952,37.45028,-89.27539,71,1000,1000
+H,Cobden Rehab And Nrsg Center,,CM61-BEAD-IL-BOTB-0269,430 South Front Street,Cobden,IL,62920,37.52484,-89.25369,71,1000,1000
+H,Hidden Valley,,CM61-BEAD-IL-BOTB-0269,204 S. Pecon St.,Jonesboro,IL,62952,37.44887,-89.26573,71,1000,1000
+F,Dongola Police Department,,CM61-BEAD-IL-BOTB-0222,136 Northeast Front Street,Dongola,IL,62926,37.36208,-89.1643,50,10000,10000
+F,Union County Sheriff,,CM61-BEAD-IL-BOTB-0269,307 West Market Street,Jonesboro,IL,62952,37.45278,-89.2716,71,1000,1000
+F,Jonesboro Police Department,,CM61-BEAD-IL-BOTB-0269,103 North Main Street,Jonesboro,IL,62952,37.45216,-89.26847,71,1000,1000
+F,Miller Emergency Medical Services Incorporated,,CM61-BEAD-IL-BOTB-0269,800 South Main Street,Harrisburg,IL,62946,37.72953,-88.53993,71,1000,1000
+F,Manteno Police Department,,CM61-BEAD-IL-BOTB-0278,269 North Main Street,Manteno,IL,60950,41.25173,-87.83424,50,8000,8000
+H,St Joseph Nursing Home,,CM61-BEAD-IL-BOTB-0249,401 9Th Street,Lacon,IL,61540,41.02908,-89.40968,50,2000,2000
+F,Marshall County Sheriff / Marshall County Jail,,CM61-BEAD-IL-BOTB-0249,520 6Th Street,Lacon,IL,61540,41.02498,-89.40705,50,2000,2000
+F,Marshall County Courthouse,1056685201,CM61-BEAD-IL-BOTB-0249,122 North Prairie Street,Lacon,IL,61540,41.02501,-89.40774,50,2000,2000
+H,Marshall County Health Department,,CM61-BEAD-IL-BOTB-0249,319 6Th Street,Lacon,IL,61540,41.02579,-89.41005,50,2000,2000
+H,Cumberland Rehab & Health Cc,,CM61-BEAD-IL-BOTB-0269,300 North Marietta Street,Greenup,IL,62428,39.25277,-88.15765,71,1000,1000
+F,Cumberland County Jail,,CM61-BEAD-IL-BOTB-0269,166 Court House Square,Toledo,IL,62468,39.27203,-88.24589,71,1000,1000
+S,Lancaster Christian School,,CM61-BEAD-IL-BOTB-0269,22525 E 640 Rd,West Salem,IL,62476,38.54596,-87.85167,71,1000,1000
+F,Newman Community Fire Protection District,,CM61-BEAD-IL-BOTB-0003,202 West Yates Street,Newman,IL,61942,39.79766,-87.98589,50,7000,7000
+H,Carriage Crossing Senior Living,,CM61-BEAD-IL-BOTB-0278,909 Green Mill Rd,Arcola,IL,61910,39.67728,-88.28612,50,8000,8000
+F,Newman Police Department,,CM61-BEAD-IL-BOTB-0003,100 South King Street,Newman,IL,61942,39.79757,-87.98532,50,7000,7000
+F,Ashland Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,100 East Mechanic Street,Ashland,IL,62612,39.88954,-90.0039,71,1000,1000
+F,Towanda Fire Department,,CM61-BEAD-IL-BOTB-0069,203 West Jackson Street,Towanda,IL,61776,40.56652,-88.89926,50,7000,7000
+F,Towanda Fire Department And Ambulance,,CM61-BEAD-IL-BOTB-0069,211 West Jackson Street,Towanda,IL,61776,40.56718,-88.90144,50,7000,7000
+H,"Glenwood Of Effingham, The",,CM61-BEAD-IL-BOTB-0269,14061 East 1600Th St.,Effingham,IL,62401,39.14815,-88.54082,71,1000,1000
+H,Lawrence County Memorial Hospital,,CM61-BEAD-IL-BOTB-0003,2200 State St,Lawrenceville,IL,62439,38.72862,-87.69387,50,7000,7000
+H,United Methodist Village N. Campus,,CM61-BEAD-IL-BOTB-0003,2101 James St,Lawrenceville,IL,62439,38.72448,-87.69544,50,7000,7000
+H,United Methodist Village N Cam,,CM61-BEAD-IL-BOTB-0003,2101 James Street,Lawrenceville,IL,62439,38.7244,-87.69532,50,7000,7000
+H,"United Methodist Village, The",,CM61-BEAD-IL-BOTB-0003,1616 Cedar,Lawrenceville,IL,62439,38.72109,-87.69,50,7000,7000
+F,Lawrence County Jail,1101224365,CM61-BEAD-IL-BOTB-0003,1306 Lexington Avenue,Lawrenceville,IL,62439,38.72679,-87.68504,50,7000,7000
+F,Lawrence County Sheriffs Department / Lawrence County Jail,,CM61-BEAD-IL-BOTB-0003,1306 Lexington Avenue,Lawrenceville,IL,62439,38.72677,-87.68507,50,7000,7000
+F,Lawrenceville Police Department,,CM61-BEAD-IL-BOTB-0003,700 East State Street,Lawrenceville,IL,62439,38.72915,-87.6783,50,7000,7000
+F,Christy Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0269,109 East North Avenue,Sumner,IL,62466,38.71686,-87.86063,71,1000,1000
+H,Lawrence Community Hlthcr Ctr,,CM61-BEAD-IL-BOTB-0003,900 East Corporation Street,Bridgeport,IL,62417,38.71235,-87.74921,50,7000,7000
+P,Housing Authority Of The County Of Lawrence,,CM61-BEAD-IL-BOTB-0003,1109 12Th St,Lawrenceville,IL,62439,38.72559,-87.68376,50,7000,7000
+F,Bridgeport Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0003,339 Washington Street,Bridgeport,IL,62417,38.70753,-87.76169,50,7000,7000
+F,Lawrence County Court House,1101226096,CM61-BEAD-IL-BOTB-0003,1100 State Street,Lawrenceville,IL,62439,38.72903,-87.68258,50,7000,7000
+F,Bridgeport Police Department,,CM61-BEAD-IL-BOTB-0003,235 Washington Street,Bridgeport,IL,62417,38.70658,-87.7612,50,7000,7000
+F,Lawrence - Allison Fire Protection District,,CM61-BEAD-IL-BOTB-0003,1106 Walnut Street,Lawrenceville,IL,62439,38.73017,-87.68257,50,7000,7000
+F,Shawneetown Police Department,,CM61-BEAD-IL-BOTB-0269,303 North Lincoln Boulevard East,Shawneetown,IL,62984,37.71557,-88.18609,71,1000,1000
+F,Eldred Fire Department,,CM61-BEAD-IL-BOTB-0269,424 Pine Street,Eldred,IL,62027,39.28622,-90.55341,71,1000,1000
+H,Thomas H. Boyd Memorial Hospital,,CM61-BEAD-IL-BOTB-0003,800 School Street,Carrollton,IL,62016,39.2968,-90.41276,50,7000,7000
+S,North Greene Jr/Sr High Sch,,CM61-BEAD-IL-BOTB-0269,546 N Main St,White Hall,IL,62092,39.44292,-90.40137,71,1000,1000
+S,St John The Evangelist School,,CM61-BEAD-IL-BOTB-0003,426 3Rd St,Carrollton,IL,62016,39.30014,-90.4033,50,7000,7000
+S,North Greene Elem,,CM61-BEAD-IL-BOTB-0269,403 W North St,Roodhouse,IL,62082,39.487,-90.37534,71,1000,1000
+F,Carrollton Fire Protection District,,CM61-BEAD-IL-BOTB-0003,633 South Main Street,Carrollton,IL,62016,39.30067,-90.41053,50,7000,7000
+F,Carrollton Police Department,,CM61-BEAD-IL-BOTB-0003,621 South Main Street,Carrollton,IL,62016,39.30077,-90.41011,50,7000,7000
+P,Housing Authority Of Greene County,,CM61-BEAD-IL-BOTB-0269,325 N. Carr,White Hall,IL,62092,39.43992,-90.41004,71,1000,1000
+H,White Hall Nsg & Rehab Center,,CM61-BEAD-IL-BOTB-0269,620 West Bridgeport Street,White Hall,IL,62092,39.43883,-90.41536,71,1000,1000
+F,White Hall Police Department,,CM61-BEAD-IL-BOTB-0269,116 East Sherman Street,White Hall,IL,62092,39.43672,-90.40345,71,1000,1000
+F,Roodhouse Police Department,,CM61-BEAD-IL-BOTB-0003,137 West Palm Street,Roodhouse,IL,62082,39.48444,-90.37154,50,7000,7000
+H,Griggsville Estates,,CM61-BEAD-IL-BOTB-0269,201 S. Oak,Griggsville,IL,62340,39.70669,-90.73275,71,1000,1000
+F,Baylis Fire Protection District,,CM61-BEAD-IL-BOTB-0269,290 West Railroad Street,Baylis,IL,62314,39.72884,-90.91503,71,1000,1000
+F,Baylis Police Department,,CM61-BEAD-IL-BOTB-0269,140 South Main Street,Baylis,IL,62314,39.72759,-90.90728,71,1000,1000
+F,Spring Creek Fire Protection District,,CM61-BEAD-IL-BOTB-0275,310 East Field Street,Nebo,IL,62355,39.44458,-90.78722,50,1000,1000
+F,New Canton Fire Protection District,,CM61-BEAD-IL-BOTB-0269,220 North Main Street,New Canton,IL,62356,39.63893,-91.09946,71,1000,1000
+F,East Pike Fire Protection District,,CM61-BEAD-IL-BOTB-0269,431 Bluegrass Street,Milton,IL,62352,39.56538,-90.64957,71,1000,1000
+F,Brownstown Police Department,,CM61-BEAD-IL-BOTB-0269,114 East Main Street,Brownstown,IL,62418,38.99641,-88.95378,71,1000,1000
+F,Manchester Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,404 4Th Street,Manchester,IL,62663,39.54107,-90.33151,71,1000,1000
+F,Illinois State Police District 18,,CM61-BEAD-IL-BOTB-0269,102 State Highway 16,Litchfield,IL,62056,39.17461,-89.69428,71,1000,1000
+S,Lincoln Land Community College - Litchfield,,CM61-BEAD-IL-BOTB-0269,1 Lincoln Land Drive,Litchfield,IL,62056,39.16956,-89.68171,71,1000,1000
+F,Litchfield Fire Department Station 2,1123987595,CM61-BEAD-IL-BOTB-0269,1 Skyview Drive,Litchfield,IL,62056,39.16025,-89.66608,71,1000,1000
+F,Arch Air Medical Services Incorporated,,CM61-BEAD-IL-BOTB-0269,1 Skyview Drive,Litchfield,IL,62056,39.16006,-89.6661,71,1000,1000
+F,Harvel Police Department,,CM61-BEAD-IL-BOTB-0269,201 Main Street,Harvel,IL,62538,39.3566,-89.53218,71,1000,1000
+F,Farmersville - Waggoner Area Ambulance Service,,CM61-BEAD-IL-BOTB-0269,301 South Cleveland Street,Farmersville,IL,62533,39.44114,-89.65114,71,1000,1000
+S,Revive Alternative High School,1124003453,CM61-BEAD-IL-BOTB-0269,113 N School St,Raymond,IL,62560,39.32562,-89.57307,71,1000,1000
+S,Phoenix Safe Schools Program,,CM61-BEAD-IL-BOTB-0269,113 N School St,Raymond,IL,62560,39.32562,-89.57321,71,1000,1000
+F,Raymond - Harvel Fire Department,,CM61-BEAD-IL-BOTB-0269,123 East Broad Street,Raymond,IL,62560,39.32131,-89.5734,71,1000,1000
+F,Raymond Harville Ambulance Service,,CM61-BEAD-IL-BOTB-0269,121 East Broad Street,Raymond,IL,62560,39.32097,-89.57407,71,1000,1000
+S,Humboldt Bridges,,CM61-BEAD-IL-BOTB-0278,308 Adams St,Humboldt,IL,61931,39.68163,-88.28445,50,8000,8000
+S,Trinity Lutheran School,1130985703,CM61-BEAD-IL-BOTB-0269,318 E S 1St St,Stewardson,IL,62463,39.26298,-88.62416,71,1000,1000
+F,Strasburg Police Department,,CM61-BEAD-IL-BOTB-0269,105 East Commercial Street,Strasburg,IL,62465,39.35125,-88.61987,71,1000,1000
+F,Strasburg Fire Protection District,,CM61-BEAD-IL-BOTB-0269,103 Locust Street,Strasburg,IL,62465,39.35429,-88.6175,71,1000,1000
+F,Moweaqua Community Fire Protection District,,CM61-BEAD-IL-BOTB-0283,120 West Wall Street,Moweaqua,IL,62550,39.6239,-89.02155,50,1000,1000
+F,Moweaqua Community Ambulance Service,1130987177,CM61-BEAD-IL-BOTB-0283,120 West Wall Street,Moweaqua,IL,62550,39.62416,-89.0208,50,1000,1000
+H,Gardens At Moweaqua (The),,CM61-BEAD-IL-BOTB-0283,525 South Macon Street,Moweaqua,IL,62550,39.61974,-89.0175,50,1000,1000
+F,Tower Hill Fire Protection District,,CM61-BEAD-IL-BOTB-0269,101 South Michigan Street,Tower Hill,IL,62571,39.38872,-88.96018,71,1000,1000
+S,St Michael The Archangel School,,CM61-BEAD-IL-BOTB-0269,200 N Church St,Sigel,IL,62462,39.22689,-88.49153,71,1000,1000
+S,Shelbyville Bridges,,CM61-BEAD-IL-BOTB-0269,201 E North 12Th St,Shelbyville,IL,62565,39.41982,-88.79266,71,1000,1000
+H,Villas Of Holly Brook Shelbyville,,CM61-BEAD-IL-BOTB-0269,2201 W. Main Street,Shelbyville,IL,62565,39.40649,-88.81875,71,1000,1000
+F,Shelbyville Fire Protection District,,CM61-BEAD-IL-BOTB-0269,110 North Heinlein Drive,Shelbyville,IL,62565,39.40739,-88.81677,71,1000,1000
+H,Shelby County Public Health Department,,CM61-BEAD-IL-BOTB-0269,1700 West South Third Street,Shelbyville,IL,62565,39.40363,-88.81317,71,1000,1000
+S,John A Logan College,,CM61-BEAD-IL-BOTB-0269,700 Logan College Drive,Carterville,IL,62918,37.74655,-89.09334,71,1000,1000
+P,Housing Authority Of The County Of Williamson,,CM61-BEAD-IL-BOTB-0003,300 Hickory Street,Carterville,IL,62918,37.76305,-89.07618,50,7000,7000
+F,Carterville Police Department,,CM61-BEAD-IL-BOTB-0003,300 North Division Street,Carterville,IL,62918,37.76343,-89.07687,50,7000,7000
+F,Carterville Fire Department,,CM61-BEAD-IL-BOTB-0003,300 North Division Street,Carterville,IL,62918,37.76339,-89.07685,50,7000,7000
+F,Medora Police Department,,CM61-BEAD-IL-BOTB-0269,202 East Locust Street,Medora,IL,62063,39.17454,-90.14085,71,1000,1000
+F,Medora Community Fire Protection District,,CM61-BEAD-IL-BOTB-0269,221 East Washington Street,Medora,IL,62063,39.17621,-90.14049,71,1000,1000
+H,Carlinville Area Hospital (Sb),,CM61-BEAD-IL-BOTB-0269,20733 North Broad Street,Carlinville,IL,62826,39.29925,-89.88311,71,1000,1000
+H,Carlinville Area Hospital Association,,CM61-BEAD-IL-BOTB-0269,20733 N Broad St,Carlinville,IL,62626,39.29941,-89.88308,71,1000,1000
+H,Pleasant Hill Residence,,CM61-BEAD-IL-BOTB-0269,1016 W. North St.,Girard,IL,62640,39.45093,-89.79089,71,1000,1000
+H,Pleasant Hill Village,,CM61-BEAD-IL-BOTB-0269,1010 West North Street,Girard,IL,62640,39.45088,-89.79206,71,1000,1000
+F,Girard Fire Protection District,,CM61-BEAD-IL-BOTB-0269,115 North 1St Street,Girard,IL,62640,39.44712,-89.77784,71,1000,1000
+F,Girard Police Department,,CM61-BEAD-IL-BOTB-0269,111 West Madison Street,Girard,IL,62640,39.44513,-89.77785,71,1000,1000
+F,Hettick Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,213 North Williams Street,Hettick,IL,62649,39.35497,-90.03784,71,1000,1000
+F,Northwestern Area Ambulance And Rescue Service Incorporated,,CM61-BEAD-IL-BOTB-0269,213 North Williams Street,Hettick,IL,62649,39.35497,-90.03784,71,1000,1000
+H,Manor Court Of Princeton,,CM61-BEAD-IL-BOTB-0003,140 North Sixth Street,Princeton,IL,61356,41.37789,-89.45172,50,7000,7000
+S,Jefferson Elem School,,CM61-BEAD-IL-BOTB-0003,725 W Putnam St,Princeton,IL,61356,41.37742,-89.4748,50,7000,7000
+S,Douglas Elementary School,,CM61-BEAD-IL-BOTB-0003,220 E Lasalle St,Princeton,IL,61356,41.3829,-89.46148,50,7000,7000
+S,Bureau Valley North,,CM61-BEAD-IL-BOTB-0003,323 S Main St,Walnut,IL,61376,41.55275,-89.59542,50,7000,7000
+G,Illinois Department Of Natural Resources - Region 4 Office,,CM61-BEAD-IL-BOTB-0269,4521 Alton Commerce Parkway,Alton,IL,62002,38.91591,-90.1175,71,1000,1000
+F,Alexander Fire Department,,CM61-BEAD-IL-BOTB-0269,106 South Park Street,Alexander,IL,62601,39.72534,-90.04013,71,1000,1000
+F,Chapin Police Department,,CM61-BEAD-IL-BOTB-0269,510 Everett Street,Chapin,IL,62628,39.76505,-90.40159,71,1000,1000
+F,Chapin Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,417 Superior Street,Chapin,IL,62628,39.76549,-90.40055,71,1000,1000
+F,Concord Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,101 West Main Street,Concord,IL,62631,39.8167,-90.37325,71,1000,1000
+F,Franklin Fire Protection District,,CM61-BEAD-IL-BOTB-0269,105 Main Street,Franklin,IL,62638,39.62203,-90.04602,71,1000,1000
+F,Meredosia Fire Department,,CM61-BEAD-IL-BOTB-0269,119 South Washington Street,Meredosia,IL,62665,39.83001,-90.56163,71,1000,1000
+F,Meredosia Volunteer Rescue Squad,,CM61-BEAD-IL-BOTB-0269,119 South Washington Street,Meredosia,IL,62665,39.83001,-90.56159,71,1000,1000
+F,Makanda Township Volunteer Fire Department Station 1,,CM61-BEAD-IL-BOTB-0077,5420 Old Us Highway 51,Carbondale,IL,62903,37.66983,-89.2368,50,2000,2000
+S,Southern Illinois University-Carbondale,,CM61-BEAD-IL-BOTB-0269,Lincoln Drive,Carbondale,IL,62901,37.71739,-89.22121,71,1000,1000
+S,Southern Illinois University-System Office,,CM61-BEAD-IL-BOTB-0269,1400 Douglas Drive,Carbondale,IL,62901,37.71094,-89.23006,71,1000,1000
+S,Giant City Elem School,,CM61-BEAD-IL-BOTB-0222,1062 Boskydell Rd,Carbondale,IL,62902,37.67233,-89.1725,50,10000,10000
+F,Makanda Township Volunteer Fire Department Station 2,,CM61-BEAD-IL-BOTB-0222,5975 Giant City Road,Carbondale,IL,62902,37.67139,-89.17205,50,10000,10000
+S,Carbondale New School,,CM61-BEAD-IL-BOTB-0222,1302 E Pleasant Hill Rd,Carbondale,IL,62902,37.69983,-89.20754,50,10000,10000
+F,Campbell Hill Rural Fire District 162,,CM61-BEAD-IL-BOTB-0269,109 West Front Street,Campbell Hill,IL,62916,37.92899,-89.54997,71,1000,1000
+F,Elkville Police Department,,CM61-BEAD-IL-BOTB-0269,507 East Kimmel Street,Elkville,IL,62932,37.9059,-89.23374,71,1000,1000
+F,Gorham Fire Department,,CM61-BEAD-IL-BOTB-0269,205 Washington Street,Gorham,IL,62940,37.71779,-89.4843,71,1000,1000
+F,Fountain Bluff Fire Protection Association,,CM61-BEAD-IL-BOTB-0269,2914 East Jacob Road,Jacob,IL,62950,37.74393,-89.53158,71,1000,1000
+F,Vergennes Fire Department,,CM61-BEAD-IL-BOTB-0269,700 Porter Avenue,Vergennes,IL,62994,37.90065,-89.34089,71,1000,1000
+H,Eastern Star Home,,CM61-BEAD-IL-BOTB-0285,9890 Star Lane,Macon,IL,62544,39.70776,-88.99007,50,10000,10000
+F,Illinois State Police - District 9,,CM61-BEAD-IL-BOTB-0269,3780 East Lake Shore Drive,Springfield,IL,62712,39.69043,-89.642,71,1000,1000
+F,Village Of Thayer Police Department,,CM61-BEAD-IL-BOTB-0003,214 East Main Street,Thayer,IL,62689,39.53734,-89.76039,50,7000,7000
+F,Virden Fire Protection District Thayer Station,,CM61-BEAD-IL-BOTB-0003,East Main Street,Thayer,IL,62689,39.53756,-89.7579,50,7000,7000
+S,Auburn Jr High At Divernon,,CM61-BEAD-IL-BOTB-0269,303 E Kenney St,Divernon,IL,62530,39.56514,-89.65269,71,1000,1000
+F,Divernon Police Department,,CM61-BEAD-IL-BOTB-0269,50 East Brown Street,Divernon,IL,62530,39.56739,-89.65556,71,1000,1000
+F,Divernon Fire Protection District,,CM61-BEAD-IL-BOTB-0269,133 South State Street,Divernon,IL,62530,39.56579,-89.65555,71,1000,1000
+F,Loami Police Department,,CM61-BEAD-IL-BOTB-0269,602 North Main Street,Loami,IL,62661,39.67888,-89.84619,71,1000,1000
+S,Illini Elem School,,CM61-BEAD-IL-BOTB-0269,21 Circle Dr,Fairview Heights,IL,62208,38.61302,-90.01962,71,1000,1000
+F,Wonder Lake Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0003,4300 East Wonder Lake Road,Wonder Lake,IL,60097,42.38835,-88.33976,50,7000,7000
+F,Greenup Police Department,,CM61-BEAD-IL-BOTB-0269,115 East Cumberland Street,Greenup,IL,62428,39.247,-88.16366,71,1000,1000
+F,Greenup Fire Department,,CM61-BEAD-IL-BOTB-0269,115 East Cumberland Street,Greenup,IL,62428,39.24694,-88.16367,71,1000,1000
+F,Greenup Area Ambulance Service,,CM61-BEAD-IL-BOTB-0269,115 East Cumberland Street,Greenup,IL,62428,39.247,-88.16366,71,1000,1000
+F,Toledo Police Department,,CM61-BEAD-IL-BOTB-0269,160 Courthouse Square,Toledo,IL,62468,39.27254,-88.24582,71,1000,1000
+F,Toledo Area Emergency Ambulance Service,,CM61-BEAD-IL-BOTB-0269,160 Courthouse Square,Toledo,IL,62468,39.27199,-88.24507,71,1000,1000
+F,Stewardson Fire And Ambulance Protection District,,CM61-BEAD-IL-BOTB-0269,214 North Pine Street,Stewardson,IL,62463,39.26545,-88.62813,71,1000,1000
+F,Moweaqua Police Department,,CM61-BEAD-IL-BOTB-0283,122 North Main Street,Moweaqua,IL,62550,39.62568,-89.01955,50,1000,1000
+H,Hawthorne Inn Of Shelbyville,,CM61-BEAD-IL-BOTB-0269,1111 W. North 12Th St.,Shelbyville,IL,62565,39.42065,-88.80588,71,1000,1000
+H,Shelbyville Manor,,CM61-BEAD-IL-BOTB-0269,1111 W.North 12Th Street,Shelbyville,IL,62565,39.4208,-88.8059,71,1000,1000
+F,Lacon Police Department,,CM61-BEAD-IL-BOTB-0249,406 5Th Street,Lacon,IL,61540,41.02443,-89.4096,50,2000,2000
+F,State Park Place Fire Protection Department,,CM61-BEAD-IL-BOTB-0269,3218 Arlington Street,Collinsville,IL,62234,38.66162,-90.048,71,1000,1000
+F,Raymond Police Department,,CM61-BEAD-IL-BOTB-0269,305 East Broad Street,Raymond,IL,62560,39.3204,-89.57219,71,1000,1000
+F,Area Ambulance Service,,CM61-BEAD-IL-BOTB-0269,316 East Washington Street,Medora,IL,62063,39.1763,-90.14031,71,1000,1000
+F,Scottville - Modesto Rural Fire Protection District,,CM61-BEAD-IL-BOTB-0269,404 East Charles Street,Scottville,IL,62683,39.47763,-90.10004,71,1000,1000
+F,Northwestern Area Ambulance And Rescue Service Incorporated - Scottville Station,,CM61-BEAD-IL-BOTB-0269,404 East Charles Street,Scottville,IL,62683,39.47799,-90.09928,71,1000,1000
+F,Royal Lakes Police Department,,CM61-BEAD-IL-BOTB-0269,549 West Shipman Road,Shipman,IL,62685,39.11513,-89.96646,71,1000,1000
+H,Warner Hospital And Health Services,,CM61-BEAD-IL-BOTB-0278,422 W White St,Clinton,IL,61727,40.14842,-88.96461,50,8000,8000
+F,Dewitt County Building,,CM61-BEAD-IL-BOTB-0278,201 West Washington Street,Clinton,IL,61727,40.154,-88.96211,50,8000,8000
+F,Prairie - Licking Fire Protection District,,CM61-BEAD-IL-BOTB-0269,7031 East 2000Th Avenue,Annapolis,IL,62413,39.14457,-87.81632,71,1000,1000
+H,Colonial Hlthcare & Rehab Ctr,,CM61-BEAD-IL-BOTB-0003,515 Bureau Valley Parkway,Princeton,IL,61356,41.37777,-89.45173,50,7000,7000
+S,Orchardville Mennonite School,,CM61-BEAD-IL-BOTB-0269,1046 County Highway 13,Keenes,IL,62851,38.24124,-88.32951,71,1000,1000
+H,Greene County Health Department,,CM61-BEAD-IL-BOTB-0003,310 5Th Street,Carrollton,IL,62016,39.30177,-90.40731,50,7000,7000
+F,Greene County Sheriffs Department / Greene County Jail,,CM61-BEAD-IL-BOTB-0003,403 7Th Street,Carrollton,IL,62016,39.30071,-90.41108,50,7000,7000
+F,Greenfield Police Department,,CM61-BEAD-IL-BOTB-0269,511 Chestnut,Greenfield,IL,62044,39.34424,-90.21132,71,1000,1000
+F,Greenfield Fire Department,,CM61-BEAD-IL-BOTB-0269,514 Main Street,Greenfield,IL,62044,39.34495,-90.2112,71,1000,1000
+F,Griggsville Fire Department,,CM61-BEAD-IL-BOTB-0269,306 West Quincy Street,Griggsville,IL,62340,39.7089,-90.72845,71,1000,1000
+F,Cobden Police Department,,CM61-BEAD-IL-BOTB-0269,112 East Maple Street,Cobden,IL,62920,37.53137,-89.25278,71,1000,1000
+F,Morrisonville Police Department,,CM61-BEAD-IL-BOTB-0269,307 Southeast 6Th Street,Morrisonville,IL,62546,39.41995,-89.45505,71,1000,1000
+F,Ashland Police Department,,CM61-BEAD-IL-BOTB-0269,101 North Yates Street,Ashland,IL,62612,39.88895,-90.00671,71,1000,1000
+F,Elkville Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,103 North 5Th Street,Elkville,IL,62932,37.91043,-89.23512,71,1000,1000
+S,Trico Elementary School,,CM61-BEAD-IL-BOTB-0254,16343 Highway 4,Campbell Hill,IL,62916,37.95023,-89.56408,50,2000,2000
+S,Holy Family Catholic School,,CM61-BEAD-IL-BOTB-0285,2400 S Franklin St Rd,Decatur,IL,62521,39.81174,-88.95071,50,1000,1000
+S,Brussels High School,,CM61-BEAD-IL-BOTB-0275,155 School St. ,Brussels,IL,62013,38.94715,-90.58779,50,1000,1000
+S,Logan Jr High School,,CM61-BEAD-IL-BOTB-0003,302 W Central Ave,Princeton,IL,61356,41.37461,-89.4701,50,7000,7000
+F,Greene County Work Camp,,CM61-BEAD-IL-BOTB-0269,United States Highway 67 South,Roodhouse,IL,62082,39.4824,-90.37433,71,1000,1000
+F,Meredosia Police Department,,CM61-BEAD-IL-BOTB-0269,315 Main Street,Meredosia,IL,62665,39.83043,-90.56078,71,1000,1000
+F,St. Francisville Police Dept,,CM61-BEAD-IL-BOTB-0269,6Th And Main,Saint Francisville,IL,62460,38.59024,-87.64578,71,1000,1000
+F,Cumberland County Sheriffs Office / Cumberland County Jail,,CM61-BEAD-IL-BOTB-0269,166 Courthouse Square,Toledo,IL,62468,39.27196,-88.24601,71,1000,1000
+F,Oblong Police Department,,CM61-BEAD-IL-BOTB-0269,202 South Range Street,Oblong,IL,62449,39.0006,-87.90917,71,1000,1000
+F,Franklin Police Department,,CM61-BEAD-IL-BOTB-0269,114 Main Street,Franklin,IL,62638,39.62154,-90.04604,71,1000,1000
+F,Stewardson Police Department,,CM61-BEAD-IL-BOTB-0269,114 Northwest 1St Street,Stewardson,IL,62463,39.2651,-88.62824,71,1000,1000
+F,Gorham Police Department,,CM61-BEAD-IL-BOTB-0269,407 Jackson Street,Gorham,IL,62940,37.71876,-89.48695,71,1000,1000
+F,Sainte Marie Volunteer Fire Department,,CM61-BEAD-IL-BOTB-0269,200 North Main Street,Sainte Marie,IL,62459,38.93116,-88.02337,71,1000,1000
+F,Alto Pass Fire Department,,CM61-BEAD-IL-BOTB-0269,156 East Pine Street,Alto Pass,IL,62905,37.5706,-89.31628,71,1000,1000
+F,Princeton Fire Department,,CM61-BEAD-IL-BOTB-0003,2 South Main Street,Princeton,IL,61356,41.37515,-89.46543,50,7000,7000
+F,Rosedale Township Fire Protection District,,CM61-BEAD-IL-BOTB-0269,Maple Street And Eagleton Park Road,Fieldon,IL,62031,39.07708,-90.56906,71,1000,1000
+F,Sigel Fire Protection District,,CM61-BEAD-IL-BOTB-0269,100 North East Front Street,Sigel,IL,62462,39.22683,-88.49575,71,1000,1000
+F,Dongola Fire Department,,CM61-BEAD-IL-BOTB-0222,310 Old Us Highway 51,Dongola,IL,62926,37.36557,-89.16341,50,10000,10000
+F,Richwood Volunteer Fire Protection District,,CM61-BEAD-IL-BOTB-0275,Jefferson Street And Fifth Street,Batchtown,IL,62006,39.03311,-90.65762,50,1000,1000
+F,White Hall Fire Protection District,,CM61-BEAD-IL-BOTB-0269,Drummond Street,White Hall,IL,62092,39.44347,-90.40524,71,1000,1000
+F,Denison Fire Protection District Station 1,,CM61-BEAD-IL-BOTB-0269,6Th Street And Main Street,Saint Francisville,IL,62460,38.59143,-87.6469,71,1000,1000
+F,Lacon - Sparland Fire Protection District And Emergency Ambulance Service,1056680804,CM61-BEAD-IL-BOTB-0249,921 5Th Street,Lacon,IL,61540,41.02411,-89.40079,50,2000,2000
+F,Girard Fire Protection District,,CM61-BEAD-IL-BOTB-0269,13 Heaton Street,Nilwood,IL,62672,39.39782,-89.80879,71,1000,1000
+F,Lawrence - Allison Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0269,Us Highway 50 And County Road 1500 East,Lawrenceville,IL,62439,38.73271,-88.02382,71,1000,1000
+F,Petrolia Fire Substation,,CM61-BEAD-IL-BOTB-0269,Road 1300 North And Road 700 East,Petrolia,IL,62417,38.76042,-87.78383,71,1000,1000
+F,Farmersville - Waggoner Fire Department,,CM61-BEAD-IL-BOTB-0269,504 Nobbe Street,Farmersville,IL,62533,39.44172,-89.65079,71,1000,1000
+F,Roodhouse Fire Protection District,,CM61-BEAD-IL-BOTB-0275,1140 South State Street,Roodhouse,IL,62082,39.47399,-90.37926,50,1000,1000
+F,Denison Fire Protection District Station 2,,CM61-BEAD-IL-BOTB-0269,Road 800 East And Road 150 North,Saint Francisville,IL,62460,38.59116,-87.64669,71,1000,1000
+F,Lincoln Trail Motosports Park,,CM61-BEAD-IL-BOTB-0269,County Road 2150 East,Casey,IL,62420,39.27374,-88.07142,71,1000,1000
+H,Lawrence County Health Department,,CM61-BEAD-IL-BOTB-0269,United States Highway 50,Lawrenceville,IL,62439,38.73892,-87.68212,71,1000,1000
+H,Manteno Springs,,CM61-BEAD-IL-BOTB-0278,600 N Birch St,Manteno,IL,60950,41.25454,-87.82731,50,8000,8000
+H,Moweaqua Nrsg & Retirement Ctr,,CM61-BEAD-IL-BOTB-0283,Maple And Macon Streets,Moweaqua,IL,62550,39.61974,-89.01735,50,1000,1000
+H,Shelbyville Rehab & Hlth C Ctr,,CM61-BEAD-IL-BOTB-0269,2116 South 3Rd &Amp; Dacey Drive,Shelbyville,IL,62565,39.40351,-88.81884,71,1000,1000
+H,Mount Gilead Shelter Care Home,,CM61-BEAD-IL-BOTB-0003,Route 3,Carrollton,IL,62016,39.30234,-90.40706,50,7000,7000
+H,Newman Rehab & Health Care Ctr,,CM61-BEAD-IL-BOTB-0003,418 South Memorial Park Drive,Newman,IL,61942,39.79355,-87.98033,50,7000,7000
+H,Illinois Veterans' Home - Anna,,CM61-BEAD-IL-BOTB-0222,792 North Main Street,Anna,IL,62906,37.46871,-89.24428,50,10000,10000
+H,Meadowood,,CM61-BEAD-IL-BOTB-0269,Second And Commerce,Grayville,IL,62844,38.2548,-87.99944,71,1000,1000
+H,Jonesboro Rehab & Health C Ctr,,CM61-BEAD-IL-BOTB-0222,Route 127 South,Jonesboro,IL,62952,37.43687,-89.26944,50,10000,10000
+F,Greene County Courthouse,,CM61-BEAD-IL-BOTB-0003,519 North Main Street,Carrollton,IL,62016,39.30155,-90.40843,50,7000,7000
+G,Il Department Of Natural Resources - Dnr-R107,,CM61-BEAD-IL-BOTB-0269,30 Ramey Dr,Collinsville,IL,62234,38.65445,-90.05962,71,1000,1000
+C,Dewitt County Development Council,,CM61-BEAD-IL-BOTB-0003,100 S. Center St. Suite 101,Clinton,IL,61727,40.15219,-88.96034,50,7000,7000
+C,Covenant Childrens Home And Family Services,,CM61-BEAD-IL-BOTB-0003,502 Elm Pl. ,Princeton,IL,61356,41.38388,-89.45819,50,7000,7000
+C,Gateway Services Inc,,CM61-BEAD-IL-BOTB-0003,406 S Gosse Blvd,Princeton,IL,61356,41.37111,-89.47311,50,7000,7000
+C,Freedom House,,CM61-BEAD-IL-BOTB-0003,440 Elm Pl,Princeton,IL,61356,41.38369,-89.45852,50,7000,7000
+C,Lacon Community Center,,CM61-BEAD-IL-BOTB-0249,405 N Washington,Lacon,IL,61540,41.02776,-89.41083,50,2000,2000
+C,Oblong Childrens Christian Home,,CM61-BEAD-IL-BOTB-0269,4094 E 1050Th Ave,Oblong,IL,62449,39.00335,-87.86938,71,1000,1000
+C,Macedonia Development Corporation Nfp,,CM61-BEAD-IL-BOTB-0269,10 Ne Owens,East St Louis,IL,62202,38.61567,-90.15152,71,1000,1000
+C,Rainbow Cafe Lgbtq Center,,CM61-BEAD-IL-BOTB-0222,1320 S Giant City Rd Ste F,Carbondale,IL,62902,37.70748,-89.18591,50,10000,10000
+C,El Shaddai Homes,,CM61-BEAD-IL-BOTB-0269,3293 E 500 North Rd,Neoga,IL,62447,39.28758,-88.48223,71,1000,1000
+L,Anne West Lindsey District Library ,,CM61-BEAD-IL-BOTB-0269,600 North Division Street,Carterville,IL,62918,37.76811,-89.07641,71,1000,1000
+L,Cahokia Cusd #187 Oliver Parks 6Th Grade Center,,CM61-BEAD-IL-BOTB-0269,1900 Mousette Lane,Cahokia,IL,62206,38.56125,-90.12861,71,1000,1000
+L,Carrollton C.U.D. #1 ,,CM61-BEAD-IL-BOTB-0003,950A Third Street,Carrollton,IL,62016,39.29377,-90.40203,50,7000,7000
+L,Carrollton Public Library ,1105013446,CM61-BEAD-IL-BOTB-0003,509 South Main Street,Carrollton,IL,62016,39.30065,-90.40799,50,7000,7000
+L,Carterville Cusd #5 ,,CM61-BEAD-IL-BOTB-0003,306 Virginia Avenue,Carterville,IL,62918,37.76445,-89.07995,50,7000,7000
+L,Divernon Township Library ,,CM61-BEAD-IL-BOTB-0269,221 South Second Street,Divernon,IL,62530,39.56523,-89.65875,71,1000,1000
+L,Dongola Public Library District ,,CM61-BEAD-IL-BOTB-0222,114 North East Front Street,Dongola,IL,62926,37.36161,-89.16478,50,10000,10000
+L,Doyle Public Library District ,1124003682,CM61-BEAD-IL-BOTB-0269,109 South O'Bannon Street,Raymond,IL,62560,39.32076,-89.57491,71,1000,1000
+L,East Saint Louis Public Library ,,CM61-BEAD-IL-BOTB-0269,5300 State Street,East Saint Louis,IL,62203,38.60588,-90.09896,71,1000,1000
+L,Farmersville-Waggoner Public Library District ,1124001706,CM61-BEAD-IL-BOTB-0269,210 South Cleveland Street,Farmersville,IL,62533,39.44196,-89.65182,71,1000,1000
+L,Girard Township Library ,,CM61-BEAD-IL-BOTB-0269,201 West Madison Street,Girard,IL,62640,39.4451,-89.77945,71,1000,1000
+L,Greenfield C.U.S.D. #10 ,,CM61-BEAD-IL-BOTB-0269,311 Mulberry Street,Greenfield,IL,62044,39.34257,-90.20798,71,1000,1000
+L,Greenfield C.U.S.D. #10 Greenfield Elementary,,CM61-BEAD-IL-BOTB-0269,115 Prairie Street,Greenfield,IL,62044,39.35038,-90.21454,71,1000,1000
+L,Greenfield Public Library ,,CM61-BEAD-IL-BOTB-0269,515 Chestnut Street,Greenfield,IL,62044,39.34422,-90.21139,71,1000,1000
+L,Greenup Township Public Library ,,CM61-BEAD-IL-BOTB-0269,101 North Franklin Street,Greenup,IL,62428,39.2468,-88.16718,71,1000,1000
+L,Hutsonville Sd #1 ,,CM61-BEAD-IL-BOTB-0269,500 West Clover St.,Hutsonville,IL,62433,39.10776,-87.6659,71,1000,1000
+L,Illinois Heartland Library System Carbondale Service Center,,CM61-BEAD-IL-BOTB-0222,1840 Innovation Drive,Carbondale,IL,62903,37.70135,-89.2167,50,10000,10000
+L,Illinois Heartland Library System Dunn-Richmond Economic Development Center,,CM61-BEAD-IL-BOTB-0222,1740 Innovation Drive,Carbondale,IL,62903,37.70284,-89.21678,50,10000,10000
+L,Jonesboro Public Library ,,CM61-BEAD-IL-BOTB-0269,412 South Main Street,Jonesboro,IL,62952,37.44678,-89.2681,71,1000,1000
+L,Kitchell Memorial Library ,,CM61-BEAD-IL-BOTB-0269,300 Southeast Fifth Street,Morrisonville,IL,62546,39.41906,-89.45636,71,1000,1000
+L,Lacon Public Library District ,,CM61-BEAD-IL-BOTB-0249,205 Sixth Street,Lacon,IL,61540,41.02595,-89.41183,50,2000,2000
+L,Lawrence Public Library District ,,CM61-BEAD-IL-BOTB-0003,814 12Th Street,Lawrenceville,IL,62439,38.72793,-87.68284,50,7000,7000
+L,Manteno Cusd 5 ,,CM61-BEAD-IL-BOTB-0278,84 North Oak Street,Manteno,IL,60950,41.24961,-87.83352,50,8000,8000
+L,M-C River Valley Public Library District ,,CM61-BEAD-IL-BOTB-0269,304 Main Street,Meredosia,IL,62665,39.83096,-90.56084,71,1000,1000
+L,Moweaqua Public Library District ,,CM61-BEAD-IL-BOTB-0283,600 North Putnam Street,Moweaqua,IL,62550,39.63124,-89.01461,50,1000,1000
+L,Newman Regional Library District ,,CM61-BEAD-IL-BOTB-0003,207 S Coffin St,Newman,IL,61942,39.79611,-87.98764,50,7000,7000
+L,North Pike District Library ,,CM61-BEAD-IL-BOTB-0269,119 South Corey Street,Griggsville,IL,62340,39.7082,-90.72656,71,1000,1000
+L,Oblong Cusd #4 Oblong High,,CM61-BEAD-IL-BOTB-0269,700 South Range Street,Oblong,IL,62449,38.9955,-87.90965,71,1000,1000
+L,Panhandle C.U.D. #2 ,,CM61-BEAD-IL-BOTB-0269,509 North Prairie Street,Raymond,IL,62560,39.32588,-89.57123,71,1000,1000
+L,Prairie Skies Public Library District Ashland Library,,CM61-BEAD-IL-BOTB-0269,125 West Editor Street,Ashland,IL,62612,39.88889,-90.00783,71,1000,1000
+L,Princeton Elementary Sd 115 District Office,,CM61-BEAD-IL-BOTB-0003,506 East Dover Road,Princeton,IL,61356,41.38123,-89.45692,50,7000,7000
+L,Princeton Elementary Sd 115 Douglas Elementary,,CM61-BEAD-IL-BOTB-0003,220 East Lasalle Street,Princeton,IL,61356,41.38298,-89.46146,50,7000,7000
+L,Rick Warren Memorial Public Library District ,,CM61-BEAD-IL-BOTB-0269,114 South Fourth Street,Elkville,IL,62932,37.90759,-89.23541,71,1000,1000
+L,Robinson Public Library District Hutsonville Public Library,,CM61-BEAD-IL-BOTB-0269,101 South Main Street,Hutsonville,IL,62433,39.10934,-87.65667,71,1000,1000
+L,Robinson Public Library District Oblong Public Library Branch,,CM61-BEAD-IL-BOTB-0269,110 East Main Street,Oblong,IL,62449,39.00165,-87.90841,71,1000,1000
+L,Roodhouse Public Library ,1105023573,CM61-BEAD-IL-BOTB-0003,220 West Franklin Street,Roodhouse,IL,62082,39.48223,-90.37239,50,7000,7000
+L,Saint Elmo Public Library District Brownstown Branch Library,,CM61-BEAD-IL-BOTB-0269,120 East Main Street,Brownstown,IL,62418,38.99638,-88.95359,71,1000,1000
+L,Stinson Memorial Public Library District Cobden Branch Library,,CM61-BEAD-IL-BOTB-0269,100 South Front Street,Cobden,IL,62920,37.53251,-89.25343,71,1000,1000
+L,Sumpter Township Library Sumpter Township Library,,CM61-BEAD-IL-BOTB-0269,148 Courthouse Square,Toledo,IL,62468,39.27365,-88.24365,71,1000,1000
+L,Taylorville Correctional Center Library ,,CM61-BEAD-IL-BOTB-0269,1144 Illinois Route 29,Taylorville,IL,62568,39.51465,-89.22863,71,1000,1000
+L,Vespasian Warner Public Library District ,,CM61-BEAD-IL-BOTB-0278,310 North Quincy Street,Clinton,IL,61727,40.15495,-88.96151,50,8000,8000
+L,Walnut Public Library District ,,CM61-BEAD-IL-BOTB-0003,101 Heaton St.,Walnut,IL,61376,41.55659,-89.59451,50,7000,7000
+L,White Hall Township Library ,,CM61-BEAD-IL-BOTB-0269,119 East Sherman Street,White Hall,IL,62092,39.43655,-90.40282,71,1000,1000
+H,CHOATE MENTAL HEALTH,1054185459,CM61-BEAD-IL-BOTB-0222,1000 N. MAIN STREET,ANNA,IL,62906,37.4768083,-89.2430731,50,10000,10000
+H,JERSEY COMMUNITY HOSPITAL - DBA JCH MEDICAL GROUP CARROLLTON,1384189606,CM61-BEAD-IL-BOTB-0003,523 S. MAIN ST,CARROLLTON,IL,62016,39.3008327,-90.4086735,50,7000,7000
+H,THOMAS H. BOYD MEMORIAL HOSPITAL - DBA GREENE COUNTY RURAL HEALTH CLINIC,1105015402,CM61-BEAD-IL-BOTB-0003,727 NINTH STREET,CARROLLTON,IL,62016,39.2965973,-90.413567,50,7000,7000
+H,THOMAS H. BOYD RURAL HEALTH CLINIC,1105012748,CM61-BEAD-IL-BOTB-0003,800 SCHOOL STREET,CARROLLTON,IL,62016,39.2967913,-90.4127789,50,7000,7000
+G,Union Township Cumberland County Illinois,1069871472,CM61-BEAD-IL-BOTB-0269,2073 County Road 1100N,Casey,IL,62420,39.3333881,-88.0845731,71,1000,1000
+H,CITY OF CLINTON - DBA WARNER HOSPITAL & HEALTH SERVICES,1022651129,CM61-BEAD-IL-BOTB-0278,422 WEST WHITE STREET,CLINTON,IL,61727,40.1483826,-88.9650623,50,8000,8000
+H,SAINT JAMES HOSPITAL - DBA OSF HEALTHCARE MEDICAL GROUP CLINTON,1022650307,CM61-BEAD-IL-BOTB-0278,1231 KLEEMANN DR,CLINTON,IL,61727,40.1398726,-88.9762404,50,8000,8000
+H,"BIO-TECH X-RAY SERVICES, INC.",1035671502,CM61-BEAD-IL-BOTB-0269,4709 E DUNDAS LANE,DUNDAS,IL,62425,38.833812,-88.0804407,71,1000,1000
+G,BAINBRIDGE TOWN HALL,1011248507,CM61-BEAD-IL-BOTB-0269,21514 GILLETTE ROAD,FREDERICK,IL,62369,40.0565383,-90.4989406,71,1000,1000
+H,CARLINVILLE AREA HOSPITAL ASSOCIATION - DBA GIRARD FAMILY HEALTH CARE,,CM61-BEAD-IL-BOTB-0269,205 SOUTH THIRD STREET,GIRARD,IL,62640,39.4451866,-89.7808463,71,1000,1000
+G,Greenup Township,1069880293,CM61-BEAD-IL-BOTB-0269,398A River Road,Greenup,IL,62428,39.2294926,-88.1772515,71,1000,1000
+G,Crooked Creek Township Building,1069872679,CM61-BEAD-IL-BOTB-0269,130 N Pine Street,Hazel Dell,IL,62428,39.203771,-88.0415788,71,1000,1000
+H,GALLATIN COUNTY WELLNESS CENTER,,CM61-BEAD-IL-BOTB-0269,5150 HIGHWAY 13,JUNCTION,IL,62954,37.6052391,-88.3044908,71,1000,1000
+H,PROCTOR HEALTH SYSTEMS - DBA CARLE HEALTH LACON,,CM61-BEAD-IL-BOTB-0249,1112 5TH STREET,LACON,IL,61540,41.0231465,-89.3983434,50,2000,2000
+F,Newman Fire Department,1079474280,CM61-BEAD-IL-BOTB-0003,106 W Yates St,Newman,IL,61942,39.7977474,-87.9847891,50,7000,7000
+H,CRAWFORD HOSPITAL DISTRICT - DBA CMH RURAL HEALTH - OBLONG,,CM61-BEAD-IL-BOTB-0269,1366 EAST 1050TH AVENUE,OBLONG,IL,62449,39.0019038,-87.9277774,71,1000,1000
+H,"IHCC HOSPICE, INC. - DBA IN-HOME CARE CONNECTION HOSPICE SERVICES",1138816399,CM61-BEAD-IL-BOTB-0003,680 WEST PERU STREET,PRINCETON,IL,61356,41.3713079,-89.473756,50,7000,7000
+H,RURAL HEALTH CENTER OF ROODHOUSE,1105017494,CM61-BEAD-IL-BOTB-0003,132 WEST LORTON,ROODHOUSE,IL,62082,39.4794526,-90.3717738,50,7000,7000
+H,"DIALYZE DIRECT IL, LLC - DBA DIALYZE DIRECT IL - SHELBYVILLE",1131000358,CM61-BEAD-IL-BOTB-0269,410 S HEINLEIN DR,SHELBYVILLE,IL,62565,39.402278,-88.8167903,71,1000,1000
+G,Cumberland County Courthouse,1069879542,CM61-BEAD-IL-BOTB-0269,199 Courthouse Square,Toledo,IL,62468,39.2727619,-88.2449672,71,1000,1000
+C,Life Center of Cumberland County,1069871209,CM61-BEAD-IL-BOTB-0269,507 E Main St,Toledo,IL,62468,39.273598,-88.2372735,71,1000,1000

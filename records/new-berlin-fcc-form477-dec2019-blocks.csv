@@ -1,0 +1,756 @@
+logrecno,provider_id,frn,providername,dbaname,holdingcompanyname,hoconum,hocofinal,stateabbr,blockcode,techcode,consumer,maxaddown,maxadup,business
+32930244,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003004,10,1,6,1,1
+32989126,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003004,11,1,18,1,1
+33035719,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003004,12,1,25,2,1
+49458800,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003004,60,0,0,0,1
+49896391,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003004,60,1,25,3,1
+34566431,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003004,70,1,25,4,1
+11713852,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003004,60,1,35,3,1
+50333982,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003004,60,1,2,1.3,1
+32930245,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003005,10,1,6,1,1
+32989127,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003005,11,1,18,1,1
+33035720,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003005,12,1,45,3,1
+49458801,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003005,60,0,0,0,1
+49896392,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003005,60,1,25,3,1
+29353885,58863,0014107205,"Royell Communications, Inc.",Royell Communications Inc.,"Royell Communications, Inc.",140078,"Royell Communications, Inc.",IL,171670035003005,70,1,15,2,1
+34550851,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003005,70,1,5,1,1
+11713853,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003005,60,1,35,3,1
+50333983,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003005,60,1,2,1.3,1
+32930246,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003006,10,1,6,1,1
+32989128,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003006,11,1,18,1,1
+33035721,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003006,12,1,25,2,1
+49458802,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003006,60,0,0,0,1
+49896393,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003006,60,1,25,3,1
+34547345,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003006,70,1,25,4,1
+11713854,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003006,60,1,35,3,1
+50333984,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003006,60,1,2,1.3,1
+32930247,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003007,10,1,6,1,1
+32989129,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003007,11,1,18,1,1
+33035722,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003007,12,1,45,3,1
+49458803,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003007,60,0,0,0,1
+49896394,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003007,60,1,25,3,1
+24666946,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003007,43,1,1000,50,1
+11713855,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003007,60,1,35,3,1
+50333985,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003007,60,1,2,1.3,1
+32930248,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003008,10,1,6,1,1
+32989130,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003008,11,1,18,1,1
+33035723,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003008,12,1,25,2,1
+49458804,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003008,60,0,0,0,1
+49896395,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003008,60,1,25,3,1
+24666947,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003008,43,1,1000,50,1
+34797184,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003008,70,1,5,1,1
+11713856,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003008,60,1,35,3,1
+50333986,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003008,60,1,2,1.3,1
+32930249,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003009,10,1,6,1,1
+32989131,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003009,11,1,18,1,1
+33035724,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003009,12,1,90,5,1
+49458805,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003009,60,0,0,0,1
+49896396,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003009,60,1,25,3,1
+24666948,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003009,42,1,100,10,1
+24666949,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003009,43,1,1000,50,1
+34934117,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003009,70,1,25,4,1
+11713857,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003009,60,1,35,3,1
+50333987,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003009,60,1,2,1.3,1
+32930250,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003010,10,1,6,1,1
+32989132,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003010,11,1,18,1,1
+33035725,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003010,12,1,90,5,1
+49458806,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003010,60,0,0,0,1
+49896397,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003010,60,1,25,3,1
+20027976,56411,0024116964,IllinoisNet.com,IllinoisNet.com,Illinois Electric Cooperative,320053,Illinois Electric Cooperative,IL,171670035003010,70,1,25,25,1
+24666950,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003010,43,1,1000,50,1
+34537398,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003010,70,1,25,4,1
+11713858,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003010,60,1,35,3,1
+50333988,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003010,60,1,2,1.3,1
+32930251,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003011,10,1,6,1,1
+32989133,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003011,11,1,18,1,1
+33035726,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003011,12,1,90,5,1
+49458807,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003011,60,0,0,0,1
+49896398,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003011,60,1,25,3,1
+24666951,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003011,42,1,100,10,1
+24666952,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003011,43,1,1000,50,1
+34547603,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003011,70,1,25,4,1
+11713859,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003011,60,1,35,3,1
+50333989,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003011,60,1,2,1.3,1
+32930252,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003012,10,1,6,1,1
+32989134,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003012,11,1,18,1,1
+33035727,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003012,12,1,115,7,1
+49458808,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003012,60,0,0,0,1
+49896399,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003012,60,1,25,3,1
+24666953,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003012,42,1,100,10,1
+24666954,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003012,43,1,1000,50,1
+34780678,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003012,70,1,5,1,1
+11713860,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003012,60,1,35,3,1
+50333990,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003012,60,1,2,1.3,1
+32930253,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003013,10,1,6,1,1
+32989135,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003013,11,1,18,1,1
+33035728,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003013,12,1,45,3,1
+49458809,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003013,60,0,0,0,1
+49896400,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003013,60,1,25,3,1
+24666955,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003013,43,1,1000,50,1
+29353886,58863,0014107205,"Royell Communications, Inc.",Royell Communications Inc.,"Royell Communications, Inc.",140078,"Royell Communications, Inc.",IL,171670035003013,70,1,10,1,1
+34553401,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003013,70,1,25,4,1
+11713861,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003013,60,1,35,3,1
+50333991,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003013,60,1,2,1.3,1
+32930254,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003014,10,1,6,1,1
+32989136,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003014,11,1,18,1,1
+33035729,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003014,12,1,25,2,1
+49458810,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003014,60,0,0,0,1
+49896401,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003014,60,1,25,3,1
+20027971,56411,0024116964,IllinoisNet.com,IllinoisNet.com,Illinois Electric Cooperative,320053,Illinois Electric Cooperative,IL,171670035003014,70,1,25,25,1
+24666956,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003014,43,1,1000,50,1
+34968367,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003014,70,1,5,1,1
+11713862,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003014,60,1,35,3,1
+50333992,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003014,60,1,2,1.3,1
+32930255,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003015,10,1,6,1,1
+32989137,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003015,11,1,18,1,1
+33035730,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003015,12,1,25,2,1
+49458811,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003015,60,0,0,0,1
+49896402,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003015,60,1,25,3,1
+34695529,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003015,70,1,5,1,1
+11713863,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003015,60,1,35,3,1
+50333993,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003015,60,1,2,1.3,1
+32930256,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003016,10,1,6,1,1
+32989138,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003016,11,1,18,1,1
+33035731,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003016,12,1,25,2,1
+49458812,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003016,60,0,0,0,1
+49896403,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003016,60,1,25,3,1
+24666957,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003016,43,1,1000,50,1
+34566159,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003016,70,1,5,1,1
+11713864,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003016,60,1,35,3,1
+50333994,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003016,60,1,2,1.3,1
+32930257,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003017,10,1,6,1,1
+32989139,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003017,11,1,18,1,1
+33035732,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003017,12,1,90,5,1
+49458813,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003017,60,0,0,0,1
+49896404,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003017,60,1,25,3,1
+20027981,56411,0024116964,IllinoisNet.com,IllinoisNet.com,Illinois Electric Cooperative,320053,Illinois Electric Cooperative,IL,171670035003017,70,1,25,25,1
+24666958,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003017,42,1,100,10,1
+24666959,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003017,43,1,1000,50,1
+29353887,58863,0014107205,"Royell Communications, Inc.",Royell Communications Inc.,"Royell Communications, Inc.",140078,"Royell Communications, Inc.",IL,171670035003017,70,1,3,1,1
+34790855,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003017,70,1,5,1,1
+11713865,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003017,60,1,35,3,1
+50333995,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003017,60,1,2,1.3,1
+32930258,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003018,10,1,6,1,1
+32989140,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003018,11,1,18,1,1
+33035733,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003018,12,1,70,3,1
+49458814,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003018,60,0,0,0,1
+49896405,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003018,60,1,25,3,1
+11713866,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003018,60,1,35,3,1
+50333996,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003018,60,1,2,1.3,1
+49458815,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003019,60,0,0,0,1
+49896406,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003019,60,1,25,3,1
+34926671,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003019,70,1,5,1,1
+11713867,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003019,60,1,35,3,1
+50333997,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003019,60,1,2,1.3,1
+49458816,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003020,60,0,0,0,1
+49896407,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003020,60,1,25,3,1
+11713868,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003020,60,1,35,3,1
+50333998,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003020,60,1,2,1.3,1
+32930259,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003021,10,1,6,1,1
+32989141,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003021,11,1,18,1,1
+33035734,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003021,12,1,90,5,1
+49458817,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003021,60,0,0,0,1
+49896408,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003021,60,1,25,3,1
+24666960,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003021,43,1,1000,50,1
+34545062,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003021,70,1,5,1,1
+11713869,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003021,60,1,35,3,1
+50333999,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003021,60,1,2,1.3,1
+32930260,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003022,10,1,6,1,1
+32989142,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003022,11,1,18,1,1
+33035735,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003022,12,1,115,7,1
+49458818,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003022,60,0,0,0,1
+49896409,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003022,60,1,25,3,1
+24666961,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003022,43,1,1000,50,1
+34934087,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003022,70,1,5,1,1
+11713870,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003022,60,1,35,3,1
+50334000,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003022,60,1,2,1.3,1
+32930261,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003023,10,1,6,1,1
+32989143,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003023,11,1,18,1,1
+33035736,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003023,12,1,115,7,1
+49458819,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003023,60,0,0,0,1
+49896410,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003023,60,1,25,3,1
+24666962,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003023,43,1,1000,50,1
+34566162,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003023,70,1,5,1,1
+11713871,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003023,60,1,35,3,1
+50334001,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003023,60,1,2,1.3,1
+32930262,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003024,10,1,6,1,1
+32989144,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003024,11,1,18,1,1
+33035737,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003024,12,1,115,7,1
+49458820,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003024,60,0,0,0,1
+49896411,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003024,60,1,25,3,1
+24666963,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003024,43,1,1000,50,1
+34965879,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003024,70,1,5,1,1
+11713872,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003024,60,1,35,3,1
+50334002,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003024,60,1,2,1.3,1
+32930263,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003025,10,1,6,1,1
+32989145,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003025,11,1,18,1,1
+33035738,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003025,12,1,115,7,1
+49458821,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003025,60,0,0,0,1
+49896412,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003025,60,1,25,3,1
+24666964,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003025,42,1,100,10,1
+24666965,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003025,43,1,1000,50,1
+34905406,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003025,70,1,5,1,1
+11713873,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003025,60,1,35,3,1
+50334003,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003025,60,1,2,1.3,1
+32930264,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003026,10,1,6,1,1
+32989146,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003026,11,1,18,1,1
+33035739,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003026,12,1,115,7,1
+49458822,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003026,60,0,0,0,1
+49896413,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003026,60,1,25,3,1
+24666966,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003026,43,1,1000,50,1
+34799479,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003026,70,1,5,1,1
+11713874,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003026,60,1,35,3,1
+50334004,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003026,60,1,2,1.3,1
+32930265,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003027,10,1,6,1,1
+32989147,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003027,11,1,18,1,1
+33035740,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003027,12,1,90,5,1
+49458823,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003027,60,0,0,0,1
+49896414,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003027,60,1,25,3,1
+24666967,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003027,43,1,1000,50,1
+34865345,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003027,70,1,5,1,1
+11713875,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003027,60,1,35,3,1
+50334005,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003027,60,1,2,1.3,1
+32930266,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003028,10,1,6,1,1
+32989148,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003028,11,1,18,1,1
+33035741,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003028,12,1,115,7,1
+49458824,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003028,60,0,0,0,1
+49896415,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003028,60,1,25,3,1
+24666968,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003028,43,1,1000,50,1
+35006062,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003028,70,1,5,1,1
+11713876,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003028,60,1,35,3,1
+50334006,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003028,60,1,2,1.3,1
+32930267,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003029,10,1,6,1,1
+32989149,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003029,11,1,18,1,1
+33035742,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003029,12,1,90,5,1
+49458825,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003029,60,0,0,0,1
+49896416,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003029,60,1,25,3,1
+24666969,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003029,43,1,1000,50,1
+34680629,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003029,70,1,5,1,1
+11713877,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003029,60,1,35,3,1
+50334007,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003029,60,1,2,1.3,1
+32930268,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003030,10,1,6,1,1
+32989150,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003030,11,1,18,1,1
+33035743,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003030,12,1,115,7,1
+49458826,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003030,60,0,0,0,1
+49896417,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003030,60,1,25,3,1
+24666970,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003030,43,1,1000,50,1
+34830048,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003030,70,1,5,1,1
+11713878,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003030,60,1,35,3,1
+50334008,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003030,60,1,2,1.3,1
+32930269,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003031,10,1,6,1,1
+32989151,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003031,11,1,18,1,1
+33035744,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003031,12,1,115,7,1
+49458827,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003031,60,0,0,0,1
+49896418,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003031,60,1,25,3,1
+24666971,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003031,43,1,1000,50,1
+34860870,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003031,70,1,5,1,1
+11713879,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003031,60,1,35,3,1
+50334009,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003031,60,1,2,1.3,1
+32930270,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003032,10,1,6,1,1
+32989152,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003032,11,1,18,1,1
+33035745,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003032,12,1,115,7,1
+49458828,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003032,60,0,0,0,1
+49896419,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003032,60,1,25,3,1
+24666972,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003032,43,1,1000,50,1
+34628186,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003032,70,1,5,1,1
+11713880,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003032,60,1,35,3,1
+50334010,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003032,60,1,2,1.3,1
+32930271,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003033,10,1,6,1,1
+32989153,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003033,11,1,18,1,1
+33035746,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003033,12,1,115,7,1
+49458829,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003033,60,0,0,0,1
+49896420,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003033,60,1,25,3,1
+24666973,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003033,43,1,1000,50,1
+34579192,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003033,70,1,5,1,1
+11713881,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003033,60,1,35,3,1
+50334011,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003033,60,1,2,1.3,1
+32930272,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003034,10,1,6,1,1
+32989154,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003034,11,1,18,1,1
+33035747,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003034,12,1,115,7,1
+49458830,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003034,60,0,0,0,1
+49896421,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003034,60,1,25,3,1
+24666974,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003034,43,1,1000,50,1
+34579195,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003034,70,1,5,1,1
+11713882,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003034,60,1,35,3,1
+50334012,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003034,60,1,2,1.3,1
+32930273,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003035,10,1,6,1,1
+32989155,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003035,11,1,18,1,1
+33035748,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003035,12,1,115,7,1
+49458831,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003035,60,0,0,0,1
+49896422,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003035,60,1,25,3,1
+24666975,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003035,42,1,100,10,1
+24666976,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003035,43,1,1000,50,1
+34543691,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003035,70,1,5,1,1
+11713883,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003035,60,1,35,3,1
+50334013,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003035,60,1,2,1.3,1
+32930274,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003036,10,1,6,1,1
+32989156,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003036,11,1,18,1,1
+33035749,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003036,12,1,115,7,1
+49458832,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003036,60,0,0,0,1
+49896423,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003036,60,1,25,3,1
+34859048,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003036,70,1,5,1,1
+11713884,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003036,60,1,35,3,1
+50334014,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003036,60,1,2,1.3,1
+32930275,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003037,10,1,6,1,1
+32989157,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003037,11,1,18,1,1
+33035750,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003037,12,1,115,7,1
+49458833,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003037,60,0,0,0,1
+49896424,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003037,60,1,25,3,1
+24666977,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003037,43,1,1000,50,1
+34780680,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003037,70,1,25,4,1
+11713885,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003037,60,1,35,3,1
+50334015,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003037,60,1,2,1.3,1
+32930276,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003038,10,1,6,1,1
+32989158,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003038,11,1,18,1,1
+33035751,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003038,12,1,115,7,1
+49458834,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003038,60,0,0,0,1
+49896425,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003038,60,1,25,3,1
+24666978,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003038,43,1,1000,50,1
+34786158,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003038,70,1,5,1,1
+11713886,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003038,60,1,35,3,1
+50334016,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003038,60,1,2,1.3,1
+32930277,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003039,10,1,6,1,1
+32989159,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003039,11,1,18,1,1
+33035752,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003039,12,1,115,7,1
+49458835,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003039,60,0,0,0,1
+49896426,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003039,60,1,25,3,1
+24666979,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003039,43,1,1000,50,1
+34803944,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003039,70,1,25,4,1
+11713887,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003039,60,1,35,3,1
+50334017,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003039,60,1,2,1.3,1
+32930278,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003040,10,1,6,1,1
+32989160,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003040,11,1,18,1,1
+33035753,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003040,12,1,115,7,1
+49458836,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003040,60,0,0,0,1
+49896427,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003040,60,1,25,3,1
+24666980,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003040,43,1,1000,50,1
+34556196,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003040,70,1,5,1,1
+11713888,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003040,60,1,35,3,1
+50334018,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003040,60,1,2,1.3,1
+32930279,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003041,10,1,6,1,1
+32989161,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003041,11,1,18,1,1
+33035754,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003041,12,1,115,7,1
+49458837,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003041,60,0,0,0,1
+49896428,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003041,60,1,25,3,1
+24666981,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003041,43,1,1000,50,1
+34780683,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003041,70,1,5,1,1
+11713889,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003041,60,1,35,3,1
+50334019,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003041,60,1,2,1.3,1
+32930280,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003042,10,1,6,1,1
+32989162,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003042,11,1,18,1,1
+33035755,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003042,12,1,115,7,1
+49458838,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003042,60,0,0,0,1
+49896429,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003042,60,1,25,3,1
+24666982,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003042,43,1,1000,50,1
+34588821,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003042,70,1,5,1,1
+11713890,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003042,60,1,35,3,1
+50334020,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003042,60,1,2,1.3,1
+32930281,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003043,10,1,6,1,1
+32989163,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003043,11,1,18,1,1
+33035756,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003043,12,1,115,7,1
+49458839,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003043,60,0,0,0,1
+49896430,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003043,60,1,25,3,1
+24666983,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003043,43,1,1000,50,1
+34861964,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003043,70,1,5,1,1
+11713891,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003043,60,1,35,3,1
+50334021,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003043,60,1,2,1.3,1
+32930282,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003044,10,1,6,1,1
+32989164,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003044,11,1,18,1,1
+33035757,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003044,12,1,115,7,1
+49458840,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003044,60,0,0,0,1
+49896431,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003044,60,1,25,3,1
+24666984,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003044,43,1,1000,50,1
+34563465,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003044,70,1,5,1,1
+11713892,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003044,60,1,35,3,1
+50334022,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003044,60,1,2,1.3,1
+32930283,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003045,10,1,6,1,1
+32989165,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003045,11,1,18,1,1
+33035758,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003045,12,1,115,7,1
+49458841,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003045,60,0,0,0,1
+49896432,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003045,60,1,25,3,1
+24666985,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003045,43,1,1000,50,1
+34787313,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003045,70,1,5,1,1
+11713893,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003045,60,1,35,3,1
+50334023,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003045,60,1,2,1.3,1
+32930284,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003046,10,1,6,1,1
+32989166,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003046,11,1,18,1,1
+33035759,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003046,12,1,115,7,1
+49458842,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003046,60,0,0,0,1
+49896433,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003046,60,1,25,3,1
+24666986,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003046,43,1,1000,50,1
+34575981,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003046,70,1,25,4,1
+11713894,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003046,60,1,35,3,1
+50334024,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003046,60,1,2,1.3,1
+32930285,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003047,10,1,6,1,1
+32989167,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003047,11,1,18,1,1
+33035760,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003047,12,1,115,7,1
+49458843,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003047,60,0,0,0,1
+49896434,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003047,60,1,25,3,1
+24666987,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003047,43,1,1000,50,1
+34849736,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003047,70,1,5,1,1
+11713895,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003047,60,1,35,3,1
+50334025,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003047,60,1,2,1.3,1
+32930286,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003048,10,1,6,1,1
+32989168,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003048,11,1,18,1,1
+33035761,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003048,12,1,115,7,1
+49458844,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003048,60,0,0,0,1
+49896435,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003048,60,1,25,3,1
+24666988,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003048,43,1,1000,50,1
+34794233,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003048,70,1,5,1,1
+11713896,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003048,60,1,35,3,1
+50334026,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003048,60,1,2,1.3,1
+6486491,55574,0003768165,"COMCAST CABLE COMMUNICATIONS, LLC",Comcast,Comcast Corporation,130317,Comcast Corporation,IL,171670035003049,43,1,987,35,1
+32930287,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003049,10,1,6,1,1
+32989169,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003049,11,1,18,1,1
+33035762,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003049,12,1,90,5,1
+49458845,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003049,60,0,0,0,1
+49896436,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003049,60,1,25,3,1
+24666989,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003049,43,1,1000,50,1
+34829301,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003049,70,1,25,4,1
+11713897,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003049,60,1,35,3,1
+50334027,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003049,60,1,2,1.3,1
+6486492,55574,0003768165,"COMCAST CABLE COMMUNICATIONS, LLC",Comcast,Comcast Corporation,130317,Comcast Corporation,IL,171670035003050,43,1,987,35,1
+32930288,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003050,10,1,6,1,1
+32989170,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003050,11,1,18,1,1
+33035763,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003050,12,1,115,7,1
+49458846,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003050,60,0,0,0,1
+49896437,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003050,60,1,25,3,1
+24666990,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003050,42,1,100,10,1
+24666991,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003050,43,1,1000,50,1
+34867472,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003050,70,1,5,1,1
+11713898,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003050,60,1,35,3,1
+50334028,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003050,60,1,2,1.3,1
+32930289,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003051,10,1,6,1,1
+32989171,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003051,11,1,18,1,1
+33035764,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003051,12,1,115,7,1
+49458847,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003051,60,0,0,0,1
+49896438,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003051,60,1,25,3,1
+24666992,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003051,43,1,1000,50,1
+34566154,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003051,70,1,5,1,1
+11713899,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003051,60,1,35,3,1
+50334029,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003051,60,1,2,1.3,1
+32930290,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003052,10,1,6,1,1
+32989172,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003052,11,1,18,1,1
+33035765,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003052,12,1,90,5,1
+49458848,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003052,60,0,0,0,1
+49896439,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003052,60,1,25,3,1
+24666993,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003052,42,1,100,10,1
+34720114,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003052,70,1,5,1,1
+11713900,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003052,60,1,35,3,1
+50334030,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003052,60,1,2,1.3,1
+32930291,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003053,10,1,6,1,1
+32989173,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003053,11,1,18,1,1
+33035766,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003053,12,1,90,5,1
+49458849,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003053,60,0,0,0,1
+49896440,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003053,60,1,25,3,1
+34680628,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003053,70,1,5,1,1
+11713901,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003053,60,1,35,3,1
+50334031,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003053,60,1,2,1.3,1
+32930292,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003054,10,1,6,1,1
+32989174,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003054,11,1,18,1,1
+33035767,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003054,12,1,90,5,1
+49458850,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003054,60,0,0,0,1
+49896441,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003054,60,1,25,3,1
+24666994,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003054,42,1,100,10,1
+24666995,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003054,43,1,1000,50,1
+34537198,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003054,70,1,5,1,1
+11713902,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003054,60,1,35,3,1
+50334032,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003054,60,1,2,1.3,1
+32930293,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003055,10,1,6,1,1
+32989175,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003055,11,1,18,1,1
+33035768,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003055,12,1,70,3,1
+49458851,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003055,60,0,0,0,1
+49896442,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003055,60,1,25,3,1
+24666996,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003055,43,1,1000,50,1
+34830000,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003055,70,1,5,1,1
+11713903,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003055,60,1,35,3,1
+50334033,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003055,60,1,2,1.3,1
+32930294,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003056,10,1,6,1,1
+32989176,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003056,11,1,18,1,1
+33035769,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003056,12,1,90,5,1
+49458852,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003056,60,0,0,0,1
+49896443,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003056,60,1,25,3,1
+24666997,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003056,43,1,1000,50,1
+34567610,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003056,70,1,5,1,1
+11713904,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003056,60,1,35,3,1
+50334034,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003056,60,1,2,1.3,1
+32930295,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003057,10,1,6,1,1
+32989177,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003057,11,1,18,1,1
+33035770,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003057,12,1,45,3,1
+49458853,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003057,60,0,0,0,1
+49896444,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003057,60,1,25,3,1
+24666998,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003057,43,1,1000,50,1
+34778938,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003057,70,1,5,1,1
+11713905,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003057,60,1,35,3,1
+50334035,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003057,60,1,2,1.3,1
+32930296,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003058,10,1,6,1,1
+32989178,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003058,11,1,18,1,1
+33035771,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003058,12,1,25,2,1
+49458854,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003058,60,0,0,0,1
+49896445,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003058,60,1,25,3,1
+34830045,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003058,70,1,25,4,1
+11713906,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003058,60,1,35,3,1
+50334036,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003058,60,1,2,1.3,1
+32930297,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003059,10,1,6,1,1
+32989179,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003059,11,1,18,1,1
+33035772,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003059,12,1,25,2,1
+49458855,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003059,60,0,0,0,1
+49896446,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003059,60,1,25,3,1
+24666999,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003059,43,1,1000,50,1
+34796128,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003059,70,1,5,1,1
+11713907,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003059,60,1,35,3,1
+50334037,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003059,60,1,2,1.3,1
+32930298,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003060,10,1,6,1,1
+32989180,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003060,11,1,18,1,1
+33035773,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003060,12,1,115,7,1
+49458856,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003060,60,0,0,0,1
+49896447,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003060,60,1,25,3,1
+24667000,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003060,42,1,100,10,1
+24667001,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003060,43,1,1000,50,1
+34789577,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003060,70,1,5,1,1
+11713908,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003060,60,1,35,3,1
+50334038,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003060,60,1,2,1.3,1
+6486493,55574,0003768165,"COMCAST CABLE COMMUNICATIONS, LLC",Comcast,Comcast Corporation,130317,Comcast Corporation,IL,171670035003061,43,1,987,35,1
+32930299,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003061,10,1,6,1,1
+32989181,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003061,11,1,18,1,1
+33035774,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003061,12,1,115,7,1
+49458857,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003061,60,0,0,0,1
+49896448,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003061,60,1,25,3,1
+24667002,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003061,42,1,100,10,1
+24667003,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003061,43,1,1000,50,1
+34841848,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003061,70,1,5,1,1
+11713909,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003061,60,1,35,3,1
+50334039,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003061,60,1,2,1.3,1
+32930300,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003062,10,1,6,1,1
+32989182,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003062,11,1,18,1,1
+33035775,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003062,12,1,115,7,1
+49458858,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003062,60,0,0,0,1
+49896449,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003062,60,1,25,3,1
+24667004,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003062,43,1,1000,50,1
+34975502,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003062,70,1,5,1,1
+11713910,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003062,60,1,35,3,1
+50334040,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003062,60,1,2,1.3,1
+6486494,55574,0003768165,"COMCAST CABLE COMMUNICATIONS, LLC",Comcast,Comcast Corporation,130317,Comcast Corporation,IL,171670035003063,43,1,987,35,1
+32930301,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003063,10,1,6,1,1
+32989183,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003063,11,1,18,1,1
+33035776,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003063,12,1,115,7,1
+49458859,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003063,60,0,0,0,1
+49896450,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003063,60,1,25,3,1
+24667005,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003063,42,1,100,10,1
+24667006,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003063,43,1,1000,50,1
+34571805,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003063,70,1,5,1,1
+11713911,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003063,60,1,35,3,1
+50334041,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003063,60,1,2,1.3,1
+6486495,55574,0003768165,"COMCAST CABLE COMMUNICATIONS, LLC",Comcast,Comcast Corporation,130317,Comcast Corporation,IL,171670035003064,43,1,987,35,1
+32930302,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003064,10,1,6,1,1
+32989184,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003064,11,1,18,1,1
+33035777,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003064,12,1,90,5,1
+49458860,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003064,60,0,0,0,1
+49896451,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003064,60,1,25,3,1
+24667007,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003064,43,1,1000,50,1
+34589422,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003064,70,1,5,1,1
+11713912,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003064,60,1,35,3,1
+50334042,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003064,60,1,2,1.3,1
+32930303,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003065,10,1,6,1,1
+32989185,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003065,11,1,18,1,1
+33035778,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003065,12,1,90,5,1
+49458861,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003065,60,0,0,0,1
+49896452,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003065,60,1,25,3,1
+24667008,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003065,43,1,1000,50,1
+34536951,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003065,70,1,5,1,1
+11713913,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003065,60,1,35,3,1
+50334043,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003065,60,1,2,1.3,1
+32930304,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003066,10,1,6,1,1
+32989186,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003066,11,1,18,1,1
+33035779,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003066,12,1,90,5,1
+49458862,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003066,60,0,0,0,1
+49896453,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003066,60,1,25,3,1
+24667009,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003066,43,1,1000,50,1
+34537197,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003066,70,1,25,4,1
+11713914,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003066,60,1,35,3,1
+50334044,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003066,60,1,2,1.3,1
+49458863,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003067,60,0,0,0,1
+49896454,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003067,60,1,25,3,1
+34800083,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003067,70,1,5,1,1
+11713915,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003067,60,1,35,3,1
+50334045,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003067,60,1,2,1.3,1
+32930305,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003068,10,1,6,1,1
+32989187,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003068,11,1,18,1,1
+33035780,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003068,12,1,90,5,1
+49458864,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003068,60,0,0,0,1
+49896455,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003068,60,1,25,3,1
+24667010,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003068,43,1,1000,50,1
+34792197,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003068,70,1,25,4,1
+11713916,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003068,60,1,35,3,1
+50334046,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003068,60,1,2,1.3,1
+49458865,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003069,60,0,0,0,1
+49896456,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003069,60,1,25,3,1
+34855993,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003069,70,1,5,1,1
+11713917,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003069,60,1,35,3,1
+50334047,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003069,60,1,2,1.3,1
+32930306,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003070,10,1,6,1,1
+32989188,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003070,11,1,18,1,1
+33035781,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003070,12,1,90,5,1
+49458866,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003070,60,0,0,0,1
+49896457,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003070,60,1,25,3,1
+24667011,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003070,43,1,1000,50,1
+34803942,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003070,70,1,5,1,1
+11713918,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003070,60,1,35,3,1
+50334048,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003070,60,1,2,1.3,1
+32930307,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003071,10,1,6,1,1
+32989189,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003071,11,1,18,1,1
+33035782,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003071,12,1,45,3,1
+49458867,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003071,60,0,0,0,1
+49896458,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003071,60,1,25,3,1
+24667012,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003071,43,1,1000,50,1
+34537017,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003071,70,1,5,1,1
+11713919,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003071,60,1,35,3,1
+50334049,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003071,60,1,2,1.3,1
+32930308,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003072,10,1,6,1,1
+32989190,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003072,11,1,18,1,1
+33035783,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003072,12,1,25,2,1
+49458868,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003072,60,0,0,0,1
+49896459,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003072,60,1,25,3,1
+626333,54076,0004335584,MCI Communications Corporation,MCI,Verizon Communications Inc.,131425,Verizon Communications Inc.,IL,171670035003072,30,0,0,0,1
+34588731,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003072,70,1,25,4,1
+11713920,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003072,60,1,35,3,1
+50334050,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003072,60,1,2,1.3,1
+32930309,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003073,10,1,6,1,1
+32989191,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003073,11,1,18,1,1
+33035784,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003073,12,1,90,5,1
+49458869,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003073,60,0,0,0,1
+49896460,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003073,60,1,25,3,1
+24667013,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003073,43,1,1000,50,1
+34588820,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003073,70,1,25,4,1
+11713921,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003073,60,1,35,3,1
+50334051,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003073,60,1,2,1.3,1
+32930310,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003074,10,1,6,1,1
+32989192,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003074,11,1,18,1,1
+33035785,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003074,12,1,25,2,1
+49458870,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003074,60,0,0,0,1
+49896461,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003074,60,1,25,3,1
+34841847,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003074,70,1,5,1,1
+11713922,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003074,60,1,35,3,1
+50334052,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003074,60,1,2,1.3,1
+32930311,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003075,10,1,6,1,1
+32989193,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003075,11,1,18,1,1
+33035786,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003075,12,1,115,7,1
+49458871,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003075,60,0,0,0,1
+49896462,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003075,60,1,25,3,1
+24667014,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003075,43,1,1000,50,1
+34813960,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003075,70,1,5,1,1
+11713923,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003075,60,1,35,3,1
+50334053,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003075,60,1,2,1.3,1
+32930312,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003076,10,1,6,1,1
+32989194,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003076,11,1,18,1,1
+33035787,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003076,12,1,115,7,1
+49458872,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003076,60,0,0,0,1
+49896463,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003076,60,1,25,3,1
+24667015,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003076,43,1,1000,50,1
+34683629,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003076,70,1,5,1,1
+11713924,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003076,60,1,35,3,1
+50334054,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003076,60,1,2,1.3,1
+32930313,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003077,10,1,6,1,1
+32989195,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003077,11,1,18,1,1
+33035788,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003077,12,1,115,7,1
+49458873,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003077,60,0,0,0,1
+49896464,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003077,60,1,25,3,1
+24667016,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003077,42,1,100,10,1
+24667017,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003077,43,1,1000,50,1
+34934115,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003077,70,1,25,4,1
+11713925,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003077,60,1,35,3,1
+50334055,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003077,60,1,2,1.3,1
+32930314,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003078,10,1,6,1,1
+32989196,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003078,11,1,18,1,1
+33035789,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003078,12,1,90,5,1
+49458874,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003078,60,0,0,0,1
+49896465,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003078,60,1,25,3,1
+34547341,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003078,70,1,5,1,1
+11713926,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003078,60,1,35,3,1
+50334056,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003078,60,1,2,1.3,1
+32930315,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003079,10,1,6,1,1
+32989197,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003079,11,1,18,1,1
+33035790,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003079,12,1,115,7,1
+49458875,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003079,60,0,0,0,1
+49896466,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003079,60,1,25,3,1
+24667018,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003079,43,1,1000,50,1
+34593283,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003079,70,1,5,1,1
+11713927,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003079,60,1,35,3,1
+50334057,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003079,60,1,2,1.3,1
+32930316,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003080,10,1,6,1,1
+32989198,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003080,11,1,18,1,1
+33035791,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003080,12,1,90,5,1
+49458876,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003080,60,0,0,0,1
+49896467,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003080,60,1,25,3,1
+24667019,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003080,43,1,1000,50,1
+34568221,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003080,70,1,5,1,1
+11713928,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003080,60,1,35,3,1
+50334058,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003080,60,1,2,1.3,1
+32930317,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003081,10,1,6,1,1
+32989199,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003081,11,1,18,1,1
+33035792,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003081,12,1,90,5,1
+49458877,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003081,60,0,0,0,1
+49896468,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003081,60,1,25,3,1
+24667020,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003081,43,1,1000,50,1
+34692945,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003081,70,1,5,1,1
+11713929,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003081,60,1,35,3,1
+50334059,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003081,60,1,2,1.3,1
+32930318,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003082,10,1,6,1,1
+32989200,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003082,11,1,18,1,1
+33035793,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003082,12,1,90,5,1
+49458878,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003082,60,0,0,0,1
+49896469,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003082,60,1,25,3,1
+24667021,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003082,43,1,1000,50,1
+34984877,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003082,70,1,5,1,1
+11713930,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003082,60,1,35,3,1
+50334060,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003082,60,1,2,1.3,1
+32930319,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003083,10,1,6,1,1
+32989201,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003083,11,1,18,1,1
+33035794,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003083,12,1,90,5,1
+49458879,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003083,60,0,0,0,1
+49896470,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003083,60,1,25,3,1
+24667022,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003083,43,1,1000,50,1
+34550007,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003083,70,1,5,1,1
+11713931,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003083,60,1,35,3,1
+50334061,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003083,60,1,2,1.3,1
+32930320,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003084,10,1,6,1,1
+32989202,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003084,11,1,18,1,1
+33035795,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003084,12,1,90,5,1
+49458880,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003084,60,0,0,0,1
+49896471,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003084,60,1,25,3,1
+24667023,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003084,43,1,1000,50,1
+34589420,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003084,70,1,5,1,1
+11713932,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003084,60,1,35,3,1
+50334062,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003084,60,1,2,1.3,1
+32930323,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003089,10,1,6,1,1
+32989205,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003089,11,1,18,1,1
+33035797,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035003089,12,1,45,3,1
+49458885,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035003089,60,0,0,0,1
+49896476,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035003089,60,1,25,3,1
+24667024,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035003089,43,1,1000,50,1
+34547346,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035003089,70,1,5,1,1
+11713937,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035003089,60,1,35,3,1
+50334067,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035003089,60,1,2,1.3,1
+32930378,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035005003,10,1,6,1,1
+32989264,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035005003,11,1,18,1,1
+33035842,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035005003,12,1,25,2,1
+49458964,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035005003,60,0,0,0,1
+49896555,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035005003,60,1,25,3,1
+24667057,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035005003,42,1,100,10,1
+24667058,57945,0003571619,Mediacom Illinois LLC,Mediacom Illinois LLC,Mediacom Communications Corp.,130804,Mediacom Communications Corp.,IL,171670035005003,43,1,1000,50,1
+34568225,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035005003,70,1,5,1,1
+11714017,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035005003,60,1,35,3,1
+50334146,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035005003,60,1,2,1.3,1
+49458965,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035005004,60,0,0,0,1
+49896556,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035005004,60,1,25,3,1
+34786385,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035005004,70,1,5,1,1
+11714018,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035005004,60,1,35,3,1
+50334147,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035005004,60,1,2,1.3,1
+32930380,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035005010,10,1,6,1,1
+32989269,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035005010,11,1,18,1,1
+33035843,59351,0003576352,Frontier Communications Corporation,Frontier North Illinois  GTE,Frontier Communications Corporation,130258,Frontier Communications Corporation,IL,171670035005010,12,1,25,2,1
+49458971,59349,0001568880,GCI Communication Corp.,GCI Communication Corp.,GCI Holdings LLC,130534,GCI Holdings LLC,IL,171670035005010,60,0,0,0,1
+49896562,54694,0012369286,"HNS License Sub, LLC",HughesNet,"Hughes Network Systems, LLC",130627,"Hughes Network Systems, LLC",IL,171670035005010,60,1,25,3,1
+34536950,59520,0021890777,"Skybeam, Inc.",Rise Broadband,"JAB Wireless, Inc.",140048,"JAB Wireless, Inc.",IL,171670035005010,70,1,25,4,1
+11714024,56004,0004963088,"ViaSat, Inc.",Viasat Inc,"ViaSat, Inc.",290111,"ViaSat, Inc.",IL,171670035005010,60,1,35,3,1
+50334153,55262,0018756155,"VSAT Systems, LLC",Skycasters,"VSAT Systems, LLC",300167,"VSAT Systems, LLC",IL,171670035005010,60,1,2,1.3,1
